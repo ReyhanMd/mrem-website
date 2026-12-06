@@ -29,11 +29,11 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
   - The five 6,912 × 3,456 files are Canva posters, not 360° panoramas. The only 360° material is 26 Google Street View interiors on the old virtual tour pages.
   - Best footage: the Independence Day drone film (848 × 478 WhatsApp copy) and the app's launch film (flag at sunrise in front of the main block).
   - Extractor fixes: images inside tables (bus routes, lab photos) are no longer dropped; re-runs keep `harvestedAt` for unchanged pages.
+  - Asset download complete: 2,925 manifest entries, 1,007 images and 6 videos on disk (only five YouTube thumbnails skipped). 351 of the images are not in the WordPress media library; they are the event galleries and hold 170 of the 177 camera photographs, so the top ten in `IMAGE_AUDIT.md` §4 was re-picked from the full set.
 
 ## Next
 
-1. If `assets/manifest.json` has fewer than 2,925 entries, re-run `npm run harvest:assets` (skips files on disk), then `npm run harvest:audit`, and commit the manifest and audit.
-2. Phase 1 (after go-ahead): scaffold Next.js (App Router, TS strict, Tailwind v4) in this repo without disturbing `scripts/`, `content/`, `lib/content/`; tokens in `tokens.css`; Instrument Sans variable self-hosted; layout shell, header, footer, Lenis/GSAP wiring, the light system, content loaders (Zod), command palette, route transitions, media pipeline (`scripts/media`, using `@ffmpeg-installer/ffmpeg` and `sharp`).
+1. Phase 1 (after go-ahead): scaffold Next.js (App Router, TS strict, Tailwind v4) in this repo without disturbing `scripts/`, `content/`, `lib/content/`; tokens in `tokens.css`; Instrument Sans variable self-hosted; layout shell, header, footer, Lenis/GSAP wiring, the light system, content loaders (Zod), command palette, route transitions, media pipeline (`scripts/media`, using `@ffmpeg-installer/ffmpeg` and `sharp`).
 
 ## Decisions made
 

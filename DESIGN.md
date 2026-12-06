@@ -35,7 +35,7 @@ Written fast, on purpose, to see where instinct goes.
 | --- | --- | --- |
 | Black with one saffron accent | This is the "near-black with a single bright accent" default. It also fails the user's ask for colour that impresses. | A moving **light system** with four sampled hues (gear indigo, ray saffron, sun gold, seal cream) that shift across the scroll, plus one full **noon flood** where the light saturates the frame. Colour comes from light and from the real campus (red façade, teal courts, palms) in the 3D render, never from tinted boxes. |
 | `#FF9933` provisional saffron | Not MREM's colour. | Use the values sampled from the seal by the campus app (`packages/core-tokens/src/colours.ts`): saffron `#EE8714`, gold `#FDD202`, indigo `#2E3092`, laurel `#146E36`, cream `#FEEDB7`. One brand, two siblings. |
-| Full-bleed photo hero with gradient overlay | The source photos are WhatsApp forwards and 2022 phone shots; stretching one is the fastest way to look cheap. Gradient overlays are template chrome. | The hero is the **3D campus at first light**, rendered, so resolution is never the limit. Real photos appear framed and small, where they stay sharp (see `IMAGE_AUDIT.md`). |
+| Full-bleed photo hero with gradient overlay | The best photos (the event galleries) are good but reach us at most 1,600 px wide; stretching one across a desktop is the fastest way to look cheap. Gradient overlays are template chrome. | The hero is the **3D campus at first light**, rendered, so resolution is never the limit. Real photos appear framed, up to about 800 CSS px on phones and 1,390 px on desktop, where they stay sharp (see `IMAGE_AUDIT.md`). |
 | "Shape your future at MREM" | Could be any college. | The wordmark **MREM** sits on the horizon and the college's own slogan resolves under it. No invented tagline. |
 | Stat row 2008 / 10 acres / 12 departments | The banned "big number, small label, gradient" row; "12 departments" is wrong (current intake lists 8 B.Tech branches). | One plain sentence in the noon flood, with a single count-in for a verified number (840 B.Tech seats from the intake table). |
 | Uppercase eyebrows over every section | A typographic tell; the brief bans it. | Sections are announced by the change in light and by the `h2` itself. |
@@ -253,7 +253,8 @@ Every old URL maps to one of these in `lib/content/ia.ts`; the draft 301 map is 
 
 ## 7. Imagery rules (from the audit)
 
-- Photos never go full-bleed unless they are at least 2560 px wide and pass the sharpness check. Most do not; they appear framed, cropped tight, or duotoned into the light (indigo shadows, gold highlights).
+- Photos never go full-bleed unless they are at least 2,400 px wide and pass the sharpness check (`IMAGE_AUDIT.md` rule 3). None do yet; they appear framed, cropped tight, or duotoned into the light (indigo shadows, gold highlights).
+- Each section draws photographs that match its time of day in the light system: noon pictures (Independence Day, Yoga Day) in the bright sections, dusk and night pictures (Ignite '24, Symphonia 2K24) toward the footer.
 - Posters and creatives with baked-in text are never used as images. Their information becomes live type.
 - Portraits are shown at their real resolution or smaller, with a 1 px rim of light, never a drop shadow.
 - Captions name what is shown and when. Student photos only with MREM's confirmation of consent.
