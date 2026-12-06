@@ -17,7 +17,7 @@
     }
   ],
   "modified": "2024-01-31T18:26:31",
-  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "harvestedAt": "2026-12-06T07:16:22.851Z",
   "blocks": [
     {
       "type": "heading",
@@ -250,6 +250,51 @@
           }
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/5.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/8.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/6.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/3.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/0.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/1.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/2.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/7.jpg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/4.jpg",
+      "alt": ""
     }
   ],
   "files": [
@@ -294,7 +339,17 @@
       "ext": "pdf"
     }
   ],
-  "images": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/11/5.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/8.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/6.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/3.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/0.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/2.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/7.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2023/11/4.jpg"
+  ],
   "externalLinks": [],
   "contacts": {
     "phones": [],

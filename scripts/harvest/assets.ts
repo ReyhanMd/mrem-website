@@ -99,12 +99,30 @@ const main = async () => {
   for (const [src, refs] of Object.entries(imageRefs)) add(src, refs);
   for (const f of files) if (f.href.startsWith(ORIGIN)) add(f.href, f.pages);
 
+  // Download order: large real photographs first (the audit's candidates), then videos, then the rest.
+  // The host throttles hard, so the useful files should arrive before anything else.
+  const LOOKS_GRAPHIC = /banner|creative|poster|flyer|brochure|certificate|page-?\d{3}|_page|scan|logo|icon|website|wishes|notification/i;
+  // WordPress records a "-scaled" copy as the media item, so look the asset up by any URL that led to it.
+  const wpOf = (canonical: string, requested: Set<string>) =>
+    byUrl.get(canonical) ?? [...requested].map((u) => byUrl.get(u)).find(Boolean);
+  const priority = (url: string, requested: Set<string>) => {
+    const wp = wpOf(url, requested);
+    const kind = kindOf(url, wp?.mime_type);
+    const long = Math.max(wp?.width ?? 0, wp?.height ?? 0);
+    if (kind === "image" && long >= 1200 && !LOOKS_GRAPHIC.test(url)) return 0;
+    if (kind === "video") return 1;
+    if (kind === "image" && long >= 1200) return 2;
+    if (kind === "image") return 3;
+    return 4;
+  };
+  const ordered = [...assets].sort(([a, ea], [b, eb]) => priority(a, ea.requested) - priority(b, eb.requested));
+
   const manifest: AssetRecord[] = [];
   const total = assets.size;
   let i = 0;
-  for (const [canonical, { refs, requested }] of assets) {
+  for (const [canonical, { refs, requested }] of ordered) {
     i++;
-    const wp = byUrl.get(canonical) ?? [...requested].map((u) => byUrl.get(u)).find(Boolean);
+    const wp = wpOf(canonical, requested);
     const kind = kindOf(canonical, wp?.mime_type);
     const base: AssetRecord = {
       sourceUrl: canonical,
@@ -115,6 +133,9 @@ const main = async () => {
       width: wp?.width ?? null,
       height: wp?.height ?? null,
       bytes: wp?.filesize ?? null,
+      originalWidth: wp?.width ?? null,
+      originalHeight: wp?.height ?? null,
+      originalBytes: wp?.filesize ?? null,
       alt: wp?.alt_text ?? "",
       title: wp?.title ?? "",
       wpMediaId: wp?.id ?? null,
@@ -159,8 +180,10 @@ const main = async () => {
         status: "downloaded",
       }),
     );
-    if (i % 25 === 0) log(`${i}/${total}`);
-    if (i % 100 === 0) writeJson(join(ROOT, "assets", "manifest.json"), manifest);
+    if (i % 25 === 0) {
+      log(`${i}/${total}`);
+      writeJson(join(ROOT, "assets", "manifest.json"), manifest);
+    }
   }
   writeJson(join(ROOT, "assets", "manifest.json"), manifest);
   const counts = manifest.reduce<Record<string, number>>((acc, a) => {

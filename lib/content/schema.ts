@@ -78,9 +78,14 @@ export const AssetRecord = z.object({
   localPath: z.string().nullable(),
   kind: z.enum(["image", "video", "pdf", "document", "archive", "other"]),
   mime: z.string(),
+  /** Size of the local copy (measured). The host's CDN caps images at 1,600 px wide. */
   width: z.number().int().nullable(),
   height: z.number().int().nullable(),
   bytes: z.number().int().nullable(),
+  /** Size of the original upload according to WordPress; larger than the local copy when the CDN shrank it. */
+  originalWidth: z.number().int().nullable(),
+  originalHeight: z.number().int().nullable(),
+  originalBytes: z.number().int().nullable(),
   alt: z.string(),
   title: z.string(),
   wpMediaId: z.number().int().nullable(),

@@ -9,11 +9,12 @@ Placeholders render as a plain, dashed-rim note in the page ("Awaiting MREM: …
 | # | Gap | Needed for | Placeholder until supplied | Owner at MREM |
 | --- | --- | --- | --- | --- |
 | A1 | **Campus site plan** or building drawings (any format), floors per block, what each block contains | The 3D campus model (DESIGN.md §5) | Model built from the aerial video and public satellite view, labelled "Model of the campus" | Principal's office / Admin |
-| A2 | **Original file of the aerial video** (YouTube `6WIsBUKsy-s`, "Flying over MREM"), and any raw drone footage | Reference for the model; a real-footage beat | YouTube facade only | Media team |
+| A2 | **Original drone footage**: the Independence Day drone film (on the old site only as an 848 × 478 WhatsApp copy, uploaded March 2026), the aerial video on YouTube (`6WIsBUKsy-s`, "Flying over MREM"), and any other raw drone files | Reference for the 3D model; a real-footage beat on the home page | The WhatsApp copy as model reference only; YouTube as a click-to-load embed | Media team |
 | A3 | **Official seal** as SVG, or PNG ≥ 1024 px with transparent background | Header, opening stroke-draw, favicon, OG images | The 457×437 JPEG from the app repo, at small sizes only; opening uses a mask reveal instead of a stroke-draw | Principal's office |
 | A4 | **Current placement data**: for 2023-24, 2024-25 and 2025-26, students placed (name, company, package, year) with **consent** for name and photo | Placements route and card stack (6.8) | Route and training journey shown; stack and statistics omitted. The only records on the old site are 11 students from Dec 2022 (with roll numbers); they are outside the three-year window and are not shown | Training & Placement cell |
-| A5 | **NAAC status**: grade, cycle, certificate, validity dates | Trust section, About | "NAAC" listed with its documents only, no grade. The certificate page is empty and an "Appeal" page exists, so no status is claimed | IQAC coordinator |
+| A5 | **NAAC status**: grade, cycle, certificate, validity dates | Trust section, About | The old site's header banner (on every page since March 2025) says "Accredited by NAAC & NBA", but the certificate page is empty and an "Appeal" page exists. The new site says "Accredited by NAAC" (MREM's own published claim) with no grade, and links the certificate once supplied | IQAC coordinator |
 | A6 | **Status of CSE (Cyber Security) and CSE (IoT)**: still admitting? | Programmes explorer | Shown under "Also" with "status to confirm"; not in the intake table | Principal / Admissions |
+| A7 | **Original image files**: a copy of `wp-content/uploads` from the hosting account (Hostinger hPanel, File Manager or a backup), or the CDN's image optimisation switched off for a day | Every photograph on the new site | The public site only serves re-compressed copies at most 1,600 px wide (the CDN shrinks them: `2022/07/04.jpg` is 563 KB at 2,000 px in WordPress, 174 KB at 1,600 px over the web). The best camera photos and the 2,560 px Principal and Secretary portraits exist only on the server. Until then the 1,600 px copies are used, within the size rules in `IMAGE_AUDIT.md` | Web admin |
 
 ## B. Facts to confirm or update
 
@@ -37,6 +38,9 @@ Placeholders render as a plain, dashed-rim note in the page ("Awaiting MREM: …
 | B16 | Website field in Mandatory Disclosure | Shows the principal's Gmail address | Shows `https://mrem.ac.in` | Principal's office |
 | B17 | Superlatives ("Top Engineering College in Hyderabad" SEO title) | No supporting document | Factual title instead | Management |
 | B18 | The aircraft on the front lawn | Visible in the aerial video; no information on the site | Shown in the model and photos, never described | Management |
+| B19 | **UGC autonomous status**: the UGC order (date, period) | Only the header banner image: "(An UGC Autonomous Institution)", uploaded March 2025. No page, PDF or notice mentions it; exam pages still read as JNTUH-run | Stated as MREM publishes it ("UGC Autonomous, affiliated to JNTU Hyderabad") in the footer and About, linked to the order once supplied. Not used as a headline until confirmed | Principal's office |
+| B20 | ISO certificates (9001:2015, 45001:2018, 14001, 21001, 50001:2018) | Logos in the header banner only | Not shown until certificates (with validity) are supplied | Principal's office |
+| B21 | Bus routes 2026-27 | Eight routes published in July 2026 as screenshots of a spreadsheet (boarding points, times, fees), each naming a driver and a bus in-charge with mobile numbers | Routes rebuilt as accessible tables (route, stop, time, fee) from the screenshots; personal mobile numbers left out unless MREM confirms they are meant to be public | Transport committee |
 
 ## C. Missing material the design would use well
 

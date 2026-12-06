@@ -4,7 +4,7 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 
 ## Current phase
 
-**Phase 0: Recon and plan.** Status: harvest and plan done; image audit finishing (asset download is throttled by the host). Awaiting the user's go-ahead at the Phase 0 checkpoint before Phase 1.
+**Phase 0: Recon and plan.** Status: done and tagged `p0-recon`. Awaiting the user's go-ahead at the Phase 0 checkpoint before Phase 1. The tail of the asset download (small images) may still be running or need a re-run; it resumes from disk.
 
 ## Done
 
@@ -21,13 +21,19 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 - Shared modules: `lib/content/schema.ts` (Zod: PageRecord, Block, NavItem, AssetRecord), `lib/content/ia.ts` (old path to new route, used by redirects and later by the loader).
 - `site.config.ts`: admissions year, notices, links, phones, social links (tested), feature flags.
 - Campus app repo found at `../MREM CAMPUSHUB`: read its `docs/DESIGN.md` and `packages/core-tokens` (seal colours sampled there are reused); extracted its launch film (`res/PX.mp4` in the APK, 720×1280, 8 s, 24 fps) to `assets/raw/app/launch-film.mp4`, and the seal JPEG to `assets/raw/app/mrem-seal-provided.jpg`.
-- Docs: `DESIGN.md`, `MOTION.md`, `CONTENT_GAPS.md`, `CONTENT_CHANGES.md`, `docs/REDIRECTS.md`. `IMAGE_AUDIT.md` once the download finishes.
+- Docs: `DESIGN.md`, `MOTION.md`, `IMAGE_AUDIT.md`, `CONTENT_GAPS.md`, `CONTENT_CHANGES.md`, `docs/REDIRECTS.md`, `docs/image-audit-full.md`, contact sheets in `docs/audit/`.
+- Concept board: `docs/concept/first-light-board.html` (self-contained, font embedded): drag the time of day to see the light system, palette, type width axis and the noon flood.
+- Findings from the audit that change the plan:
+  - The host's CDN (Hostinger `hcdn`) serves every image re-compressed and at most 1,600 px wide; originals are only on the server (gap A7). Local copies are the 1,600 px versions; the manifest records both sizes (`originalWidth` etc.).
+  - The live header banner states "UGC Autonomous" and "Accredited by NAAC & NBA" plus five ISO certifications; no page text backs it. Recorded in `site.config.ts` `status` and gaps A5, B19, B20.
+  - The five 6,912 × 3,456 files are Canva posters, not 360° panoramas. The only 360° material is 26 Google Street View interiors on the old virtual tour pages.
+  - Best footage: the Independence Day drone film (848 × 478 WhatsApp copy) and the app's launch film (flag at sunrise in front of the main block).
+  - Extractor fixes: images inside tables (bus routes, lab photos) are no longer dropped; re-runs keep `harvestedAt` for unchanged pages.
 
 ## Next
 
-1. Finish `npm run harvest:assets`, then `npm run harvest:audit`, look at the contact sheets in `docs/audit/`, pick the 10 best photos and the best video by eye, and write `IMAGE_AUDIT.md` (with the shopping list).
-2. Commit, tag `p0-recon`, present the checkpoint.
-3. Phase 1 (after go-ahead): scaffold Next.js (App Router, TS strict, Tailwind v4) in this repo without disturbing `scripts/`, `content/`, `lib/content/`; tokens in `tokens.css`; Instrument Sans variable self-hosted; layout shell, header, footer, Lenis/GSAP wiring, the light system, content loaders (Zod), command palette, route transitions, media pipeline (`scripts/media`, using `@ffmpeg-installer/ffmpeg` and `sharp`).
+1. If `assets/manifest.json` has fewer than 2,925 entries, re-run `npm run harvest:assets` (skips files on disk), then `npm run harvest:audit`, and commit the manifest and audit.
+2. Phase 1 (after go-ahead): scaffold Next.js (App Router, TS strict, Tailwind v4) in this repo without disturbing `scripts/`, `content/`, `lib/content/`; tokens in `tokens.css`; Instrument Sans variable self-hosted; layout shell, header, footer, Lenis/GSAP wiring, the light system, content loaders (Zod), command palette, route transitions, media pipeline (`scripts/media`, using `@ffmpeg-installer/ffmpeg` and `sharp`).
 
 ## Decisions made
 
@@ -49,6 +55,7 @@ Used in Phase 0:
 - `frontend-design` (mandatory; process followed in `DESIGN.md` §2–4).
 - Firecrawl scrape (reference sites, branding extraction).
 - Overpass API (OpenStreetMap footprint check).
+- `@fontsource-variable/instrument-sans` (self-hosted font, OFL; used by the concept board and Phase 1).
 - `sharp`, `cheerio`, `zod`, `@ffmpeg-installer/ffmpeg` (bundled ffmpeg 4.1 for Windows; `ffmpeg-static` was rejected because npm 12 blocks its install script).
 
 Available and planned for later phases: `hzblj-skills:gsap-scroll-trigger`, `gsap-react`, `gsap-timelines`, `gsap-performance`, `ui-motion`, `ui-typography`, `nextjs-routing`, `tailwind`, `unslop`; `vercel:react-best-practices`, `vercel:deployments-cicd`; `design-skills:accessibility-audit`, `design:accessibility-review`; `marketing:seo-audit`; `website-design:web-review`; `modern-web-guidance`; `watch-video` (to study the aerial video if MREM sends the file); the built-in browser pane for screenshots.

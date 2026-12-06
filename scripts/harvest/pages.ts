@@ -6,7 +6,7 @@
  */
 import * as cheerio from "cheerio";
 import type { AnyNode, Element } from "domhandler";
-import { rmSync } from "node:fs";
+import { existsSync, readdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { type Block, type NavItem, PageRecord } from "../../lib/content/schema.ts";
 import { log, ORIGIN, politeFetch, readJson, writeJson } from "./lib/polite.ts";
@@ -202,6 +202,21 @@ const extract = (html: string): Extracted => {
         $el.find("img").each((_, img) => walk([img]));
         continue;
       }
+      const imageOnlyRow = (tr: AnyNode) => {
+        const cells = $(tr).children("th,td").toArray();
+        return cells.length > 0 && cells.every((c) => $(c).find("img").length > 0 && !clean($(c).text()));
+      };
+      if (tag === "table" && $el.find("tr").toArray().some(imageOnlyRow)) {
+        // A layout table of pictures (the transport page's route cards: a row of titles, then a row
+        // of images). Keep each cell's text as a paragraph followed by its images, in reading order.
+        for (const cell of $el.find("th,td").toArray()) {
+          const $cell = $(cell);
+          const label = toInline($, $cell.clone().find("img").remove().end().contents().toArray());
+          if (label.text) push({ type: "paragraph", ...label });
+          $cell.find("img").each((_, img) => walk([img]));
+        }
+        continue;
+      }
       if (tag === "table") {
         const rowsOf = (sel: string) =>
           $el
@@ -224,6 +239,9 @@ const extract = (html: string): Extracted => {
         if (!head.length && rows.length > 1 && allBold(rows[0])) head = [rows.shift()!];
         const caption = clean($el.find("caption").text()) || undefined;
         if (head.length || rows.length) push({ type: "table", caption, head, rows });
+        // A data table with a photo column (department lab lists): the table keeps its text and the
+        // photos follow it, so they are not lost from the record or the image index.
+        $el.find("img").each((_, img) => walk([img]));
         continue;
       }
       if (tag === "img") {
@@ -337,6 +355,12 @@ const main = async () => {
     ...courses.map((rec) => ({ rec, kind: "course" as const, link: rec.link })),
   ];
 
+  // Remember the previous run's records (to keep unchanged pages' harvest time), then start clean
+  // so pages removed from the old site disappear here too.
+  const previous = new Map<string, PageRecord>();
+  if (existsSync(OUT_PAGES))
+    for (const f of readdirSync(OUT_PAGES, { recursive: true, encoding: "utf8" }))
+      if (f.endsWith(".json")) previous.set(f.replaceAll("\\", "/"), readJson<PageRecord>(join(OUT_PAGES, f)));
   rmSync(OUT_PAGES, { recursive: true, force: true });
   const fileIndex = new Map<string, { href: string; label: string; ext: string; pages: string[] }>();
   const imageRefs = new Map<string, Set<string>>();
@@ -394,7 +418,12 @@ const main = async () => {
       contacts: { phones: ex.phones, emails: ex.emails },
       flags,
     });
-    writeJson(join(OUT_PAGES, `${key || "index"}.json`), record);
+    // Keep the earlier harvest time when nothing else changed, so re-runs only touch changed pages.
+    const rel = `${key || "index"}.json`;
+    const prev = previous.get(rel);
+    if (prev && JSON.stringify({ ...prev, harvestedAt: "" }) === JSON.stringify({ ...record, harvestedAt: "" }))
+      record.harvestedAt = prev.harvestedAt;
+    writeJson(join(OUT_PAGES, rel), record);
     search.push({ key, title: record.title, path: record.oldPath, kind });
 
     for (const f of ex.files) {

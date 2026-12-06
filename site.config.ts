@@ -12,6 +12,18 @@ export const siteConfig = {
   affiliation: "JNTU Hyderabad",
   society: "Vemula Raghava Reddy Lakshmamma Educational Society",
 
+  // Stated only in the header banner served on every page of the old site
+  // (uploads/2025/03/mrem-header-main.png); no page text or document backs them yet.
+  // CONFIRM (CONTENT_GAPS A5, B19, B20): UGC autonomy order, NAAC certificate, ISO certificates.
+  status: {
+    ugcAutonomous: true, // "(An UGC Autonomous Institution)"
+    naacAccredited: true, // "Accredited by NAAC & NBA (CSE, IT, EEE, ECE)"; grade not published
+    naacGrade: null as string | null,
+    nbaProgrammes: ["CSE", "IT", "EEE", "ECE"], // also /nba page: Cycle 1, A.Y. 2024-25 to 2026-27
+    ugc2f12b: true, // banner logo "UGC recognition under Section 2(f) & 12(B)"; /ugc-2f-12b page exists
+    iso: ["ISO 9001:2015", "ISO 45001:2018", "ISO 14001", "ISO 21001", "ISO 50001:2018"], // banner logos
+  },
+
   address: {
     lines: ["Kistapur Village, Mediciti Road", "Medchal, Hyderabad 501401", "Telangana"],
     // Google Maps embed on the old home page

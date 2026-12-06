@@ -13,7 +13,7 @@
     }
   ],
   "modified": "2026-07-16T12:26:21",
-  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "harvestedAt": "2026-12-06T07:16:22.851Z",
   "blocks": [
     {
       "type": "paragraph",
@@ -70,11 +70,53 @@
           }
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.41.41-PM-886x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.44.02-PM-877x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.47.43-PM-828x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.49.04-PM-911x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.52.10-PM-865x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.53.23-PM-886x1024.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.54.24-PM.png",
+      "alt": ""
     }
   ],
   "files": [],
   "images": [
-    "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-5.31.13-PM-e1687352853152-1024x578.jpeg"
+    "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-5.31.13-PM-e1687352853152-1024x578.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.41.41-PM-886x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.44.02-PM-877x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.47.43-PM-828x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.49.04-PM-911x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.52.10-PM-865x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.53.23-PM-886x1024.png",
+    "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.54.24-PM.png"
   ],
   "externalLinks": [],
   "contacts": {
