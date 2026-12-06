@@ -1,0 +1,36 @@
+{
+  "key": "dvv-clarification/extended-profile/criteria-1",
+  "wpId": 231070,
+  "kind": "page",
+  "title": "Criteria-1..",
+  "oldPath": "/dvv-clarification/extended-profile/criteria-1/",
+  "sourceUrl": "https://mrem.ac.in/dvv-clarification/extended-profile/criteria-1/",
+  "parentKey": "dvv-clarification/extended-profile",
+  "breadcrumbs": [
+    {
+      "key": "dvv-clarification",
+      "title": "DVV Clarification"
+    },
+    {
+      "key": "dvv-clarification/extended-profile",
+      "title": "Extended Profile."
+    }
+  ],
+  "modified": "2025-02-01T07:18:11",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>1.1 Number of students year wise during the last five years</strong>",
+      "text": "1.1 Number of students year wise during the last five years"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

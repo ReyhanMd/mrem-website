@@ -1,0 +1,74 @@
+{
+  "key": "stake-holders-feedback-forms",
+  "wpId": 229709,
+  "kind": "page",
+  "title": "Stake Holders Feedback Forms",
+  "oldPath": "/stake-holders-feedback-forms/",
+  "sourceUrl": "https://mrem.ac.in/stake-holders-feedback-forms/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-11-23T12:03:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/ALUMINI-SURVEY.pdf\"><b>Alumni Feedback on Curriculum</b></a>",
+          "text": "Alumni Feedback on Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EMPLOYE-SURVEY.pdf\"><b>Employer Feedback on the Curriculum</b></a>",
+          "text": "Employer Feedback on the Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/PARENTS-SURVEY.pdf\"><b>Parent Feedback on Curriculum</b></a>",
+          "text": "Parent Feedback on Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EXIT-SURVEY.pdf\"><strong>Program Exit Survey</strong></a>",
+          "text": "Program Exit Survey"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/COURSE-Exit-Survey.pdf\"><strong>Course Exit Survey</strong></a>",
+          "text": "Course Exit Survey"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/ALUMINI-SURVEY.pdf",
+      "label": "Alumni Feedback on Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EMPLOYE-SURVEY.pdf",
+      "label": "Employer Feedback on the Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/PARENTS-SURVEY.pdf",
+      "label": "Parent Feedback on Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EXIT-SURVEY.pdf",
+      "label": "Program Exit Survey",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/COURSE-Exit-Survey.pdf",
+      "label": "Course Exit Survey",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

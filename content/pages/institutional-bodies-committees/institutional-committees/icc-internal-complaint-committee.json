@@ -1,0 +1,263 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee",
+  "wpId": 227834,
+  "kind": "page",
+  "title": "ICC – Internal Complaint Committee",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2023-12-26T13:00:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Internal Complaint Committee (ICC)"
+    },
+    {
+      "type": "paragraph",
+      "html": "All the students and staff members are hereby informed that Internal Complaint Committee (ICC) has been established and the following members are appointed for Internal Complaint Committee (ICC).",
+      "text": "All the students and staff members are hereby informed that Internal Complaint Committee (ICC) has been established and the following members are appointed for Internal Complaint Committee (ICC)."
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "S. No.",
+            "text": "S. No."
+          },
+          {
+            "html": "Name",
+            "text": "Name"
+          },
+          {
+            "html": "Actual Designation",
+            "text": "Actual Designation"
+          },
+          {
+            "html": "Designation in the Committee",
+            "text": "Designation in the Committee"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr Shaik Mastan Vali",
+            "text": "Dr Shaik Mastan Vali"
+          },
+          {
+            "html": "Professor &amp;HOD",
+            "text": "Professor &HOD"
+          },
+          {
+            "html": "Chairperson",
+            "text": "Chairperson"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Mr MD Sohail Baba",
+            "text": "Mr MD Sohail Baba"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Mr B Ravi",
+            "text": "Mr B Ravi"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mr P Chandrakanth",
+            "text": "Mr P Chandrakanth"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mr G Ismayal",
+            "text": "Mr G Ismayal"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Ms A Nandini",
+            "text": "Ms A Nandini"
+          },
+          {
+            "html": "Student of CSE 3rd Year",
+            "text": "Student of CSE 3rd Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "K Uday Kumar Reddy",
+            "text": "K Uday Kumar Reddy"
+          },
+          {
+            "html": "Student of ECE 3rd Year",
+            "text": "Student of ECE 3rd Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mr Banoth Prasad",
+            "text": "Mr Banoth Prasad"
+          },
+          {
+            "html": "Student of EEE 3rd Year",
+            "text": "Student of EEE 3rd Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr V Rahul",
+            "text": "Mr V Rahul"
+          },
+          {
+            "html": "Student of IT 3rd Year",
+            "text": "Student of IT 3rd Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Ms N Divya",
+            "text": "Ms N Divya"
+          },
+          {
+            "html": "Student of 1st Year",
+            "text": "Student of 1st Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Mr J Bhanu Prakash",
+            "text": "Mr J Bhanu Prakash"
+          },
+          {
+            "html": "MBA Student of 2nd&nbsp; Year",
+            "text": "MBA Student of 2nd Year"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

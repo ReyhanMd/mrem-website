@@ -1,0 +1,41 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/iqac-coordinator",
+  "wpId": 232542,
+  "kind": "page",
+  "title": "IQAC Coordinator",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/iqac-coordinator/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/iqac-coordinator/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-11-23T18:51:36",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong><u>IQAC CORDINATOR:</u></strong>",
+      "text": "IQAC CORDINATOR:"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Dr.K.VIJAY KUMAR<br> </strong><strong>Associate Professor<br> </strong><strong>Dept.of.Mechanical Engineering<br> </strong><strong>iqac@mrem.ac.in</strong>",
+      "text": "Dr.K.VIJAY KUMAR Associate Professor Dept.of.Mechanical Engineering iqac@mrem.ac.in"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/ece-analog-circuit-lab",
+  "wpId": 233024,
+  "kind": "page",
+  "title": "ECE Analog Circuit Lab",
+  "oldPath": "/virtual-tour/ece-analog-circuit-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/ece-analog-circuit-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T16:51:46",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749228694520!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYmprQURFaFE.!2m2!1d17.63290293681634!2d78.50588991859381!3f356.56!4f0.8299999999999983!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

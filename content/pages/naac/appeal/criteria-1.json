@@ -1,0 +1,71 @@
+{
+  "key": "naac/appeal/criteria-1",
+  "wpId": 232266,
+  "kind": "page",
+  "title": "Criteria 1",
+  "oldPath": "/naac/appeal/criteria-1/",
+  "sourceUrl": "https://mrem.ac.in/naac/appeal/criteria-1/",
+  "parentKey": "naac/appeal",
+  "breadcrumbs": [
+    {
+      "key": "naac",
+      "title": "NAAC"
+    },
+    {
+      "key": "naac/appeal",
+      "title": "Appeal"
+    }
+  ],
+  "modified": "2025-02-01T07:15:10",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>Criteria 1 – Curricular Aspects (100)</strong>",
+            "text": "Criteria 1 – Curricular Aspects (100)"
+          }
+        ],
+        [
+          {
+            "html": "<strong>Metric</strong>",
+            "text": "Metric"
+          },
+          {
+            "html": "<strong>Parameter</strong>",
+            "text": "Parameter"
+          },
+          {
+            "html": "&nbsp; <strong>Link</strong> &nbsp;",
+            "text": "Link"
+          }
+        ],
+        [
+          {
+            "html": "1.1.1",
+            "text": "1.1.1"
+          },
+          {
+            "html": "The Institution ensures effective curriculum planning and delivery through a well-planned and documented process including Academic calendar and conduct of continuous internal Assessment",
+            "text": "The Institution ensures effective curriculum planning and delivery through a well-planned and documented process including Academic calendar and conduct of continuous internal Assessment"
+          },
+          {
+            "html": "&nbsp; View Document &nbsp;",
+            "text": "View Document"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

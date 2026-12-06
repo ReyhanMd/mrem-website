@@ -1,0 +1,48 @@
+{
+  "key": "gallery/independence-day-2023",
+  "wpId": 228714,
+  "kind": "page",
+  "title": "Independence Day 2023",
+  "oldPath": "/gallery/independence-day-2023/",
+  "sourceUrl": "https://mrem.ac.in/gallery/independence-day-2023/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:18:15",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong>&nbsp;<a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8854-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8857-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8865-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8899-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8921-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8929-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8948-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8963-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_8974-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9016-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

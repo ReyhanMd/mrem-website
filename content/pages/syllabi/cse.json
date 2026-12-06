@@ -1,0 +1,58 @@
+{
+  "key": "syllabi/cse",
+  "wpId": 228428,
+  "kind": "page",
+  "title": "CSE Syllabus",
+  "oldPath": "/syllabi/cse/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/cse/",
+  "parentKey": "syllabi",
+  "breadcrumbs": [
+    {
+      "key": "syllabi",
+      "title": "Syllabi"
+    }
+  ],
+  "modified": "2024-01-26T07:41:16",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong><a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECH-CSE-IV-Year-Syllabus.pdf\">R-16 SYLLABUS</a></strong>",
+      "text": "R-16 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R18-B.Tech-CSE-Syllabus.pdf\"><strong>R-18 SYLLABUS</strong></a>",
+      "text": "R-18 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.CSEIandIIYearSyllabus1.pdf\"><strong>R-22 SYLLABUS</strong></a>",
+      "text": "R-22 SYLLABUS"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECH-CSE-IV-Year-Syllabus.pdf",
+      "label": "R-16 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R18-B.Tech-CSE-Syllabus.pdf",
+      "label": "R-18 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.CSEIandIIYearSyllabus1.pdf",
+      "label": "R-22 SYLLABUS",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

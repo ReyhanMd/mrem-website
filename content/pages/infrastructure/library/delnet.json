@@ -1,0 +1,76 @@
+{
+  "key": "infrastructure/library/delnet",
+  "wpId": 225389,
+  "kind": "page",
+  "title": "Delnet",
+  "oldPath": "/infrastructure/library/delnet/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/delnet/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2025-04-10T09:11:45",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Delnet"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Developing Library Network"
+    },
+    {
+      "type": "paragraph",
+      "html": "MREM Library is a member of Developing Library Network (DELNET), which provides services like browsing of Union Catalogues, Inter Library Loan and Document Delivery Services. Interested Readers can access the Catalogues of other Libraries through DELNET and request the required books/documents to be procured from these libraries on loan for a limited period.",
+      "text": "MREM Library is a member of Developing Library Network (DELNET), which provides services like browsing of Union Catalogues, Inter Library Loan and Document Delivery Services. Interested Readers can access the Catalogues of other Libraries through DELNET and request the required books/documents to be procured from these libraries on loan for a limited period."
+    },
+    {
+      "type": "paragraph",
+      "html": "Developing Library Network (DELNET) is a network of 900 institutions and access is being given to more than 50 lake records through online systems. Delnet has been actively engaged with the compilation of various union catalogues of the resources available in member libraries. It has already created the union catalogue of books, union list of current periodicals, CD ROM database. DELNET provides an array of facilities including E mail to its member libraries including both institutional and associate institutional members. It has indeed been a big leap towards the modernization of libraries in India.",
+      "text": "Developing Library Network (DELNET) is a network of 900 institutions and access is being given to more than 50 lake records through online systems. Delnet has been actively engaged with the compilation of various union catalogues of the resources available in member libraries. It has already created the union catalogue of books, union list of current periodicals, CD ROM database. DELNET provides an array of facilities including E mail to its member libraries including both institutional and associate institutional members. It has indeed been a big leap towards the modernization of libraries in India."
+    },
+    {
+      "type": "paragraph",
+      "html": "DELNET is offering inter- Library loan &amp; Document delivery services to its member libraries on request in delivering of books and journals through courier service",
+      "text": "DELNET is offering inter- Library loan & Document delivery services to its member libraries on request in delivering of books and journals through courier service"
+    },
+    {
+      "type": "paragraph",
+      "html": "<i></i>&nbsp;to know more visit :&nbsp;<a href=\"http://delnet.in/\">http://delnet.in</a>",
+      "text": "to know more visit : http://delnet.in"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Login id: tgmrecms</b>",
+      "text": "Login id: tgmrecms"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Password: mre5664</b>",
+      "text": "Password: mre5664"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "http://delnet.in/",
+      "label": "http://delnet.in"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

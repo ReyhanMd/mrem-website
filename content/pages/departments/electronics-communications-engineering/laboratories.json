@@ -1,0 +1,368 @@
+{
+  "key": "departments/electronics-communications-engineering/laboratories",
+  "wpId": 225593,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/electronics-communications-engineering/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/laboratories/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2022-08-16T10:27:02",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ELECTRONICS & COMMUNICATION ENGINEERING"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SOFTWARE DETAILS"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "Software Name",
+            "text": "Software Name"
+          },
+          {
+            "html": "Details",
+            "text": "Details"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "MATLAB Version..R2015B",
+            "text": "MATLAB Version..R2015B"
+          },
+          {
+            "html": "60 users, Licensed Version",
+            "text": "60 users, Licensed Version"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Xilinx Vivado Edition 2014.4",
+            "text": "Xilinx Vivado Edition 2014.4"
+          },
+          {
+            "html": "60 users, Licensed Version",
+            "text": "60 users, Licensed Version"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "ISE Xilinx Simulator 9.2i",
+            "text": "ISE Xilinx Simulator 9.2i"
+          },
+          {
+            "html": "60 users, Licensed Version",
+            "text": "60 users, Licensed Version"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Multisim Version 14.0",
+            "text": "Multisim Version 14.0"
+          },
+          {
+            "html": "60 users, Licensed Version",
+            "text": "60 users, Licensed Version"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Keil μVision",
+            "text": "Keil μVision"
+          },
+          {
+            "html": "Open Source",
+            "text": "Open Source"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "MASM",
+            "text": "MASM"
+          },
+          {
+            "html": "Open Source",
+            "text": "Open Source"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "HARDWARE DETAILS"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "Lab Name",
+            "text": "Lab Name"
+          },
+          {
+            "html": "Details",
+            "text": "Details"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "SRK-216<br> EDC Lab",
+            "text": "SRK-216 EDC Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Amplifier kits-6, Transformers ( 9-0-9V, 500 mA) – 20, Electronic components – Diodes, Transistors, Resistors, Capacitors,SCRs, UJTs…",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Amplifier kits-6, Transformers ( 9-0-9V, 500 mA) – 20, Electronic components – Diodes, Transistors, Resistors, Capacitors,SCRs, UJTs…"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "SRK-213<br> DSD Lab",
+            "text": "SRK-213 DSD Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 6, Multimeters – 6, RF Generator ( 9 KHz – 3 GHz ) – 1, CROs ( 0 – 20 MHz ) – 6, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Spectrum Analyzer – 1, Logic gates -4kits, 4 bit comparator -4kits, 4 bit adder subtractor -6 kits,4 bit binary to gray code converter-6 kits Shift resisters kits-4,Decode counter kits, Multiplexer and demultiplexer kits-6, Digital logic trainer kits-6",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 6, Multimeters – 6, RF Generator ( 9 KHz – 3 GHz ) – 1, CROs ( 0 – 20 MHz ) – 6, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Spectrum Analyzer – 1, Logic gates -4kits, 4 bit comparator -4kits, 4 bit adder subtractor -6 kits,4 bit binary to gray code converter-6 kits Shift resisters kits-4,Decode counter kits, Multiplexer and demultiplexer kits-6, Digital logic trainer kits-6"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "SRK-226<br> BS Lab",
+            "text": "SRK-226 BS Lab"
+          },
+          {
+            "html": "Computers – 30 , MATLAB 8.5/9.0 / SCILAB / OCTAVE Software – 30",
+            "text": "Computers – 30 , MATLAB 8.5/9.0 / SCILAB / OCTAVE Software – 30"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "SRK-216<br> ECA Lab",
+            "text": "SRK-216 ECA Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 14, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Class– A Power Amplifier Kits – 3, Class – B Power Amplifier Kits – 3,Oscillator kits -6",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 14, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Class– A Power Amplifier Kits – 3, Class – B Power Amplifier Kits – 3,Oscillator kits -6"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "SRK-212<br> ADC Lab",
+            "text": "SRK-212 ADC Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 6, Multimeters – 5, RF Generator ( 9 KHz – 3 GHz ) – 1, CROs ( 0 – 20 MHz ) – 6, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Spectrum Analyzer( 0 KHz – 3 GHz ) – 2, Radio Receiver Kit – 2, Amplitude Modulation and Demodulation Kit – 3, SSB – SC Modulation &amp; Detector Kit – 2, FM and Demodulation Kit – 2, Verification of Sampling Theorem Kit – 2, Pre-emphasis and De-emphasis Kit – 2, FDM and De Multiplexing Kit – 2, PAM and Demodulation Kit – 1, Pulse width Modulation and Demodulation Kit – 2, Pulse Position Modulation and Demodulation Kit – 2, AGC Characteristics –2, DSB – SC Modulation &amp; Detector Kit – 2,QPSK,BPSK,OFDM kits-1",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 6, Multimeters – 5, RF Generator ( 9 KHz – 3 GHz ) – 1, CROs ( 0 – 20 MHz ) – 6, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Spectrum Analyzer( 0 KHz – 3 GHz ) – 2, Radio Receiver Kit – 2, Amplitude Modulation and Demodulation Kit – 3, SSB – SC Modulation & Detector Kit – 2, FM and Demodulation Kit – 2, Verification of Sampling Theorem Kit – 2, Pre-emphasis and De-emphasis Kit – 2, FDM and De Multiplexing Kit – 2, PAM and Demodulation Kit – 1, Pulse width Modulation and Demodulation Kit – 2, Pulse Position Modulation and Demodulation Kit – 2, AGC Characteristics –2, DSB – SC Modulation & Detector Kit – 2,QPSK,BPSK,OFDM kits-1"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "SRK-211<br> ICA Lab",
+            "text": "SRK-211 ICA Lab"
+          },
+          {
+            "html": "Regulated Power Supply ( 0 – 30 V ) – 10 , Function Generators ( 0 – 1 MHz ) – 8, CROs ( 0 – 20 MHz ) – 8, Multimeters /Voltmeters ( 0-30 V DC ) 8, Schimitt trigger,PLL Miller Sweep generetor-2, Multivibrator kits-10, Voltage Regulator kits -3",
+            "text": "Regulated Power Supply ( 0 – 30 V ) – 10 , Function Generators ( 0 – 1 MHz ) – 8, CROs ( 0 – 20 MHz ) – 8, Multimeters /Voltmeters ( 0-30 V DC ) 8, Schimitt trigger,PLL Miller Sweep generetor-2, Multivibrator kits-10, Voltage Regulator kits -3"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "SRK-203<br> MPMC Lab",
+            "text": "SRK-203 MPMC Lab"
+          },
+          {
+            "html": "Computers – 30, Microprocessor Simulation Software ( Assembler – MASM ) – 30, 8086 Microprocessor Trainer Kit – 18, Microcontroller Simulation Software ( Kiel ) – 30, 8051 Microcontroller Trainer Kit – 10, LCD Display Kit – 3, Keyboard Display Kit – 3, 8 bit ADC&amp; DAC Kit – 3, 8255 interface Card – 3, Interface Cards for 8051 – 10, CROs ( 0 – 20 MHz ) –5",
+            "text": "Computers – 30, Microprocessor Simulation Software ( Assembler – MASM ) – 30, 8086 Microprocessor Trainer Kit – 18, Microcontroller Simulation Software ( Kiel ) – 30, 8051 Microcontroller Trainer Kit – 10, LCD Display Kit – 3, Keyboard Display Kit – 3, 8 bit ADC& DAC Kit – 3, 8255 interface Card – 3, Interface Cards for 8051 – 10, CROs ( 0 – 20 MHz ) –5"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "SRK-226<br> DSP Lab",
+            "text": "SRK-226 DSP Lab"
+          },
+          {
+            "html": "Computer Systems ( MATLAB/SCILAB/OCTAVE or equivalent software in -30 computers and CC Studio in -10 Computers ) – 30, CROs ( 0 – 20 MHz ) –6, Function Generators ( 0 – 1 MHz ) – 9, TMS320C6713/TMS320VC5416 DSP Processor Kits or equivalent ( 6713)– 2 Kits",
+            "text": "Computer Systems ( MATLAB/SCILAB/OCTAVE or equivalent software in -30 computers and CC Studio in -10 Computers ) – 30, CROs ( 0 – 20 MHz ) –6, Function Generators ( 0 – 1 MHz ) – 9, TMS320C6713/TMS320VC5416 DSP Processor Kits or equivalent ( 6713)– 2 Kits"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "SRK-225<br> VLSI &amp; e-Cad Lab",
+            "text": "SRK-225 VLSI & e-Cad Lab"
+          },
+          {
+            "html": "Computer Systems ( 10 Computers with Cadence and 10 Computers with Xilinx Simulation Software ) – 20, Xilinx ISE 9.2i – 10, CPLD/FPGA Trainer – 4 including 2 Zynq Zybo Boards",
+            "text": "Computer Systems ( 10 Computers with Cadence and 10 Computers with Xilinx Simulation Software ) – 20, Xilinx ISE 9.2i – 10, CPLD/FPGA Trainer – 4 including 2 Zynq Zybo Boards"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "SRK-210<br> MWE Lab",
+            "text": "SRK-210 MWE Lab"
+          },
+          {
+            "html": "Klystron/Gunn Diode based Microwave Bench setup including corresponding Power Supply – 5, Gunn Diode based Microwave Bench setup including Gunn Power supply – 2, Micro Ammeter ( 0 – 500 µA ) – 5, VSWR Meter – 3, Microwave Components – 18, Slotted Section – 2, Magic – T Junction – 1, Circulator – 1, Directional Couplers for 2 directivities – 1, Attenuators for 2 different attenuations – 1, Matched Termination – 2, CROs ( 0 – 20 MHz ) – 6, Regulated Power Supplies ( 0 – 30 V ) – 6, Function Generators ( 0 – 1 MHz ) – 6",
+            "text": "Klystron/Gunn Diode based Microwave Bench setup including corresponding Power Supply – 5, Gunn Diode based Microwave Bench setup including Gunn Power supply – 2, Micro Ammeter ( 0 – 500 µA ) – 5, VSWR Meter – 3, Microwave Components – 18, Slotted Section – 2, Magic – T Junction – 1, Circulator – 1, Directional Couplers for 2 directivities – 1, Attenuators for 2 different attenuations – 1, Matched Termination – 2, CROs ( 0 – 20 MHz ) – 6, Regulated Power Supplies ( 0 – 30 V ) – 6, Function Generators ( 0 – 1 MHz ) – 6"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "SRK-319<br> AE Lab",
+            "text": "SRK-319 AE Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Transformers ( 9-0-9V, 500 mA) – 20, Class– A Power Amplifier Kits – 3, Class – B Power Amplifier Kits – 3, clippers &amp; clamper kits-2, oscillator-6 multivibrators-6",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 30 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes -10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 12, Bread Boards – 20, Transformers ( 9-0-9V, 500 mA) – 20, Class– A Power Amplifier Kits – 3, Class – B Power Amplifier Kits – 3, clippers & clamper kits-2, oscillator-6 multivibrators-6"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "SRK-318<br> ADE Lab",
+            "text": "SRK-318 ADE Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 10 , Multimeters – 6, Function Generators ( 0 – 1 MHz ) – 6, CRO -6, DC Voltmeters-6 , DC Ammeters-10, Breadboards-10,bread boards-10,amplifiers-2, CB-Configretion-5kits,CC-Configretion-5kits,CE-Configretions-5kits, zenor-doide characteristic -5kits, Rectifiers -5kits, Amplifier characteristics -5 kits",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 10 , Multimeters – 6, Function Generators ( 0 – 1 MHz ) – 6, CRO -6, DC Voltmeters-6 , DC Ammeters-10, Breadboards-10,bread boards-10,amplifiers-2, CB-Configretion-5kits,CC-Configretion-5kits,CE-Configretions-5kits, zenor-doide characteristic -5kits, Rectifiers -5kits, Amplifier characteristics -5 kits"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "SRK-213<br> DE Lab",
+            "text": "SRK-213 DE Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes – 13, Universal shift Registers-2 Function Generators -10 ,Logic gates triner kits-5, 8×1 multiplexer kits-5, adder subtractor kits -5, Compararter triner kits-5, Binary to Gray- Gray to Binary convertor kits-6,Counter kits-6, Digital logic trainer kits-5",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes – 13, Universal shift Registers-2 Function Generators -10 ,Logic gates triner kits-5, 8×1 multiplexer kits-5, adder subtractor kits -5, Compararter triner kits-5, Binary to Gray- Gray to Binary convertor kits-6,Counter kits-6, Digital logic trainer kits-5"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "SRK-012<br> BEEE Lab",
+            "text": "SRK-012 BEEE Lab"
+          },
+          {
+            "html": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 50 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes –10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 10, Bread Boards – 15, CB-Configuration-5kits,CC-Configuration-5kits,CE-Configuration-5kits, zenor-doide characteristics -5kits Rectifiers -5kits, Amplifier characteristics 5 kits",
+            "text": "DC Regulated Power Supply ( 0 – 30 V ) – 12 , Multimeters – 10, DC Voltmeters ( 0 – 20 V ) – 20, DC Voltmeters ( 0 – 50 V ) – 20, DC Ammeters ( 0 – 200 µA ) – 20, DC Ammeters ( 0 – 200 mA ) – 20, CROs ( 0 – 20 MHz ) – 12, Decade Capacitance Boxes –10, Decade Inductance Boxes – 10, Decade Resistance Boxes – 10, Function Generators ( 0 – 1 MHz ) – 10, Bread Boards – 15, CB-Configuration-5kits,CC-Configuration-5kits,CE-Configuration-5kits, zenor-doide characteristics -5kits Rectifiers -5kits, Amplifier characteristics 5 kits"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

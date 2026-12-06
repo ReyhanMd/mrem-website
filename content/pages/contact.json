@@ -1,0 +1,80 @@
+{
+  "key": "contact",
+  "wpId": 213,
+  "kind": "page",
+  "title": "CONTACT",
+  "oldPath": "/contact/",
+  "sourceUrl": "https://mrem.ac.in/contact/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2023-04-04T08:35:53",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FIND OUR LOCATION"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "REACHING OUR COLLEGE"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "VISIT OUR OFFICE"
+    },
+    {
+      "type": "paragraph",
+      "html": "Medchal Court Road, Beside KLR Venture,<br> Kistapur, Medchal,<br> Hyderabad, Telangana – 501401.",
+      "text": "Medchal Court Road, Beside KLR Venture, Kistapur, Medchal, Hyderabad, Telangana – 501401."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "EMAIL US"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"mailto:info@mrem.ac.in\">info@mrem.ac.in (for Admissions)</a>",
+      "text": "info@mrem.ac.in (for Admissions)"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"mailto:principal@mrem.ac.in\">principal@mrem.ac.in ( For Students Verifications)</a>",
+      "text": "principal@mrem.ac.in ( For Students Verifications)"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "CAREERS"
+    },
+    {
+      "type": "paragraph",
+      "html": "hr@mrem.ac.in",
+      "text": "hr@mrem.ac.in"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "CALL US"
+    },
+    {
+      "type": "paragraph",
+      "html": "+91 9346 00 9393<br> +91 9346 00 9494 ( For Admissions Enquiry )",
+      "text": "+91 9346 00 9393 +91 9346 00 9494 ( For Admissions Enquiry )"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": [
+      "info@mrem.ac.in",
+      "principal@mrem.ac.in"
+    ]
+  },
+  "flags": []
+}

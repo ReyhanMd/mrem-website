@@ -1,0 +1,33 @@
+{
+  "key": "service-rules",
+  "wpId": 227800,
+  "kind": "page",
+  "title": "Service Rules",
+  "oldPath": "/service-rules/",
+  "sourceUrl": "https://mrem.ac.in/service-rules/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-01-27T08:07:41",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/HR-POLICY-1.docx\">View Service Rules, HR Policies</a>",
+      "text": "View Service Rules, HR Policies"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/HR-POLICY-1.docx",
+      "label": "View Service Rules, HR Policies",
+      "ext": "docx"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

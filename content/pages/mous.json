@@ -1,0 +1,30 @@
+{
+  "key": "mous",
+  "wpId": 232886,
+  "kind": "page",
+  "title": "MoU’s",
+  "oldPath": "/mous/",
+  "sourceUrl": "https://mrem.ac.in/mous/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2025-02-24T12:56:08",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "MoU’s"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

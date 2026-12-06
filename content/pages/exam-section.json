@@ -1,0 +1,30 @@
+{
+  "key": "exam-section",
+  "wpId": 210,
+  "kind": "page",
+  "title": "EXAM SECTION",
+  "oldPath": "/exam-section/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-07-01T11:20:44",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "EXAM SECTION"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

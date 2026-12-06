@@ -1,0 +1,511 @@
+{
+  "key": "admissions/admissions",
+  "wpId": 666,
+  "kind": "page",
+  "title": "Admissions",
+  "oldPath": "/admissions/admissions/",
+  "sourceUrl": "https://mrem.ac.in/admissions/admissions/",
+  "parentKey": "admissions",
+  "breadcrumbs": [
+    {
+      "key": "admissions",
+      "title": "ADMISSIONS"
+    }
+  ],
+  "modified": "2026-03-26T11:55:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<strong>&gt; &gt; <a href=\"https://mrem.ac.in/wp-content/uploads/2025/08/Application-for-Catagory-B-2025-26-2.pdf\">B.Tech Admission application form for B Category seats 2025-2026</a></strong> <strong>&gt; &gt; <a href=\"https://mrem.ac.in/wp-content/uploads/2025/08/Cat-B-Notification-2025-26-1.pdf\">B.Tech Admission Notification for B Category seats 2025-2026</a></strong>",
+          "text": "> > B.Tech Admission application form for B Category seats 2025-2026 > > B.Tech Admission Notification for B Category seats 2025-2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>TGEAPCET -2026</strong><br> <strong>Instructions to the Students/ Parents during B.Tech 1st Year Admissions</strong>",
+      "text": "TGEAPCET -2026 Instructions to the Students/ Parents during B.Tech 1st Year Admissions"
+    },
+    {
+      "type": "paragraph",
+      "html": "1. The admission will not be confirmed unless the student completes the self-reporting process on the counselling portal before the due date and prints both the Joining Report and the Allotment Order.",
+      "text": "1. The admission will not be confirmed unless the student completes the self-reporting process on the counselling portal before the due date and prints both the Joining Report and the Allotment Order."
+    },
+    {
+      "type": "paragraph",
+      "html": "2. The admission will be automatically cancelled if the student does not report to the college with the required documents on or before the date mentioned in the Allotment Order, even if the fee has been paid and the Joining Report has been generated.",
+      "text": "2. The admission will be automatically cancelled if the student does not report to the college with the required documents on or before the date mentioned in the Allotment Order, even if the fee has been paid and the Joining Report has been generated."
+    },
+    {
+      "type": "paragraph",
+      "html": "3. The student must follow all the instructions given by the TGEAPCET Convener in the Allotment Order. Even if there is no change in the college in the second/final phase allotment, the student must download the updated Allotment Order after each phase and comply with the instructions mentioned therein.",
+      "text": "3. The student must follow all the instructions given by the TGEAPCET Convener in the Allotment Order. Even if there is no change in the college in the second/final phase allotment, the student must download the updated Allotment Order after each phase and comply with the instructions mentioned therein."
+    },
+    {
+      "type": "paragraph",
+      "html": "4. The student and parent must report to the college and submit all original certificates after the second phase allotment, i.e., between 30/07/2026 and 02/08/2026, or on the last date mentioned in the second phase Allotment Order. Otherwise, the seat will be automatically cancelled. The list of certificates to be submitted is attached. Please ensure that all original documents are scanned using a scanning machine (not a mobile phone) and keep the soft copies with you. (The best practice is to email the documents to yourself, your parents, and siblings.)",
+      "text": "4. The student and parent must report to the college and submit all original certificates after the second phase allotment, i.e., between 30/07/2026 and 02/08/2026, or on the last date mentioned in the second phase Allotment Order. Otherwise, the seat will be automatically cancelled. The list of certificates to be submitted is attached. Please ensure that all original documents are scanned using a scanning machine (not a mobile phone) and keep the soft copies with you. (The best practice is to email the documents to yourself, your parents, and siblings.)"
+    },
+    {
+      "type": "paragraph",
+      "html": "5. The presence of both the student and the parent is mandatory while reporting to the college. The parent’s mobile number is also mandatory. If there is any change in the mobile number, the parent must inform the class coordinator.",
+      "text": "5. The presence of both the student and the parent is mandatory while reporting to the college. The parent’s mobile number is also mandatory. If there is any change in the mobile number, the parent must inform the class coordinator."
+    },
+    {
+      "type": "paragraph",
+      "html": "6. Please keep checking the college website www.mrem.ac.in for all the updates",
+      "text": "6. Please keep checking the college website www.mrem.ac.in for all the updates"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>TG EAPCET -2026 (CHECK LIST OF THE DOCUMENTS TO BE PRODUCED)</strong>",
+      "text": "TG EAPCET -2026 (CHECK LIST OF THE DOCUMENTS TO BE PRODUCED)"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>VERY IMPORTANT:<br> </strong><br> ➢ Keep original soft copies of the Allotment Order, Joining Report, TGEAPCET Hall Ticket, and TGEAPCET Rank Card in your email for future reference. This is very important because you may not be able to download them from the TGEAPCET website after the admission process is completed.<br> ➢ Keep scanned soft copies of your SSC memo, Intermediate memo, Transfer Certificate (TC), all Bonafide Certificates, and RoC form in your email for future reference. Use a scanning machine instead of a mobile phone. If a scanning machine is not available, use apps like Microsoft Lens to scan documents accurately. Ensure documents are scanned in proper lighting and cropped properly.",
+      "text": "VERY IMPORTANT: ➢ Keep original soft copies of the Allotment Order, Joining Report, TGEAPCET Hall Ticket, and TGEAPCET Rank Card in your email for future reference. This is very important because you may not be able to download them from the TGEAPCET website after the admission process is completed. ➢ Keep scanned soft copies of your SSC memo, Intermediate memo, Transfer Certificate (TC), all Bonafide Certificates, and RoC form in your email for future reference. Use a scanning machine instead of a mobile phone. If a scanning machine is not available, use apps like Microsoft Lens to scan documents accurately. Ensure documents are scanned in proper lighting and cropped properly."
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>CERTIFICATE</strong>",
+            "text": "CERTIFICATE"
+          },
+          {
+            "html": "<strong>REQUIRED</strong>",
+            "text": "REQUIRED"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>Orginals</strong>",
+            "text": "Orginals"
+          },
+          {
+            "html": "<strong>Photocopies</strong>",
+            "text": "Photocopies"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "TGEAPCET Allotment Order (Mandatory)",
+            "text": "TGEAPCET Allotment Order (Mandatory)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "TGEAPCET Joining Report copy (Mandatory)",
+            "text": "TGEAPCET Joining Report copy (Mandatory)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Transfer Certificate (T.C) (Mandatory) (The admission will not be confirmed unless you submit the TC)",
+            "text": "Transfer Certificate (T.C) (Mandatory) (The admission will not be confirmed unless you submit the TC)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "S.S.C or its equivalent marks memo (long memo)",
+            "text": "S.S.C or its equivalent marks memo (long memo)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Intermediate or its equivalent memo cum pass certificate (Short memo/ Long memo) (tick the applicable)",
+            "text": "Intermediate or its equivalent memo cum pass certificate (Short memo/ Long memo) (tick the applicable)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "VI to Intermediate (XII) Study Certificates",
+            "text": "VI to Intermediate (XII) Study Certificates"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "TGEAPCET Certificate Verification Acknowledgement (ROC form)",
+            "text": "TGEAPCET Certificate Verification Acknowledgement (ROC form)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Migration Certificate (If applicable)",
+            "text": "Migration Certificate (If applicable)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Photos – 4 (Passport Size)",
+            "text": "Photos – 4 (Passport Size)"
+          },
+          {
+            "html": "√",
+            "text": "√"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Aadhar Card",
+            "text": "Aadhar Card"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "TGEAPCET Rank card",
+            "text": "TGEAPCET Rank card"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "TGEAPCET Hall Ticket",
+            "text": "TGEAPCET Hall Ticket"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Caste Certificate (If applicable)",
+            "text": "Caste Certificate (If applicable)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "EWS Certificate (If applicable)",
+            "text": "EWS Certificate (If applicable)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "Income Certificate (If applicable)",
+            "text": "Income Certificate (If applicable)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "html": "16",
+            "text": "16"
+          },
+          {
+            "html": "NCC / CAP/SG/PH certificate (If applicable)",
+            "text": "NCC / CAP/SG/PH certificate (If applicable)"
+          },
+          {
+            "html": "–",
+            "text": "–"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ELIGIBILITY CRITERIA FOR ADMISSION TO UG / PG PROGRAMME"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Convener Quota:"
+    },
+    {
+      "type": "paragraph",
+      "html": "70% of Admissions are carried out under Convener Quota. To seek admission under this quota into the First Year of 4 year B.Tech course in any branch, he/she must satisfy the following requirements:",
+      "text": "70% of Admissions are carried out under Convener Quota. To seek admission under this quota into the First Year of 4 year B.Tech course in any branch, he/she must satisfy the following requirements:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "A student must have passed the Intermediate Examination of the Board of Intermediate Education, Government of&nbsp;Telangana with Mathematics, Physics and Chemistry as optional subjects, or any other examination recognized by the Government of&nbsp;Telangana&nbsp;as its equivalent.",
+          "text": "A student must have passed the Intermediate Examination of the Board of Intermediate Education, Government of Telangana with Mathematics, Physics and Chemistry as optional subjects, or any other examination recognized by the Government of Telangana as its equivalent."
+        },
+        {
+          "html": "All the eligible candidates for admission into First Year shall have to qualify in the EAMCET Examination conducted by the Govt. of TS.",
+          "text": "All the eligible candidates for admission into First Year shall have to qualify in the EAMCET Examination conducted by the Govt. of TS."
+        },
+        {
+          "html": "The candidates will be admitted by EAMCET Convener strictly in accordance with the rank secured at the Entrance Examination and keeping the rules applicable in view regarding the reservation of seats of various categories of candidates.",
+          "text": "The candidates will be admitted by EAMCET Convener strictly in accordance with the rank secured at the Entrance Examination and keeping the rules applicable in view regarding the reservation of seats of various categories of candidates."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "EAMCET / ICET / PGECET Counseling code: MREM"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Management Quota:"
+    },
+    {
+      "type": "paragraph",
+      "html": "30% of the total seats will be considered under Management Quota. To seek admission under Management Quota, he/she must satisfy the following requirements:",
+      "text": "30% of the total seats will be considered under Management Quota. To seek admission under Management Quota, he/she must satisfy the following requirements:"
+    },
+    {
+      "type": "paragraph",
+      "html": "A student should either have obtained a rank or should have secured a minimum aggregate percentage of 50% in group subjects (Mathematics, Physics and Chemistry) in the Intermediate Examination of the Board of Intermediate Education, Government of Telangana or any other examination recognized by the Government of Telangana as its equivalent.",
+      "text": "A student should either have obtained a rank or should have secured a minimum aggregate percentage of 50% in group subjects (Mathematics, Physics and Chemistry) in the Intermediate Examination of the Board of Intermediate Education, Government of Telangana or any other examination recognized by the Government of Telangana as its equivalent."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "MBA – Eligibility Requirements:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "The Convener admits 70% of the intake to the MBA program based on the ICET rank.",
+          "text": "The Convener admits 70% of the intake to the MBA program based on the ICET rank."
+        },
+        {
+          "html": "The Management admits the remaining 30% under Management quota.",
+          "text": "The Management admits the remaining 30% under Management quota."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "A candidate seeking admission into Two years MBA programme must satisfy the following criteria:",
+      "text": "A candidate seeking admission into Two years MBA programme must satisfy the following criteria:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "A pass in a bachelors degree in any field with 45% marks in aggregate.",
+          "text": "A pass in a bachelors degree in any field with 45% marks in aggregate."
+        },
+        {
+          "html": "Must have qualified in Integrated Common Entrance Test (ICET) conducted by Telangana&nbsp;State Council of Higher Education, Govt of TS.",
+          "text": "Must have qualified in Integrated Common Entrance Test (ICET) conducted by Telangana State Council of Higher Education, Govt of TS."
+        },
+        {
+          "html": "The candidates should satisfy local/non-local status requirement as laid down in the TS Educational institutions (Regulation of Admissions) Order 1974 as amended from time to time.",
+          "text": "The candidates should satisfy local/non-local status requirement as laid down in the TS Educational institutions (Regulation of Admissions) Order 1974 as amended from time to time."
+        },
+        {
+          "html": "The candidates will be admitted strictly in accordance with the merit secured at the ICET.",
+          "text": "The candidates will be admitted strictly in accordance with the merit secured at the ICET."
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/08/Application-for-Catagory-B-2025-26-2.pdf",
+      "label": "B.Tech Admission application form for B Category seats 2025-2026",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/08/Cat-B-Notification-2025-26-1.pdf",
+      "label": "B.Tech Admission Notification for B Category seats 2025-2026",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

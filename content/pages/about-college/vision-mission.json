@@ -1,0 +1,60 @@
+{
+  "key": "about-college/vision-mission",
+  "wpId": 412,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/about-college/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/about-college/vision-mission/",
+  "parentKey": "about-college",
+  "breadcrumbs": [
+    {
+      "key": "about-college",
+      "title": "ABOUT COLLEGE"
+    }
+  ],
+  "modified": "2023-11-29T04:25:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>VISION:</strong>",
+      "text": "VISION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The aspiration is to emerge as a premier institution in technical education<br> to produce competent engineers and management professionals contributing to<br> industry and society.",
+      "text": "The aspiration is to emerge as a premier institution in technical education to produce competent engineers and management professionals contributing to industry and society."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>MISSION:</strong>",
+      "text": "MISSION:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<strong>By Providing the Student Supporting Systems:</strong> To impart updated pedagogical techniques with supportive learning environment and state-of-the-art facilities.",
+          "text": "By Providing the Student Supporting Systems: To impart updated pedagogical techniques with supportive learning environment and state-of-the-art facilities."
+        },
+        {
+          "html": "<strong>By Training the Students as per the Industry Needs:</strong> To cultivate a culture of interdisciplinary approach, problem solving, innovative ecosystem and entrepreneurship by facilitating critical thinking, teamwork and research driven activities with hands-on-learning.",
+          "text": "By Training the Students as per the Industry Needs: To cultivate a culture of interdisciplinary approach, problem solving, innovative ecosystem and entrepreneurship by facilitating critical thinking, teamwork and research driven activities with hands-on-learning."
+        },
+        {
+          "html": "<strong>By Educating the Students about the Society Needs:</strong> To instil ethical, social and environmental values through community engagement, resulting in sustainable development of society.",
+          "text": "By Educating the Students about the Society Needs: To instil ethical, social and environmental values through community engagement, resulting in sustainable development of society."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

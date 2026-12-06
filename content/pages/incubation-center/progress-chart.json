@@ -1,0 +1,137 @@
+{
+  "key": "incubation-center/progress-chart",
+  "wpId": 232511,
+  "kind": "page",
+  "title": "Progress Chart",
+  "oldPath": "/incubation-center/progress-chart/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/progress-chart/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:47:03",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Progress Chart</strong>",
+      "text": "Progress Chart"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Activity</strong>",
+            "text": "Activity"
+          },
+          {
+            "html": "<strong>Frequency</strong>",
+            "text": "Frequency"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Awareness Program",
+            "text": "Awareness Program"
+          },
+          {
+            "html": "Once in a Semester",
+            "text": "Once in a Semester"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Application Process",
+            "text": "Application Process"
+          },
+          {
+            "html": "Once in a Semester",
+            "text": "Once in a Semester"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Departmental Progress Reports",
+            "text": "Departmental Progress Reports"
+          },
+          {
+            "html": "Monthly",
+            "text": "Monthly"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Counselling",
+            "text": "Counselling"
+          },
+          {
+            "html": "Twice in a Month",
+            "text": "Twice in a Month"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mentor Meeting",
+            "text": "Mentor Meeting"
+          },
+          {
+            "html": "Weekly",
+            "text": "Weekly"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Promoters Meeting",
+            "text": "Promoters Meeting"
+          },
+          {
+            "html": "As per&nbsp; Required",
+            "text": "As per Required"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

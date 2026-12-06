@@ -1,0 +1,39 @@
+{
+  "key": "departments/civil-engineering/achievements",
+  "wpId": 225663,
+  "kind": "page",
+  "title": "Achievements",
+  "oldPath": "/departments/civil-engineering/achievements/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/achievements/",
+  "parentKey": "departments/civil-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/civil-engineering",
+      "title": "CIVIL Engineering"
+    }
+  ],
+  "modified": "2022-08-09T09:13:46",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Achievements"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

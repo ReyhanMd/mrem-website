@@ -1,0 +1,827 @@
+[
+  {
+    "id": 226973,
+    "date": "2022-12-28T08:21:29",
+    "date_gmt": "2022-12-28T08:21:29",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226973"
+    },
+    "modified": "2022-12-28T08:21:29",
+    "modified_gmt": "2022-12-28T08:21:29",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "V. Nikhitha<br>20UJ5A0507<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226974,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226973",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226973",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226974"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226973"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226971,
+    "date": "2022-12-28T08:18:39",
+    "date_gmt": "2022-12-28T08:18:39",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226971"
+    },
+    "modified": "2022-12-28T08:18:39",
+    "modified_gmt": "2022-12-28T08:18:39",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Kothagolla Sushmitha<br>20UJ5A0223<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226972,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226971",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226971",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226972"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226971"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226969,
+    "date": "2022-12-28T08:16:55",
+    "date_gmt": "2022-12-28T08:16:55",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226969"
+    },
+    "modified": "2022-12-28T08:16:55",
+    "modified_gmt": "2022-12-28T08:16:55",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "G. Shiva Kumar <br>19UJ1A0209<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226970,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226969",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226969",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226970"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226969"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226967,
+    "date": "2022-12-28T08:15:11",
+    "date_gmt": "2022-12-28T08:15:11",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226967"
+    },
+    "modified": "2022-12-28T08:15:11",
+    "modified_gmt": "2022-12-28T08:15:11",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Devasoth Manohar <br>19UJ1A0206<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226968,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226967",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226967",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226968"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226967"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226965,
+    "date": "2022-12-28T08:13:14",
+    "date_gmt": "2022-12-28T08:13:14",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226965"
+    },
+    "modified": "2023-01-02T09:35:00",
+    "modified_gmt": "2023-01-02T09:35:00",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Bangali Madhura<br>19UJ1A0505<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226966,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226965",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226965",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226966"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226965"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226962,
+    "date": "2022-12-28T08:10:28",
+    "date_gmt": "2022-12-28T08:10:28",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226962"
+    },
+    "modified": "2022-12-28T08:10:56",
+    "modified_gmt": "2022-12-28T08:10:56",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "K.Deepika<br>19UJ1A1221<br>INMOVIDU <br>7LPA"
+    },
+    "featured_media": 226963,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226962",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226962",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226963"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226962"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226960,
+    "date": "2022-12-27T06:35:47",
+    "date_gmt": "2022-12-27T06:35:47",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226960"
+    },
+    "modified": "2022-12-27T06:35:47",
+    "modified_gmt": "2022-12-27T06:35:47",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Srikanth Ghodke<br>20UJ5A0320<br>INTELLIPAAT<br>9LPA"
+    },
+    "featured_media": 226961,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226960",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226960",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226961"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226960"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226958,
+    "date": "2022-12-27T06:34:41",
+    "date_gmt": "2022-12-27T06:34:41",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226958"
+    },
+    "modified": "2023-01-02T09:26:29",
+    "modified_gmt": "2023-01-02T09:26:29",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Talagama Anusha<br>19UJ1A1250<br>INTELLIPAAT<br>9LPA"
+    },
+    "featured_media": 226959,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226958",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226958",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226959"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226958"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226956,
+    "date": "2022-12-27T06:33:16",
+    "date_gmt": "2022-12-27T06:33:16",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226956"
+    },
+    "modified": "2022-12-27T06:33:16",
+    "modified_gmt": "2022-12-27T06:33:16",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "Y. Kavya<br>19UJ1A0428<br>INTELLIPAAT<br>9LPA"
+    },
+    "featured_media": 226957,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226956",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226956",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226957"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226956"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226954,
+    "date": "2022-12-27T06:31:11",
+    "date_gmt": "2022-12-27T06:31:11",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226954"
+    },
+    "modified": "2022-12-27T06:31:11",
+    "modified_gmt": "2022-12-27T06:31:11",
+    "slug": "punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "title": {
+      "rendered": "A. Rohith<br>19UJ1A1206<br>INTELLIPAAT<br>9LPA"
+    },
+    "featured_media": 226955,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226954",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226954",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226955"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226954"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 226276,
+    "date": "2022-10-25T09:44:16",
+    "date_gmt": "2022-10-25T09:44:16",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=placements&#038;p=226276"
+    },
+    "modified": "2022-10-25T11:16:25",
+    "modified_gmt": "2022-10-25T11:16:25",
+    "slug": "punith",
+    "status": "publish",
+    "type": "placements",
+    "link": "https://mrem.ac.in/placements/punith/",
+    "title": {
+      "rendered": "MATTA PUNITH REDDY<br>19UJ1A0441<br>TCS<br>7 LPA"
+    },
+    "featured_media": 226358,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-226276",
+      "placements",
+      "type-placements",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements/226276",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/placements"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/placements"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/226358"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=226276"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

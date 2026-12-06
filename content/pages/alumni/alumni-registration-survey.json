@@ -1,0 +1,72 @@
+{
+  "key": "alumni/alumni-registration-survey",
+  "wpId": 228179,
+  "kind": "page",
+  "title": "Alumni Registration Survey",
+  "oldPath": "/alumni/alumni-registration-survey/",
+  "sourceUrl": "https://mrem.ac.in/alumni/alumni-registration-survey/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2024-01-05T06:49:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Alumni Registration & Survey"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><a href=\"https://mrem.schoolsera.com/esaap/register-alumni.action\">Attachment: Alumni Registration link or Google forms</a> </strong>",
+      "text": "Attachment: Alumni Registration link or Google forms"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Contact"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Mr S Abhishek Yadav, Alumni Relation</em></strong>",
+      "text": "Mr S Abhishek Yadav, Alumni Relation"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Assistant Professor</em></strong>",
+      "text": "Assistant Professor"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Department of IT</em></strong>",
+      "text": "Department of IT"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Coordinator</strong>",
+      "text": "Coordinator"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>9912335277</em></strong>",
+      "text": "9912335277"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://mrem.schoolsera.com/esaap/register-alumni.action",
+      "label": "Attachment: Alumni Registration link or Google forms"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,71 @@
+{
+  "key": "departments/cse-iot/vision-mission",
+  "wpId": 225567,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/cse-iot/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-iot/vision-mission/",
+  "parentKey": "departments/cse-iot",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-iot",
+      "title": "Computer Science & Engineering (Internet of Things-IoT)"
+    }
+  ],
+  "modified": "2023-11-06T10:14:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "<em>To accomplish the aspirations of emerging engineers to attain global intelligence by obtaining computing and design abilities through communication that elevate them to meet the needs of industry, economy, society, environment and global.</em>",
+      "text": "To accomplish the aspirations of emerging engineers to attain global intelligence by obtaining computing and design abilities through communication that elevate them to meet the needs of industry, economy, society, environment and global."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mission:"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. To mold the fresh minds into highly competent IoT application developers by enhancing their knowledge and skills in diverse hardware and software design aspects for covering technologies and multi-disciplinary engineering practices."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em>2. To provide the sate- of- the art facilities to forge the students in industry-ready IoT system development.</em>",
+      "text": "2. To provide the sate- of- the art facilities to forge the students in industry-ready IoT system development."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em>3. To nurture the sense of creativity and innovation to adopt the socio-economic related activities.</em>",
+      "text": "3. To nurture the sense of creativity and innovation to adopt the socio-economic related activities."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em>4. To promote collaboration with the reputed industries to have the best careers.</em>",
+      "text": "4. To promote collaboration with the reputed industries to have the best careers."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em>5. To enable graduates to emerge as independent entrepreneurs and future leaders.</em>",
+      "text": "5. To enable graduates to emerge as independent entrepreneurs and future leaders."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

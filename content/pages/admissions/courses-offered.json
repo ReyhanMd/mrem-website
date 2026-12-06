@@ -1,0 +1,219 @@
+{
+  "key": "admissions/courses-offered",
+  "wpId": 664,
+  "kind": "page",
+  "title": "Courses Offered",
+  "oldPath": "/admissions/courses-offered/",
+  "sourceUrl": "https://mrem.ac.in/admissions/courses-offered/",
+  "parentKey": "admissions",
+  "breadcrumbs": [
+    {
+      "key": "admissions",
+      "title": "ADMISSIONS"
+    }
+  ],
+  "modified": "2025-08-05T08:37:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "UG COURSES :"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>COURSE</strong>",
+            "text": "COURSE"
+          },
+          {
+            "html": "<strong>INTAKE</strong>",
+            "text": "INTAKE"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Computer Science and Engineering",
+            "text": "Computer Science and Engineering"
+          },
+          {
+            "html": "180",
+            "text": "180"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+            "text": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)"
+          },
+          {
+            "html": "180",
+            "text": "180"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Computer Science and Engineering (Data Science)",
+            "text": "Computer Science and Engineering (Data Science)"
+          },
+          {
+            "html": "120",
+            "text": "120"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Information Technology",
+            "text": "Information Technology"
+          },
+          {
+            "html": "60",
+            "text": "60"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Electronics and Communication Engineering",
+            "text": "Electronics and Communication Engineering"
+          },
+          {
+            "html": "120",
+            "text": "120"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Electrical and Electronics Engineering",
+            "text": "Electrical and Electronics Engineering"
+          },
+          {
+            "html": "60",
+            "text": "60"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mechanical Engineering",
+            "text": "Mechanical Engineering"
+          },
+          {
+            "html": "60",
+            "text": "60"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "CIVIL Engineering",
+            "text": "CIVIL Engineering"
+          },
+          {
+            "html": "60",
+            "text": "60"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PG COURSES :"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>COURSE</strong>",
+            "text": "COURSE"
+          },
+          {
+            "html": "<strong>INTAKE</strong>",
+            "text": "INTAKE"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1.",
+            "text": "1."
+          },
+          {
+            "html": "Master of Business Administration(MBA)",
+            "text": "Master of Business Administration(MBA)"
+          },
+          {
+            "html": "240",
+            "text": "240"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "M.Tech Structural Engineering",
+            "text": "M.Tech Structural Engineering"
+          },
+          {
+            "html": "18",
+            "text": "18"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,37 @@
+{
+  "key": "exam-section/exam-results",
+  "wpId": 228060,
+  "kind": "page",
+  "title": "Exam Results",
+  "oldPath": "/exam-section/exam-results/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/exam-results/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2025-11-03T06:30:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mremerp.in/examcell/examresults\">Click to check the latest results</a>",
+      "text": "Click to check the latest results"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://mremerp.in/examcell/examresults",
+      "label": "Click to check the latest results"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

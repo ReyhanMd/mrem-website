@@ -1,0 +1,50 @@
+{
+  "key": "admissions/admission-process",
+  "wpId": 232943,
+  "kind": "page",
+  "title": "ADMISSION Process",
+  "oldPath": "/admissions/admission-process/",
+  "sourceUrl": "https://mrem.ac.in/admissions/admission-process/",
+  "parentKey": "admissions",
+  "breadcrumbs": [
+    {
+      "key": "admissions",
+      "title": "ADMISSIONS"
+    }
+  ],
+  "modified": "2026-04-07T08:26:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/08/TGEAPCET-2025-Important-instructions-to-the-students-and-parents-MREM.pdf",
+      "label": "📥 Instructions to the Students/ Parents during B.Tech 1 st Year Admissions",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/04/EAPCET-2025-26-RANK-ANALYSIS-Categery-wise.pdf",
+      "label": "📥 EAPCET Cut Ranks of 2025-26",
+      "ext": "pdf"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/08/TGEAPCET-2025-Important-instructions-to-the-students-and-parents-MREM.pdf",
+      "label": "📥 Instructions to the Students/ Parents during B.Tech 1 st Year Admissions",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/04/EAPCET-2025-26-RANK-ANALYSIS-Categery-wise.pdf",
+      "label": "📥 EAPCET Cut Ranks of 2025-26",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

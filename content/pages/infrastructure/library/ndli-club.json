@@ -1,0 +1,70 @@
+{
+  "key": "infrastructure/library/ndli-club",
+  "wpId": 233168,
+  "kind": "page",
+  "title": "NDLI Club",
+  "oldPath": "/infrastructure/library/ndli-club/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/ndli-club/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2026-12-04T10:27:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "1. <a href=\"https://mrem.ac.in/wp-content/uploads/2026/12/1-NDLI-Club-Registration-Certificate-2026-27.pdf\">NDLI Club Registration Certificate</a>",
+      "text": "1. NDLI Club Registration Certificate"
+    },
+    {
+      "type": "paragraph",
+      "html": "2. NDLI Account Registration Link<br> (<a href=\"https://www.ndl.gov.in/account/registration\">https://www.ndl.gov.in/account/registration</a>)",
+      "text": "2. NDLI Account Registration Link (https://www.ndl.gov.in/account/registration)"
+    },
+    {
+      "type": "paragraph",
+      "html": "3. NDLI Account Recovery Link (for change password)<br> (<a href=\"https://www.ndl.gov.in/account/recovery\">https://www.ndl.gov.in/account/recovery</a>)",
+      "text": "3. NDLI Account Recovery Link (for change password) (https://www.ndl.gov.in/account/recovery)"
+    },
+    {
+      "type": "paragraph",
+      "html": "4. NDLI Member Login Link<br> (<a href=\"https://club.ndl.iitkgp.ac.in/sign-in\">https://club.ndl.iitkgp.ac.in/sign-in</a>)",
+      "text": "4. NDLI Member Login Link (https://club.ndl.iitkgp.ac.in/sign-in)"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/12/1-NDLI-Club-Registration-Certificate-2026-27.pdf",
+      "label": "NDLI Club Registration Certificate",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://www.ndl.gov.in/account/registration",
+      "label": "https://www.ndl.gov.in/account/registration"
+    },
+    {
+      "href": "https://www.ndl.gov.in/account/recovery",
+      "label": "https://www.ndl.gov.in/account/recovery"
+    },
+    {
+      "href": "https://club.ndl.iitkgp.ac.in/sign-in",
+      "label": "https://club.ndl.iitkgp.ac.in/sign-in"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,113 @@
+{
+  "key": "departments/cse-data-science/laboratories",
+  "wpId": 225531,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/cse-data-science/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-data-science/laboratories/",
+  "parentKey": "departments/cse-data-science",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-data-science",
+      "title": "CSE – Data Science"
+    }
+  ],
+  "modified": "2023-11-11T07:18:54",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CSE (DATA SCIENCE)"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "NAME OF THE LAB",
+            "text": "NAME OF THE LAB"
+          },
+          {
+            "html": "Lab Configuration",
+            "text": "Lab Configuration"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "APJ 109",
+            "text": "APJ 109"
+          },
+          {
+            "html": "Total Number of Clients : 31 IBM Think Centre Configuration : Processor Pentium – IV @ 2.8 GHz, 256 MB RAM, 80 GB SATA Hard disk, CD ROM, 15” CRT Monitor, keyboard, Optical Mouse",
+            "text": "Total Number of Clients : 31 IBM Think Centre Configuration : Processor Pentium – IV @ 2.8 GHz, 256 MB RAM, 80 GB SATA Hard disk, CD ROM, 15” CRT Monitor, keyboard, Optical Mouse"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "SRK 201",
+            "text": "SRK 201"
+          },
+          {
+            "html": "Number of Clients : 61 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor",
+            "text": "Number of Clients : 61 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "SRK 227",
+            "text": "SRK 227"
+          },
+          {
+            "html": "Number of Clients: 36 System Configuration: Lenovo 3156AS4: Intel Pentium 32 -2120 Processor, 2GB DDR3 RAM, 500 GB Hard disk, Intel HD Graphics,17’’ LED Monitor",
+            "text": "Number of Clients: 36 System Configuration: Lenovo 3156AS4: Intel Pentium 32 -2120 Processor, 2GB DDR3 RAM, 500 GB Hard disk, Intel HD Graphics,17’’ LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "SRK 101",
+            "text": "SRK 101"
+          },
+          {
+            "html": "Number of Clients : 61 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM,",
+            "text": "Number of Clients : 61 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM,"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

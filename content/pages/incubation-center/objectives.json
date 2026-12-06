@@ -1,0 +1,54 @@
+{
+  "key": "incubation-center/objectives",
+  "wpId": 231980,
+  "kind": "page",
+  "title": "Objectives",
+  "oldPath": "/incubation-center/objectives/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/objectives/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:45:16",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Main Objectives:</strong>",
+      "text": "Main Objectives:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Nurturing start-ups at an early-stage by offer value-added services viz. legal, financial, technical, IPR and mentoring",
+          "text": "Nurturing start-ups at an early-stage by offer value-added services viz. legal, financial, technical, IPR and mentoring"
+        },
+        {
+          "html": "Establish Fab Lab/ Maker Space for Rapid Prototyping",
+          "text": "Establish Fab Lab/ Maker Space for Rapid Prototyping"
+        },
+        {
+          "html": "Facilitating business networking for better and faster enterprise growth.",
+          "text": "Facilitating business networking for better and faster enterprise growth."
+        },
+        {
+          "html": "Providing “Go-To-Market” platform for commercialization of technologies",
+          "text": "Providing “Go-To-Market” platform for commercialization of technologies"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,39 @@
+{
+  "key": "departments/cse-cyber-security/innovations-in-teaching",
+  "wpId": 229026,
+  "kind": "page",
+  "title": "Innovations in Teaching",
+  "oldPath": "/departments/cse-cyber-security/innovations-in-teaching/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/innovations-in-teaching/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2024-01-27T13:08:20",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Innovations in Teaching"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

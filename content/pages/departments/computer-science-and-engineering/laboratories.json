@@ -1,0 +1,520 @@
+{
+  "key": "departments/computer-science-and-engineering/laboratories",
+  "wpId": 225470,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/computer-science-and-engineering/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/computer-science-and-engineering/laboratories/",
+  "parentKey": "departments/computer-science-and-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/computer-science-and-engineering",
+      "title": "Computer Science and Engineering"
+    }
+  ],
+  "modified": "2023-11-11T07:16:56",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>Sl.No</strong>",
+            "text": "Sl.No"
+          },
+          {
+            "html": "<strong>Name of </strong><strong>the Laboratory</strong>",
+            "text": "Name of the Laboratory"
+          },
+          {
+            "html": "<strong>No. of students per setup (Batch Size)</strong>",
+            "text": "No. of students per setup (Batch Size)"
+          },
+          {
+            "html": "<strong>Name of the Important equipment</strong>",
+            "text": "Name of the Important equipment"
+          },
+          {
+            "html": "<strong>Weekly utilization status (all the courses for which the lab is utilized)</strong>",
+            "text": "Weekly utilization status (all the courses for which the lab is utilized)"
+          },
+          {
+            "html": "<strong>Technical Manpower support</strong>",
+            "text": "Technical Manpower support"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>Name of the Technical Staff</strong>",
+            "text": "Name of the Technical Staff"
+          },
+          {
+            "html": "<strong>Designation</strong>",
+            "text": "Designation"
+          },
+          {
+            "html": "<strong>Qualification</strong>",
+            "text": "Qualification"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Programming for Problem Solving Laboratory <strong>(SRK-101)</strong>",
+            "text": "Programming for Problem Solving Laboratory (SRK-101)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> ZEBRONIC <strong>Processor:</strong> dual core 1.08 GHZ, 2.00 GHZ 4GB RAM<br> 250 GB ,160 GB Hard Disk <strong>Count:</strong> 61 (60-Student Console, 1-Master Console) 15” inches monitors 61 keyboards 61 Mouses <strong>Software:</strong> Computer Systems with C Compiler (Version : Turbo C 3.0) installed 1 LCD Projector(EPSON) with Screen Net work Switches : 3 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: ZEBRONIC Processor: dual core 1.08 GHZ, 2.00 GHZ 4GB RAM 250 GB ,160 GB Hard Disk Count: 61 (60-Student Console, 1-Master Console) 15” inches monitors 61 keyboards 61 Mouses Software: Computer Systems with C Compiler (Version : Turbo C 3.0) installed 1 LCD Projector(EPSON) with Screen Net work Switches : 3 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.P.Kavitha",
+            "text": "Mrs.P.Kavitha"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "IT Workshop Laboratory <strong>(SRK-227)</strong>",
+            "text": "IT Workshop Laboratory (SRK-227)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> ZEBRONIC <strong>Processor:</strong> dual core 1.08 GHZ, 2.00 GHZ 4GB RAM<br> 250 GB,160GB Hard Disk <strong>Count:</strong> 36 (35-Student Console, 1-Master Console) 15”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Internet connectivity and with C,MS Office / Open office 1 LCD Projector(EPSON)&nbsp; withScreen Net work Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: ZEBRONIC Processor: dual core 1.08 GHZ, 2.00 GHZ 4GB RAM 250 GB,160GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 15” Inches Monitors 36 keyboards 36 Mouses Software: Internet connectivity and with C,MS Office / Open office 1 LCD Projector(EPSON) withScreen Net work Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Ms.S.Vijaya Durga",
+            "text": "Ms.S.Vijaya Durga"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "B.TECH(CSE)",
+            "text": "B.TECH(CSE)"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Data Structures Laboratory <strong>(SRK-104)</strong>",
+            "text": "Data Structures Laboratory (SRK-104)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> DELL <strong>Processor:</strong> Intel&nbsp; I3,I5 Processors 8GB RAM, 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console, 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with C Compiler (Version : Turbo C 3.0) installed 1 LCD Projector(BENQ) with Screen Network&nbsp; Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: DELL Processor: Intel I3,I5 Processors 8GB RAM, 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with C Compiler (Version : Turbo C 3.0) installed 1 LCD Projector(BENQ) with Screen Network Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mr.C.Venkataiah",
+            "text": "Mr.C.Venkataiah"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "C++ Programming Laboratory <strong>(SRK-105)</strong>",
+            "text": "C++ Programming Laboratory (SRK-105)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> HP <strong>Processor:</strong> Intel&nbsp; I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:&nbsp; </strong>36(35-Student Console , 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with C Compiler (Version : Turbo C++&nbsp; 3.0) installed 1 LCD Projector (EPSON)with Screen Network&nbsp; Switches : 2 All Systems are connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: HP Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36(35-Student Console , 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with C Compiler (Version : Turbo C++ 3.0) installed 1 LCD Projector (EPSON)with Screen Network Switches : 2 All Systems are connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.Renuka.S.S",
+            "text": "Mrs.Renuka.S.S"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "BCA",
+            "text": "BCA"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Java programming Laboratory <strong>(SRK-105)</strong>",
+            "text": "Java programming Laboratory (SRK-105)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> HP <strong>Processor:&nbsp; </strong>Intel&nbsp; I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong>&nbsp; 36 (35-Student Console, 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> MySQL (Version 5.5) and JDK (Version 11.0) 1 LCD Projector (EPSON)with Screen Network Switches:2 All Systems are connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: HP Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: MySQL (Version 5.5) and JDK (Version 11.0) 1 LCD Projector (EPSON)with Screen Network Switches:2 All Systems are connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.Renuka.S.S",
+            "text": "Mrs.Renuka.S.S"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "BCA",
+            "text": "BCA"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Operating Systems Laboratory <strong>(SRK-103)</strong>",
+            "text": "Operating Systems Laboratory (SRK-103)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> DELL <strong>Processor:</strong>Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count: </strong>36 (35-Student Console, 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with Linux (ubuntu 18) and C (Turbo 3.0) installed 1- LCD Projector(EPSON) with Screen Network&nbsp; Switches: 2 All Systems are Connected in LAN With 100mbps internet connectivity",
+            "text": "Computers-Make: DELL Processor:Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with Linux (ubuntu 18) and C (Turbo 3.0) installed 1- LCD Projector(EPSON) with Screen Network Switches: 2 All Systems are Connected in LAN With 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.P.Kavitha",
+            "text": "Mrs.P.Kavitha"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Database Management System Laboratory <strong>(SRK-104)</strong>",
+            "text": "Database Management System Laboratory (SRK-104)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> DELL <strong>Processor:</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console, 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer systems with&nbsp; OS oracle /mysql&nbsp; (Version 5.5) Installed 1 LCD Projector (EPSON)with Screen Network&nbsp; Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: DELL Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer systems with OS oracle /mysql (Version 5.5) Installed 1 LCD Projector (EPSON)with Screen Network Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mr.C.Venkataiah",
+            "text": "Mr.C.Venkataiah"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Software Engineering Laboratory <strong>(SRK-103)</strong>",
+            "text": "Software Engineering Laboratory (SRK-103)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make</strong>: DELL <strong>Processor</strong>: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console , 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with Rational&nbsp; Rose/Star UML (Version 3.2)/ UML Graph/ Topcased installed 1 LCD Projector (EPSON)with Screen Network&nbsp; Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: DELL Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console , 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with Rational Rose/Star UML (Version 3.2)/ UML Graph/ Topcased installed 1 LCD Projector (EPSON)with Screen Network Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.P.Kavitha",
+            "text": "Mrs.P.Kavitha"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Computer Networks &amp; Web Technologies Laboratory <strong>(SRK-106)</strong>",
+            "text": "Computer Networks & Web Technologies Laboratory (SRK-106)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> HP <strong>Processor :</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong>36 (35-Student Console, 1-Master Console) 15”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> NS2/NS3 installed Linux, Apache, Tomcat Server (Version 8.5), MySQL, PHP, JAVA, JAVA Script, JSP installed 1 LCD Projector (EPSON)with Screen Network&nbsp; Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: HP Processor : Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count:36 (35-Student Console, 1-Master Console) 15” Inches Monitors 36 keyboards 36 Mouses Software: NS2/NS3 installed Linux, Apache, Tomcat Server (Version 8.5), MySQL, PHP, JAVA, JAVA Script, JSP installed 1 LCD Projector (EPSON)with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mr.K.Rakesh",
+            "text": "Mr.K.Rakesh"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "B.TECH(CSE)",
+            "text": "B.TECH(CSE)"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Machine Learning Laboratory <strong>(SRK-105)</strong>",
+            "text": "Machine Learning Laboratory (SRK-105)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> HP <strong>Processor :</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong>36 (35-Student Console,&nbsp; 1-Master Console) 19 “Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with any Python (IDE) (Version 3.9, 3.7, 3.10) software installed 1 LCD Projector (EPSON)with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: HP Processor : Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count:36 (35-Student Console, 1-Master Console) 19 “Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with any Python (IDE) (Version 3.9, 3.7, 3.10) software installed 1 LCD Projector (EPSON)with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.Renuka.S.S",
+            "text": "Mrs.Renuka.S.S"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "BCA",
+            "text": "BCA"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Compiler Design Laboratory <strong>(SRK-104)</strong>",
+            "text": "Compiler Design Laboratory (SRK-104)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-</strong> <strong>Make:</strong> DELL(28),HP(3) <strong>Processor:</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console, 1-Master Console) 19”&nbsp; Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with Linux (ubuntu 18), C (Turbo 3.0) , Lex and Yacc installed 1 LCD Projector (BENQ)with Screen Network&nbsp; Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers- Make: DELL(28),HP(3) Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19” Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with Linux (ubuntu 18), C (Turbo 3.0) , Lex and Yacc installed 1 LCD Projector (BENQ)with Screen Network Switches : 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mr.C.Venkataiah",
+            "text": "Mr.C.Venkataiah"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Software Testing Methodologies Laboratory <strong>(SRK-103)</strong>",
+            "text": "Software Testing Methodologies Laboratory (SRK-103)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> DELL <strong>Processor :</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console,&nbsp; 1-Master Console) 19“ Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with WinRunner (Version 7) and Selenium (Version 4.0) Installed 1 LCD Projector(EPSON) with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: DELL Processor : Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 19“ Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with WinRunner (Version 7) and Selenium (Version 4.0) Installed 1 LCD Projector(EPSON) with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mrs.P.Kavitha",
+            "text": "Mrs.P.Kavitha"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "MCA",
+            "text": "MCA"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Cryptography &amp; Network Security Laboratory <strong>(SRK-106)</strong>",
+            "text": "Cryptography & Network Security Laboratory (SRK-106)"
+          },
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "<strong>Computers-Make:</strong> HP <strong>Processor:</strong> Intel I3,I5 Processors 8GB RAM 500GB Hard Disk <strong>Count:</strong> 36 (35-Student Console,&nbsp; 1-Master Console) 15“ Inches Monitors 36 keyboards 36 Mouses <strong>Software:</strong> Computer Systems with C Compiler (Turbo C 3.0)&nbsp; installed 1 LCD Projector(EPSON) with Screen Network&nbsp; Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity",
+            "text": "Computers-Make: HP Processor: Intel I3,I5 Processors 8GB RAM 500GB Hard Disk Count: 36 (35-Student Console, 1-Master Console) 15“ Inches Monitors 36 keyboards 36 Mouses Software: Computer Systems with C Compiler (Turbo C 3.0) installed 1 LCD Projector(EPSON) with Screen Network Switches: 2 All Systems are Connected in LAN with 100mbps internet connectivity"
+          },
+          {
+            "html": "6hrs",
+            "text": "6hrs"
+          },
+          {
+            "html": "Mr.K.Rakesh",
+            "text": "Mr.K.Rakesh"
+          },
+          {
+            "html": "Lab Assistant",
+            "text": "Lab Assistant"
+          },
+          {
+            "html": "B.TECH(CSE)",
+            "text": "B.TECH(CSE)"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

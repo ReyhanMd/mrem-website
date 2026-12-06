@@ -1,0 +1,63 @@
+{
+  "key": "code-of-conduct",
+  "wpId": 229697,
+  "kind": "page",
+  "title": "Code of Conduct",
+  "oldPath": "/code-of-conduct/",
+  "sourceUrl": "https://mrem.ac.in/code-of-conduct/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-09-20T11:10:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-students.pdf\">Code of Conduct – For Students</a>",
+      "text": "Code of Conduct – For Students"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-teaching-faculty.pdf\">Code of Conduct – For Teaching Faculty</a>",
+      "text": "Code of Conduct – For Teaching Faculty"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-non-teaching-staff.pdf\">Code of Conduct – For Non-Teaching Faculty</a>",
+      "text": "Code of Conduct – For Non-Teaching Faculty"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-administrative-support-staff.pdf\">Code of Conduct – For Administrative Support Staff</a>",
+      "text": "Code of Conduct – For Administrative Support Staff"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-students.pdf",
+      "label": "Code of Conduct – For Students",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-teaching-faculty.pdf",
+      "label": "Code of Conduct – For Teaching Faculty",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-non-teaching-staff.pdf",
+      "label": "Code of Conduct – For Non-Teaching Faculty",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/09/code-of-conduct-administrative-support-staff.pdf",
+      "label": "Code of Conduct – For Administrative Support Staff",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

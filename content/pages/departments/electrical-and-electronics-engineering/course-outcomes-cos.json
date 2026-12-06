@@ -1,0 +1,62 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/course-outcomes-cos",
+  "wpId": 232182,
+  "kind": "page",
+  "title": "EEE – Course Outcomes (COs)",
+  "oldPath": "/departments/electrical-and-electronics-engineering/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/course-outcomes-cos/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-11-14T11:20:26",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R22-7.pdf\">R22</a>",
+      "text": "R22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R18-7.pdf\">R18</a>",
+      "text": "R18"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R16-5.pdf\">R16</a>",
+      "text": "R16"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R22-7.pdf",
+      "label": "R22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R18-7.pdf",
+      "label": "R18",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R16-5.pdf",
+      "label": "R16",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

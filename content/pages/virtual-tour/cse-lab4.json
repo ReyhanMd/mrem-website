@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/cse-lab4",
+  "wpId": 233004,
+  "kind": "page",
+  "title": "CSE Lab4",
+  "oldPath": "/virtual-tour/cse-lab4/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/cse-lab4/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T09:20:36",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749201619710!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYlpJQUF1TTc.!2m2!1d17.6329847974132!2d78.50593283150127!3f40.78!4f0.18000000000000682!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

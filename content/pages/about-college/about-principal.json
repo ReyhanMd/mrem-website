@@ -1,0 +1,74 @@
+{
+  "key": "about-college/about-principal",
+  "wpId": 500,
+  "kind": "page",
+  "title": "Principal",
+  "oldPath": "/about-college/about-principal/",
+  "sourceUrl": "https://mrem.ac.in/about-college/about-principal/",
+  "parentKey": "about-college",
+  "breadcrumbs": [
+    {
+      "key": "about-college",
+      "title": "ABOUT COLLEGE"
+    }
+  ],
+  "modified": "2024-05-22T15:06:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/05/principal-1-1024x1008.jpg",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Dr. M. SREEDHAR REDDY </strong>",
+      "text": "Dr. M. SREEDHAR REDDY"
+    },
+    {
+      "type": "paragraph",
+      "html": "Ph.D (CSE),Ph.D (Mgmt),FIE,MIEEE,LMISTE,LCSI",
+      "text": "Ph.D (CSE),Ph.D (Mgmt),FIE,MIEEE,LMISTE,LCSI"
+    },
+    {
+      "type": "paragraph",
+      "html": "Greetings from <strong>MallaReddy Engineering College and Management Sciences</strong>.",
+      "text": "Greetings from MallaReddy Engineering College and Management Sciences."
+    },
+    {
+      "type": "paragraph",
+      "html": "Institute of Engineering and Technology nurtures and grows young people who pass through its doors and corridors. We, faculty and staff of MREM are committed to fulfill dreams and aspirations of young students who are joining the Institute to become Engineers. We believe Engineers are makers of history. The ideal engineer is a composite ……He is not a scientist, he is not a mathematician, he is not a sociologist or a writer; but he may use the knowledge and techniques of any or all of these disciplines in solving engineering problems for the benefits of society.",
+      "text": "Institute of Engineering and Technology nurtures and grows young people who pass through its doors and corridors. We, faculty and staff of MREM are committed to fulfill dreams and aspirations of young students who are joining the Institute to become Engineers. We believe Engineers are makers of history. The ideal engineer is a composite ……He is not a scientist, he is not a mathematician, he is not a sociologist or a writer; but he may use the knowledge and techniques of any or all of these disciplines in solving engineering problems for the benefits of society."
+    },
+    {
+      "type": "paragraph",
+      "html": "We provide a system of education where by a ‘state of the art technology’ would support a much wider array of content from a worldwide perspective that would take the children of today through such strategically planned experiences, that were drawn from any part of the world and measured up qualitatively as per world standards to prepare world citizens of tomorrow.",
+      "text": "We provide a system of education where by a ‘state of the art technology’ would support a much wider array of content from a worldwide perspective that would take the children of today through such strategically planned experiences, that were drawn from any part of the world and measured up qualitatively as per world standards to prepare world citizens of tomorrow."
+    },
+    {
+      "type": "paragraph",
+      "html": "As Principal my role is to foster an exciting and invigorating learning environment, where students are at the forefront of teaching and learning. Our dedicated staff work and learn together in collegiate teams to maximize student’s potential by implementing highly effective teaching strategies and student support systems. Parents and Care givers are valued partners and are encouraged to be actively involved in the learning of their children.",
+      "text": "As Principal my role is to foster an exciting and invigorating learning environment, where students are at the forefront of teaching and learning. Our dedicated staff work and learn together in collegiate teams to maximize student’s potential by implementing highly effective teaching strategies and student support systems. Parents and Care givers are valued partners and are encouraged to be actively involved in the learning of their children."
+    },
+    {
+      "type": "paragraph",
+      "html": "“We cannot always build the future for our youth, but we can build our youth for the future” And as the cliché goes, last but not the least, I expect all my young MREM<em>ians</em> to focus on their cherished goals and strive hard to accomplish them transcending mediocrity and procrastination. I wish you a very happy and academically highly rewarding student life in MREM and hope that you will be your good deeds enhance the pride and prestige of this institution.",
+      "text": "“We cannot always build the future for our youth, but we can build our youth for the future” And as the cliché goes, last but not the least, I expect all my young MREMians to focus on their cherished goals and strive hard to accomplish them transcending mediocrity and procrastination. I wish you a very happy and academically highly rewarding student life in MREM and hope that you will be your good deeds enhance the pride and prestige of this institution."
+    },
+    {
+      "type": "paragraph",
+      "html": "Warm Regards",
+      "text": "Warm Regards"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/principal-1-1024x1008.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,539 @@
+{
+  "key": "departments/cse-aiml/innovations-in-teaching",
+  "wpId": 229023,
+  "kind": "page",
+  "title": "Innovations in Teaching",
+  "oldPath": "/departments/cse-aiml/innovations-in-teaching/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/innovations-in-teaching/",
+  "parentKey": "departments/cse-aiml",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-aiml",
+      "title": "CSE – AI&ML"
+    }
+  ],
+  "modified": "2024-11-24T06:37:51",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>&nbsp;</strong>At MREM, the faculty is driven to innovate the delivery of lectures using modern and tailored methods. This ensures a more effective transfer of knowledge, leading to improved results. Lessons are formulated in a way that ensures proper presentation to students. The tools, devices, and procedures employed by faculty members have proven to be effective, resulting in better communication and enhanced understanding by students. Some tools are already part of ICT but are adapted to suit the content and target audience.",
+      "text": "At MREM, the faculty is driven to innovate the delivery of lectures using modern and tailored methods. This ensures a more effective transfer of knowledge, leading to improved results. Lessons are formulated in a way that ensures proper presentation to students. The tools, devices, and procedures employed by faculty members have proven to be effective, resulting in better communication and enhanced understanding by students. Some tools are already part of ICT but are adapted to suit the content and target audience."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Innovations by the Faculty in Teaching and Learning:</strong>",
+      "text": "Innovations by the Faculty in Teaching and Learning:"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Traditional Teaching Method:</strong>&nbsp; “chalk-and-talk” method and LCD projector transparencies. This learning perspective is a popular&nbsp;technique, which has been used for decades as an educational strategy in all institutions of learning.",
+      "text": "Traditional Teaching Method: “chalk-and-talk” method and LCD projector transparencies. This learning perspective is a popular technique, which has been used for decades as an educational strategy in all institutions of learning."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Chalk-and-talk</strong>",
+      "text": "Chalk-and-talk"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P1.jpeg",
+      "alt": "P1"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject: Data Base management System</strong>",
+      "text": "Subject: Data Base management System"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic: E-R model</strong>",
+      "text": "Topic: E-R model"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM): chalk-and-talk</strong>",
+      "text": "Teaching Learning Method (TLM): chalk-and-talk"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description: Chalk and Talk representations of E-R model, such as entities,</strong>",
+      "text": "Description: Chalk and Talk representations of E-R model, such as entities,"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Attributes and relationship between those entities can help to draw a graphical representation.</strong>",
+      "text": "Attributes and relationship between those entities can help to draw a graphical representation."
+    },
+    {
+      "type": "paragraph",
+      "html": "The main objective of this innovation process is to&nbsp;make teaching More Effective<strong>.</strong>",
+      "text": "The main objective of this innovation process is to make teaching More Effective."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Visualization:</strong>Utilizing visualization to bring academic concepts to life through practical learning experiences, including photos and videos.Microsoft Power Point is a presentation software program that is commonly used in both businesses and classrooms. Built-in professional looking graphics and tools allow even the most novice user to create impressive visual presentations.",
+          "text": "Visualization:Utilizing visualization to bring academic concepts to life through practical learning experiences, including photos and videos.Microsoft Power Point is a presentation software program that is commonly used in both businesses and classrooms. Built-in professional looking graphics and tools allow even the most novice user to create impressive visual presentations."
+        },
+        {
+          "html": "<strong> Cooperative Learning:</strong>Encouraging cooperative learning among students with varying abilities, promoting group work and knowledge sharing.",
+          "text": "Cooperative Learning:Encouraging cooperative learning among students with varying abilities, promoting group work and knowledge sharing."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P2.jpeg",
+      "alt": "P2"
+    },
+    {
+      "type": "paragraph",
+      "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Knowledge Sharing",
+      "text": "Knowledge Sharing"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject: Operating Systems</strong>",
+      "text": "Subject: Operating Systems"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic: Dead locks</strong>",
+      "text": "Topic: Dead locks"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM): &nbsp;chalk-and-talk.</strong>",
+      "text": "Teaching Learning Method (TLM): chalk-and-talk."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description: </strong>Knowledge Sharing on a <strong>deadlock</strong> is a situation that occurs in a multi-threaded or multi-process system where two or more processes are blocked indefinitely because they are each waiting for the other to release resources.",
+      "text": "Description: Knowledge Sharing on a deadlock is a situation that occurs in a multi-threaded or multi-process system where two or more processes are blocked indefinitely because they are each waiting for the other to release resources."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Inquiry-Based Instruction:</strong>&nbsp;Posting thought-provoking questions to stimulate independent thinking and foster independent learners.",
+          "text": "Inquiry-Based Instruction: Posting thought-provoking questions to stimulate independent thinking and foster independent learners."
+        },
+        {
+          "html": "<strong>Behaviour Management:</strong>&nbsp;Implementing effective strategies to manage behaviour, ensuring equal opportunities for all students to reach their full potential.",
+          "text": "Behaviour Management: Implementing effective strategies to manage behaviour, ensuring equal opportunities for all students to reach their full potential."
+        },
+        {
+          "html": "<strong>Professional Development:</strong>&nbsp;Encouraging continuous learning and growth among faculty members.",
+          "text": "Professional Development: Encouraging continuous learning and growth among faculty members."
+        },
+        {
+          "html": "<strong>Retrieving Information:</strong>&nbsp;Encouraging students to retrieve knowledge from various subjects and interconnect it with future topics, for instance, through the use of mind maps.",
+          "text": "Retrieving Information: Encouraging students to retrieve knowledge from various subjects and interconnect it with future topics, for instance, through the use of mind maps."
+        },
+        {
+          "html": "<strong>Test, Quiz, Interaction:</strong>&nbsp;Incorporating quizzes for knowledge retention and self-assessment, providing valuable data on the effectiveness of the learning module.",
+          "text": "Test, Quiz, Interaction: Incorporating quizzes for knowledge retention and self-assessment, providing valuable data on the effectiveness of the learning module."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P3.jpeg",
+      "alt": "P3"
+    },
+    {
+      "type": "paragraph",
+      "html": "Quiz on Computer Networks",
+      "text": "Quiz on Computer Networks"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject: Computer networks.</strong>",
+      "text": "Subject: Computer networks."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic: OSI Layers.</strong>",
+      "text": "Topic: OSI Layers."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM): &nbsp;Physical model.</strong>",
+      "text": "Teaching Learning Method (TLM): Physical model."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description: </strong>Here’s a quiz on Computer networks. It covers a range of topics from OSI layers and Transmission media and more.",
+      "text": "Description: Here’s a quiz on Computer networks. It covers a range of topics from OSI layers and Transmission media and more."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Multimedia and Online Resources:</strong>&nbsp;Incorporating Multimedia and Digital Assets: Integrate a range of multimedia elements such as videos, animations, interactive simulations, and online platforms to enrich the learning process. Leverage e-books, forums, and educational websites as supplementary resources, offering students further avenues for independent study and research.",
+          "text": "Multimedia and Online Resources: Incorporating Multimedia and Digital Assets: Integrate a range of multimedia elements such as videos, animations, interactive simulations, and online platforms to enrich the learning process. Leverage e-books, forums, and educational websites as supplementary resources, offering students further avenues for independent study and research."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "Learning through visuals.",
+      "text": "Learning through visuals."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P4.jpeg",
+      "alt": "P4"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Repeat to Retain:</strong>&nbsp;Offering overviews of previously taught topics to reinforce learning.",
+          "text": "Repeat to Retain: Offering overviews of previously taught topics to reinforce learning."
+        },
+        {
+          "html": "<strong>Real-World Application:</strong>&nbsp;Linking topics to real-world problems, making learning relevant and practical.",
+          "text": "Real-World Application: Linking topics to real-world problems, making learning relevant and practical."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "Figure: Teaching with the Physical Model.",
+      "text": "Figure: Teaching with the Physical Model."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject: Cryptography and Network Security.</strong>",
+      "text": "Subject: Cryptography and Network Security."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic: RSA Algorithm.</strong>",
+      "text": "Topic: RSA Algorithm."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM): Physical model.</strong>",
+      "text": "Teaching Learning Method (TLM): Physical model."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description: </strong>The <strong>RSA algorithm</strong> is a widely used public-key cryptosystem that enables secure data transmission. It is based on the mathematical properties of large prime numbers and their ability to generate both public and private keys.",
+      "text": "Description: The RSA algorithm is a widely used public-key cryptosystem that enables secure data transmission. It is based on the mathematical properties of large prime numbers and their ability to generate both public and private keys."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Higher Blooms Taxonomy Objectives:</strong>&nbsp;Creating opportunities for higher-order thinking and problem-solving skills. In developing student learning outcomes, it’s crucial to differentiate between broad course goals and specific learning objectives. The former focuses on the content the instructor intends to convey, while the latter emphasizes what students will know or be able to do by the end of the learning experience.",
+          "text": "Higher Blooms Taxonomy Objectives: Creating opportunities for higher-order thinking and problem-solving skills. In developing student learning outcomes, it’s crucial to differentiate between broad course goals and specific learning objectives. The former focuses on the content the instructor intends to convey, while the latter emphasizes what students will know or be able to do by the end of the learning experience."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Faculty aims for students to:</strong>",
+      "text": "Faculty aims for students to:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "a)&nbsp;<strong>Have Access to Coursework 24/7:</strong>Through the Internet and subject groups, ensuring continuous learning opportunities.",
+          "text": "a) Have Access to Coursework 24/7:Through the Internet and subject groups, ensuring continuous learning opportunities."
+        },
+        {
+          "html": "b)&nbsp;<strong>Embrace Online Learning:</strong>Recognizing the prevalence and effectiveness of online education.",
+          "text": "b) Embrace Online Learning:Recognizing the prevalence and effectiveness of online education."
+        },
+        {
+          "html": "c)&nbsp;<strong>Maintain a Repository of Materials:</strong>Organizing, managing, and linking course files to enhance learning.",
+          "text": "c) Maintain a Repository of Materials:Organizing, managing, and linking course files to enhance learning."
+        },
+        {
+          "html": "d)&nbsp;<strong>Participate in Subject Groups:</strong>Encouraging collaborative learning environments.",
+          "text": "d) Participate in Subject Groups:Encouraging collaborative learning environments."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Student-Centric Teaching-Learning Process:</strong>&nbsp;The Faculty innovations in teaching and learning encompass the following aspects:",
+          "text": "Student-Centric Teaching-Learning Process: The Faculty innovations in teaching and learning encompass the following aspects:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Focused Group Study:</strong>&nbsp;Students are organized into specific groups and given particular topics to delve into using resources like library books, the internet, and journals. They then discuss their findings in class, guided by the teacher. The aim is to create a safe space for open discussion, ensuring participants feel comfortable expressing their opinions.<br>",
+          "text": "Focused Group Study: Students are organized into specific groups and given particular topics to delve into using resources like library books, the internet, and journals. They then discuss their findings in class, guided by the teacher. The aim is to create a safe space for open discussion, ensuring participants feel comfortable expressing their opinions."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P5.jpeg",
+      "alt": "P5"
+    },
+    {
+      "type": "paragraph",
+      "html": "Sample Group Study Photograph",
+      "text": "Sample Group Study Photograph"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Simulation Classes and Virtual Labs:</strong>&nbsp;We utilize e-content, including animations and visuals from platforms like YouTube, to provide a comprehensive understanding of concepts. This approach combines theory, practice, and feedback, allowing students to grasp the practical applications of what they learn.",
+          "text": "Simulation Classes and Virtual Labs: We utilize e-content, including animations and visuals from platforms like YouTube, to provide a comprehensive understanding of concepts. This approach combines theory, practice, and feedback, allowing students to grasp the practical applications of what they learn."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<br> Virtual Lab by IIT Kharagpur.",
+      "text": "Virtual Lab by IIT Kharagpur."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P6.jpeg",
+      "alt": "P6"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject: Web Technologies</strong>",
+      "text": "Subject: Web Technologies"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic: Java Script</strong>",
+      "text": "Topic: Java Script"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM): Virtual Lab (ICT Tool)</strong>",
+      "text": "Teaching Learning Method (TLM): Virtual Lab (ICT Tool)"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description: </strong>JavaScript is one of the core technologies used in web development, alongside HTML and CSS. It is a powerful, dynamic programming language that allows you to create interactive and functional websites. JavaScript is primarily used for front-end development (client-side), but it can also be used on the server-side with technologies like Node.js.",
+      "text": "Description: JavaScript is one of the core technologies used in web development, alongside HTML and CSS. It is a powerful, dynamic programming language that allows you to create interactive and functional websites. JavaScript is primarily used for front-end development (client-side), but it can also be used on the server-side with technologies like Node.js."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Web-Based Learning:</strong>&nbsp;The internet serves as a vast resource for information and media, allowing students to create self-directed learning environments. Its interactivity enables learners to gather pertinent information, aiding them in achieving their learning goals. Our campus provides round-the-clock internet access to facilitate uninterrupted learning.",
+          "text": "Web-Based Learning: The internet serves as a vast resource for information and media, allowing students to create self-directed learning environments. Its interactivity enables learners to gather pertinent information, aiding them in achieving their learning goals. Our campus provides round-the-clock internet access to facilitate uninterrupted learning."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "NPTEL Video Lecture",
+      "text": "NPTEL Video Lecture"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P7.jpeg",
+      "alt": "P7"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Pedagogical Initiatives:</strong>&nbsp;In addition to conventional teaching methods, we incorporate various techniques like visual aids, real-world examples, group assignments, and interactive discussions to enrich the learning experience.",
+          "text": "Pedagogical Initiatives: In addition to conventional teaching methods, we incorporate various techniques like visual aids, real-world examples, group assignments, and interactive discussions to enrich the learning experience."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Group Discussions:</strong>&nbsp;These sessions are designed to foster problem-solving skills through simulations and collaborative efforts.",
+          "text": "Group Discussions: These sessions are designed to foster problem-solving skills through simulations and collaborative efforts."
+        },
+        {
+          "html": "<strong>Quality Laboratory Experiments:</strong>&nbsp;Our labs are equipped with state-of-the-art equipment and follow standardized procedures. Students work in small groups, maintaining detailed records of their experiments. Teachers provide immediate feedback, ensuring a thorough understanding.",
+          "text": "Quality Laboratory Experiments: Our labs are equipped with state-of-the-art equipment and follow standardized procedures. Students work in small groups, maintaining detailed records of their experiments. Teachers provide immediate feedback, ensuring a thorough understanding."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Student Assessment:</strong>We analyze unit and class test results to identify both struggling and high-achieving students.",
+          "text": "Student Assessment:We analyze unit and class test results to identify both struggling and high-achieving students."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong>Support for Weak Students:</strong>&nbsp;We offer regular counselling and mentorship, closely monitoring their progress and arranging extra classes for subjects they struggle with. Study groups with brighter peers and an emphasis on attendance help strengthen their performance.",
+          "text": "Support for Weak Students: We offer regular counselling and mentorship, closely monitoring their progress and arranging extra classes for subjects they struggle with. Study groups with brighter peers and an emphasis on attendance help strengthen their performance."
+        },
+        {
+          "html": "<strong>Support for Bright Students:</strong>&nbsp;We challenge high-performing students with advanced assignments and encourage their participation in external events, such as seminars, conferences, and competitions. Additionally, we promote their involvement in research and mentorship of peers.",
+          "text": "Support for Bright Students: We challenge high-performing students with advanced assignments and encourage their participation in external events, such as seminars, conferences, and competitions. Additionally, we promote their involvement in research and mentorship of peers."
+        },
+        {
+          "html": "<strong>Teaching through social media platforms:&nbsp;</strong>Social media platforms are being included into MREM institution educational systems to enhance student life in general and contact with peers in particular. It gives institutions a quick and simple way to communicate with students and lets them give and receive feedback. Over the past ten years, social media usage has increased dramatically since, according to current Statistics, practically all college students use some kind of social networking website. Research indicates that 99% of college students utilize social media sites like Facebook, YouTube, and Twitter, which are frequently used by educational institutions to communicate with students and easily give information. Schools also believe that using technology to communicate information is essential to students’ progress.",
+          "text": "Teaching through social media platforms: Social media platforms are being included into MREM institution educational systems to enhance student life in general and contact with peers in particular. It gives institutions a quick and simple way to communicate with students and lets them give and receive feedback. Over the past ten years, social media usage has increased dramatically since, according to current Statistics, practically all college students use some kind of social networking website. Research indicates that 99% of college students utilize social media sites like Facebook, YouTube, and Twitter, which are frequently used by educational institutions to communicate with students and easily give information. Schools also believe that using technology to communicate information is essential to students’ progress."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong> Project-Based Learning: </strong>Encourage students to work on hands-on projects that require them to apply theirknowledgeandskillstosolvereal-worldproblems.Thisapproachpromotesactivelearning,collaboration,andcriticalthinking.",
+          "text": "Project-Based Learning: Encourage students to work on hands-on projects that require them to apply theirknowledgeandskillstosolvereal-worldproblems.Thisapproachpromotesactivelearning,collaboration,andcriticalthinking."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<br> Students explaining the projects.",
+      "text": "Students explaining the projects."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P8.jpeg",
+      "alt": "P8"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong> Industry Internships:</strong>",
+          "text": "Industry Internships:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "Facilitate internships or cooperative education programs with local IT companies. Internships provide students with real-world work experience, exposure to industry practices, and networking opportunity.",
+      "text": "Facilitate internships or cooperative education programs with local IT companies. Internships provide students with real-world work experience, exposure to industry practices, and networking opportunity."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P9.jpeg",
+      "alt": "P9"
+    },
+    {
+      "type": "paragraph",
+      "html": "Visualization: Python Programming",
+      "text": "Visualization: Python Programming"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Subject:</strong>Python Programming",
+      "text": "Subject:Python Programming"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Topic:</strong> conditional statements in python",
+      "text": "Topic: conditional statements in python"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Teaching Learning Method (TLM):</strong> Visualization (ICT Tool)",
+      "text": "Teaching Learning Method (TLM): Visualization (ICT Tool)"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Description:</strong> In Python, conditional statements are used to execute specific blocks of code based on certain conditions. The most common conditional statements are if, elif, and else.",
+      "text": "Description: In Python, conditional statements are used to execute specific blocks of code based on certain conditions. The most common conditional statements are if, elif, and else."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "Industrial visit is a very important stage of the professional courses where students get an opportunity to real-time experience to visualize, analyse the academic part practically. And the experience is beyond the academics ‘part.",
+          "text": "Industrial visit is a very important stage of the professional courses where students get an opportunity to real-time experience to visualize, analyse the academic part practically. And the experience is beyond the academics ‘part."
+        },
+        {
+          "html": "Practical knowledge is well improved by doing industrial visits consistently and periodically",
+          "text": "Practical knowledge is well improved by doing industrial visits consistently and periodically"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "III. This enables the students to get interacted with working processionals that builds their career in getting the placement very easily.",
+      "text": "III. This enables the students to get interacted with working processionals that builds their career in getting the placement very easily."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/P10.jpeg",
+      "alt": "P10"
+    },
+    {
+      "type": "paragraph",
+      "html": "Industrial visit",
+      "text": "Industrial visit"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<strong> Active Learning:</strong> Move away from passive lectures and involve students in active participation. Use techniques such as group discussions, debates, case studies, and demonstrations. Encourage students to ask questions, explore concepts, and engage in problem-solving exercises.",
+          "text": "Active Learning: Move away from passive lectures and involve students in active participation. Use techniques such as group discussions, debates, case studies, and demonstrations. Encourage students to ask questions, explore concepts, and engage in problem-solving exercises."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P1.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P2.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P3.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P4.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P5.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P6.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P7.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P8.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P9.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/P10.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

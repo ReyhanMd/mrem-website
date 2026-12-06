@@ -1,0 +1,35 @@
+{
+  "key": "exam-section/consolidated-internal-marks",
+  "wpId": 228067,
+  "kind": "page",
+  "title": "Consolidated Internal Marks",
+  "oldPath": "/exam-section/consolidated-internal-marks/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/consolidated-internal-marks/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2024-11-24T09:35:42",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Consolidated Internal Marks"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

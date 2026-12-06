@@ -1,0 +1,41 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/vision",
+  "wpId": 232526,
+  "kind": "page",
+  "title": "Vision",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/vision/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/vision/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-11-23T18:47:43",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>VISION </strong>",
+      "text": "VISION"
+    },
+    {
+      "type": "paragraph",
+      "html": "To Promote Quality Culuture and Sustenance in academics and administrative Process for holistic Development of the Institution.",
+      "text": "To Promote Quality Culuture and Sustenance in academics and administrative Process for holistic Development of the Institution."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

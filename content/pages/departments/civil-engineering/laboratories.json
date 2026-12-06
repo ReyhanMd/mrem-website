@@ -1,0 +1,528 @@
+{
+  "key": "departments/civil-engineering/laboratories",
+  "wpId": 225659,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/civil-engineering/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/laboratories/",
+  "parentKey": "departments/civil-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/civil-engineering",
+      "title": "CIVIL Engineering"
+    }
+  ],
+  "modified": "2022-08-16T10:49:10",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIVIL ENGINEERING"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "YEAR",
+            "text": "YEAR"
+          },
+          {
+            "html": "SEM",
+            "text": "SEM"
+          },
+          {
+            "html": "LAB NAME",
+            "text": "LAB NAME"
+          },
+          {
+            "html": "ROOM NO",
+            "text": "ROOM NO"
+          },
+          {
+            "html": "MAJOR EQUIPMENT",
+            "text": "MAJOR EQUIPMENT"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "SURVEYING LAB -I",
+            "text": "SURVEYING LAB -I"
+          },
+          {
+            "html": "APJ-118",
+            "text": "APJ-118"
+          },
+          {
+            "html": "CHAINS,TAPES,RANGING RODS,CROSS STAFF,ARROWS, COMPASSES,TRIPODS,OPTICAL SQUARE, PLANE TABLES,ALIDADE,PLUMBING FORK,TROUGH COMPASSES, LEVELLING INSTRUMENTS AND LEVELLING STAVES, BOXSEXTANT,PLANIMETER, THEODEOLITE, TOTAL STATION",
+            "text": "CHAINS,TAPES,RANGING RODS,CROSS STAFF,ARROWS, COMPASSES,TRIPODS,OPTICAL SQUARE, PLANE TABLES,ALIDADE,PLUMBING FORK,TROUGH COMPASSES, LEVELLING INSTRUMENTS AND LEVELLING STAVES, BOXSEXTANT,PLANIMETER, THEODEOLITE, TOTAL STATION"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "STRENGTH OF MATERIALS",
+            "text": "STRENGTH OF MATERIALS"
+          },
+          {
+            "html": "APJ-007",
+            "text": "APJ-007"
+          },
+          {
+            "html": "UTM, TORSION TEST, BRINELLS HARDNESS TEST, COMPRESSION TESTING MACHINE, ROCKWELLS HARDNESS TEST, IZOD IMPACT TEST, ELECTRICAL RESISTANCE GUAGE, CONTINOUS BEAM SETUP, BEAM SETUP FOR MAXWELL THEOREM VERIFICATION, SHEAR TESTING MACHINE, SPRING TESTING MACHINE.",
+            "text": "UTM, TORSION TEST, BRINELLS HARDNESS TEST, COMPRESSION TESTING MACHINE, ROCKWELLS HARDNESS TEST, IZOD IMPACT TEST, ELECTRICAL RESISTANCE GUAGE, CONTINOUS BEAM SETUP, BEAM SETUP FOR MAXWELL THEOREM VERIFICATION, SHEAR TESTING MACHINE, SPRING TESTING MACHINE."
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "COMPUTER AIDED DRAFTING -I",
+            "text": "COMPUTER AIDED DRAFTING -I"
+          },
+          {
+            "html": "APJ-117",
+            "text": "APJ-117"
+          },
+          {
+            "html": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING",
+            "text": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "SURVEYING LAB -II",
+            "text": "SURVEYING LAB -II"
+          },
+          {
+            "html": "APJ-118",
+            "text": "APJ-118"
+          },
+          {
+            "html": "CHAINS,TAPES,RANGING RODS,CROSS STAFF,ARROWS, COMPASSES,TRIPODS,OPTICAL SQUARE, PLANE TABLES,ALIDADE,PLUMBING FORK,TROUGH COMPASSES, LEVELLING INSTRUMENTS AND LEVELLING STAVES, BOXSEXTANT,PLANIMETER, THEODEOLITE, TOTAL STATION",
+            "text": "CHAINS,TAPES,RANGING RODS,CROSS STAFF,ARROWS, COMPASSES,TRIPODS,OPTICAL SQUARE, PLANE TABLES,ALIDADE,PLUMBING FORK,TROUGH COMPASSES, LEVELLING INSTRUMENTS AND LEVELLING STAVES, BOXSEXTANT,PLANIMETER, THEODEOLITE, TOTAL STATION"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "ENGINEERING GEOLOGY",
+            "text": "ENGINEERING GEOLOGY"
+          },
+          {
+            "html": "APJ-116",
+            "text": "APJ-116"
+          },
+          {
+            "html": "ROCK SPECIMENS, MINERAL SPECIMENS, MODELS OF STRUCTURAL GEOLOGY, GEOLOGICAL MAPS OF INDIA",
+            "text": "ROCK SPECIMENS, MINERAL SPECIMENS, MODELS OF STRUCTURAL GEOLOGY, GEOLOGICAL MAPS OF INDIA"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "FLUID MECHANICS – I",
+            "text": "FLUID MECHANICS – I"
+          },
+          {
+            "html": "APJ-009",
+            "text": "APJ-009"
+          },
+          {
+            "html": "DISCHARGE FROM ORIFICE SETUP, MOUTHPIECE SETUP FOR DISCHARGE, RECTANGULAR/TRIANGULAR/ TREPIZOIDAL NOTCH SETUP, FRICTION FACTOR SETUP, VENTURIMETER SETUP, ORIFICEMETER SETUP, SUDDEN CONTRACTION, SUDDEN EXPANSION, BERNOULLI’S APPARATUS, WATER HAMMER SETUP",
+            "text": "DISCHARGE FROM ORIFICE SETUP, MOUTHPIECE SETUP FOR DISCHARGE, RECTANGULAR/TRIANGULAR/ TREPIZOIDAL NOTCH SETUP, FRICTION FACTOR SETUP, VENTURIMETER SETUP, ORIFICEMETER SETUP, SUDDEN CONTRACTION, SUDDEN EXPANSION, BERNOULLI’S APPARATUS, WATER HAMMER SETUP"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "CONCRETE TECHNOLOGY",
+            "text": "CONCRETE TECHNOLOGY"
+          },
+          {
+            "html": "APJ-012",
+            "text": "APJ-012"
+          },
+          {
+            "html": "SPECIFIC GRAVITY BOTTLE,VICAT APPARATUS, SETTING TIMES OF CEMENT, SOUNDNESS TEST OF CEMENT, BULKING OF FA MEASURING JARS, SP.GR OF FA, CA PYCNOMETER, IS METHOD OF MIX DESIGN FOR NORMAL CONCRETE, SLUMP CONE APPARATUS, COMPACTION FACTOR, VEE-BEE CONSISTOMETER, NON DESTRUCTIVE TESTS APPARATUS,FLOAT TABLE, V-FUNNEL, T5-TEST, J-RING, L-BOX, FLEXURE TESTING OF BEAM,COMPRESSIVE STRENGTH OF CONCRETE 150MM SIZE CUBE.",
+            "text": "SPECIFIC GRAVITY BOTTLE,VICAT APPARATUS, SETTING TIMES OF CEMENT, SOUNDNESS TEST OF CEMENT, BULKING OF FA MEASURING JARS, SP.GR OF FA, CA PYCNOMETER, IS METHOD OF MIX DESIGN FOR NORMAL CONCRETE, SLUMP CONE APPARATUS, COMPACTION FACTOR, VEE-BEE CONSISTOMETER, NON DESTRUCTIVE TESTS APPARATUS,FLOAT TABLE, V-FUNNEL, T5-TEST, J-RING, L-BOX, FLEXURE TESTING OF BEAM,COMPRESSIVE STRENGTH OF CONCRETE 150MM SIZE CUBE."
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "HYDRALICS AND HYDRALIC MACHINARY",
+            "text": "HYDRALICS AND HYDRALIC MACHINARY"
+          },
+          {
+            "html": "APJ-009",
+            "text": "APJ-009"
+          },
+          {
+            "html": "PELTON WHEEL SETUP, FRANCIS TURBINE SETUP, SINGLE AND MULTI STAGE CENTRIFUGAL PUMPS, RECIPROCATING PUMP, HYDRALIC JUMP, IMPACT OF JETS",
+            "text": "PELTON WHEEL SETUP, FRANCIS TURBINE SETUP, SINGLE AND MULTI STAGE CENTRIFUGAL PUMPS, RECIPROCATING PUMP, HYDRALIC JUMP, IMPACT OF JETS"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "GEOGRAPHICAL INFORMATION SYSTEM",
+            "text": "GEOGRAPHICAL INFORMATION SYSTEM"
+          },
+          {
+            "html": "APJ-117",
+            "text": "APJ-117"
+          },
+          {
+            "html": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING, GIS SOFTWARE",
+            "text": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING, GIS SOFTWARE"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "SOIL MECHANICS",
+            "text": "SOIL MECHANICS"
+          },
+          {
+            "html": "APJ-003",
+            "text": "APJ-003"
+          },
+          {
+            "html": "CBR TESTING MACHINE, TRIAXIAL TESTING MACHINE, DIRECT SHEAR TESTING MACHINE, UNCONFINED COMPRESSION TESTING MACHINE, CONSOLIDATION TESTING MACHINE, PERMEAMETER, VANE SHEAR TESTING MACHINE, LIQUID LIMIT APPARATUS, PLASTIC LIMIT APPARATUS, SHRINKAGE LIMIT APPARATUS,SET OF SIEVES AND SIEVE SHAKER,OVEN.",
+            "text": "CBR TESTING MACHINE, TRIAXIAL TESTING MACHINE, DIRECT SHEAR TESTING MACHINE, UNCONFINED COMPRESSION TESTING MACHINE, CONSOLIDATION TESTING MACHINE, PERMEAMETER, VANE SHEAR TESTING MACHINE, LIQUID LIMIT APPARATUS, PLASTIC LIMIT APPARATUS, SHRINKAGE LIMIT APPARATUS,SET OF SIEVES AND SIEVE SHAKER,OVEN."
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "COMPUTER AIDED DRAFTING -II",
+            "text": "COMPUTER AIDED DRAFTING -II"
+          },
+          {
+            "html": "APJ-117",
+            "text": "APJ-117"
+          },
+          {
+            "html": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING",
+            "text": "AUTOCAD 30 USER, MS EXCEL, C-POGRAMMING"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "III",
+            "text": "III"
+          },
+          {
+            "html": "II",
+            "text": "II"
+          },
+          {
+            "html": "ADVANCED ENGLISH COMMUNICATION SKILLS",
+            "text": "ADVANCED ENGLISH COMMUNICATION SKILLS"
+          },
+          {
+            "html": "SRK 007",
+            "text": "SRK 007"
+          },
+          {
+            "html": "LCD PROJECTOR,AUDIO-VISUAL AIDS,PUBLIC ADDRESS SYSTEMS,EACH ROUND TABLE WITH FIVE MOVABLE CHAIRS FOR EACH TABLE",
+            "text": "LCD PROJECTOR,AUDIO-VISUAL AIDS,PUBLIC ADDRESS SYSTEMS,EACH ROUND TABLE WITH FIVE MOVABLE CHAIRS FOR EACH TABLE"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "IV",
+            "text": "IV"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "TRANSPORTATION ENGINEERING",
+            "text": "TRANSPORTATION ENGINEERING"
+          },
+          {
+            "html": "APJ-012",
+            "text": "APJ-012"
+          },
+          {
+            "html": "ABRASION TEST SETUP, AGGREGATE IMPACT TEST, ATTRITION TEST, SHAPE TEST LENGTH GUAGE, SHAPE TEST THICKNESS GUAGE, PENETRATION TEST , DUCTILITY TEST, SOFTENING POINT TEST, FLASH AND FIRE POINT TEST, COMPRESSION TESTING MACHINE, SCHMIDT’S HAMMER, OVEN,MARSHAL STABILITY TEST",
+            "text": "ABRASION TEST SETUP, AGGREGATE IMPACT TEST, ATTRITION TEST, SHAPE TEST LENGTH GUAGE, SHAPE TEST THICKNESS GUAGE, PENETRATION TEST , DUCTILITY TEST, SOFTENING POINT TEST, FLASH AND FIRE POINT TEST, COMPRESSION TESTING MACHINE, SCHMIDT’S HAMMER, OVEN,MARSHAL STABILITY TEST"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "IV",
+            "text": "IV"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "ENVIRONMENTAL ENGINEERING",
+            "text": "ENVIRONMENTAL ENGINEERING"
+          },
+          {
+            "html": "APJ-002",
+            "text": "APJ-002"
+          },
+          {
+            "html": "BOD APPARATUS, COD APPARATUS , INCUBATOR, MICRO BALANCER, REFRIGERATOR, OVEN, PH METER, TURBIDITY METER SPECTROPHOTOMETER,AUTOCLAVE,JARTEST , CONDUCTIVITY METER,TITRATION SET UP.",
+            "text": "BOD APPARATUS, COD APPARATUS , INCUBATOR, MICRO BALANCER, REFRIGERATOR, OVEN, PH METER, TURBIDITY METER SPECTROPHOTOMETER,AUTOCLAVE,JARTEST , CONDUCTIVITY METER,TITRATION SET UP."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "M.TECH DEPARTMENT LABS"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIVIL ENGINEERING"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "YEAR",
+            "text": "YEAR"
+          },
+          {
+            "html": "SEM",
+            "text": "SEM"
+          },
+          {
+            "html": "LAB NAME",
+            "text": "LAB NAME"
+          },
+          {
+            "html": "ROOM NO",
+            "text": "ROOM NO"
+          },
+          {
+            "html": "MAJOR EQUIPMENT",
+            "text": "MAJOR EQUIPMENT"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "ADV CONCRETE TECHNOLOGY LAB",
+            "text": "ADV CONCRETE TECHNOLOGY LAB"
+          },
+          {
+            "html": "APJ-012",
+            "text": "APJ-012"
+          },
+          {
+            "html": "SPECIFIC GRAVITY BOTTLE,VICAT APPARATUS, SETTING TIMES OF CEMENT, SOUNDNESS TEST OF CEMENT, BULKING OF FA MEASURING JARS, SP.GR OF FA, CA PYCNOMETER, IS METHOD OF MIX DESIGN FOR NORMAL CONCRETE, SLUMP CONE APPARATUS, COMPACTION FACTOR, VEE-BEE CONSISTOMETER, NON DESTRUCTIVE TESTS APPARATUS,FLOAT TABLE, V-FUNNEL, T5-TEST, J-RING, L-BOX, FLEXURE TESTING OF BEAM,COMPRESSIVE STRENGTH OF CONCRETE 150MM SIZE CUBE.ABRASION TEST SETUP, AGGREGATE IMPACT TEST, ATTRITION TEST, SHAPE TEST LENGTH GUAGE, SHAPE TEST THICKNESS GUAGE, PENETRATION TEST , DUCTILITY TEST, SOFTENING POINT TEST, FLASH AND FIRE POINT TEST, COMPRESSION TESTING MACHINE, SCHMIDT’S HAMMER, OVEN.",
+            "text": "SPECIFIC GRAVITY BOTTLE,VICAT APPARATUS, SETTING TIMES OF CEMENT, SOUNDNESS TEST OF CEMENT, BULKING OF FA MEASURING JARS, SP.GR OF FA, CA PYCNOMETER, IS METHOD OF MIX DESIGN FOR NORMAL CONCRETE, SLUMP CONE APPARATUS, COMPACTION FACTOR, VEE-BEE CONSISTOMETER, NON DESTRUCTIVE TESTS APPARATUS,FLOAT TABLE, V-FUNNEL, T5-TEST, J-RING, L-BOX, FLEXURE TESTING OF BEAM,COMPRESSIVE STRENGTH OF CONCRETE 150MM SIZE CUBE.ABRASION TEST SETUP, AGGREGATE IMPACT TEST, ATTRITION TEST, SHAPE TEST LENGTH GUAGE, SHAPE TEST THICKNESS GUAGE, PENETRATION TEST , DUCTILITY TEST, SOFTENING POINT TEST, FLASH AND FIRE POINT TEST, COMPRESSION TESTING MACHINE, SCHMIDT’S HAMMER, OVEN."
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "I",
+            "text": "I"
+          },
+          {
+            "html": "STAAD PRO LAB",
+            "text": "STAAD PRO LAB"
+          },
+          {
+            "html": "APJ-117",
+            "text": "APJ-117"
+          },
+          {
+            "html": "STAAD PRO 30 USER, MS EXCEL, C-POGRAMMING, GIS SOFTWARE",
+            "text": "STAAD PRO 30 USER, MS EXCEL, C-POGRAMMING, GIS SOFTWARE"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,107 @@
+{
+  "key": "infrastructure/admin-office",
+  "wpId": 700,
+  "kind": "page",
+  "title": "Hostels",
+  "oldPath": "/infrastructure/admin-office/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/admin-office/",
+  "parentKey": "infrastructure",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    }
+  ],
+  "modified": "2024-02-02T07:12:52",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "The college has MOU with Sri Gayatri Hostel service providers, who are running hostels for men and women in the close proximity of the college. These are fully furnished and spacious. All out efforts are put in to supply hygienic and quality food for the inmates. College bus service is provided to these hostelers for their to and fro journey to the college.",
+      "text": "The college has MOU with Sri Gayatri Hostel service providers, who are running hostels for men and women in the close proximity of the college. These are fully furnished and spacious. All out efforts are put in to supply hygienic and quality food for the inmates. College bus service is provided to these hostelers for their to and fro journey to the college."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>The following facilities are available to the hostel students:</strong>",
+      "text": "The following facilities are available to the hostel students:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Mineral water",
+          "text": "Mineral water"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "First aid",
+          "text": "First aid"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Power backup",
+          "text": "Power backup"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Hot water facility",
+          "text": "Hot water facility"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Indoor games",
+          "text": "Indoor games"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Essential services on call",
+          "text": "Essential services on call"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Laundry service",
+          "text": "Laundry service"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

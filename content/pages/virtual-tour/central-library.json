@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/central-library",
+  "wpId": 233057,
+  "kind": "page",
+  "title": "Central Library",
+  "oldPath": "/virtual-tour/central-library/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/central-library/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:21:29",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749230460900!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYjBJQUNmT1Q.!2m2!1d17.63293697290059!2d78.50598788136614!3f281.13!4f-4.799999999999997!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

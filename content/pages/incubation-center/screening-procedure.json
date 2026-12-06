@@ -1,0 +1,62 @@
+{
+  "key": "incubation-center/screening-procedure",
+  "wpId": 232509,
+  "kind": "page",
+  "title": "Screening Procedure",
+  "oldPath": "/incubation-center/screening-procedure/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/screening-procedure/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:46:16",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong><u>Screening Procedure:</u></strong>",
+      "text": "Screening Procedure:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "Application",
+          "text": "Application"
+        },
+        {
+          "html": "Pre Screening of Application",
+          "text": "Pre Screening of Application"
+        },
+        {
+          "html": "Expert Committee Review, Interview and Approval",
+          "text": "Expert Committee Review, Interview and Approval"
+        },
+        {
+          "html": "Financial Support",
+          "text": "Financial Support"
+        },
+        {
+          "html": "Execution and Delivery",
+          "text": "Execution and Delivery"
+        },
+        {
+          "html": "Support to Commercialization",
+          "text": "Support to Commercialization"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,41 @@
+{
+  "key": "placements/punith",
+  "wpId": 226276,
+  "kind": "placement",
+  "title": "MATTA PUNITH REDDY19UJ1A0441TCS7 LPA",
+  "oldPath": "/placements/punith/",
+  "sourceUrl": "https://mrem.ac.in/placements/punith/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-10-25T11:16:25",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "MATTA PUNITH REDDY19UJ1A0441TCS7 LPA"
+    },
+    {
+      "type": "paragraph",
+      "html": "by <a href=\"https://mrem.ac.in/author/admin/\">admin</a> | Oct 25, 2022",
+      "text": "by admin | Oct 25, 2022"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/10/IMG_20221010_161721-2-1080x675.jpg",
+      "alt": ""
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2022/10/IMG_20221010_161721-2-1080x675.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

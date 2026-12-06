@@ -1,0 +1,41 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/bos",
+  "wpId": 232064,
+  "kind": "page",
+  "title": "BOS",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/bos/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/bos/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-09-20T10:29:12",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "BOS"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

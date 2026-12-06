@@ -1,0 +1,154 @@
+{
+  "key": "exam-section/academic-calendar",
+  "wpId": 228049,
+  "kind": "page",
+  "title": "Academic Calendar",
+  "oldPath": "/exam-section/academic-calendar/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/academic-calendar/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2024-01-31T13:00:32",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "2022-23",
+            "text": "2022-23"
+          },
+          {
+            "html": "2023-24",
+            "text": "2023-24"
+          }
+        ],
+        [
+          {
+            "html": "1st Year",
+            "text": "1st Year"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_of_B.Tech_._-_B_.Pharm_._I_Year_I_II_Semesters_-1.pdf\">View</a> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/de-230401-184829-BTech_I_Year_II_Sem_Revised_Academic_Calendar_AY_2022_23.pdf\">View Revised</a>",
+            "text": "View View Revised"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_of_B.Tech_._-_B_.Pharm_._I_Year_I_II_Semesters_.pdf\">View</a> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/de-230401-184829-BTech_I_Year_II_Sem_Revised_Academic_Calendar_AY_2022_23-1.pdf\">View Revised</a>",
+            "text": "View View Revised"
+          }
+        ],
+        [
+          {
+            "html": "2nd Year",
+            "text": "2nd Year"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_for_B.Tech_.-B_.Pharm_._II_Year_I_II_Semesters_.pdf\">View</a>",
+            "text": "View"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_for_B.Tech_.-B_.Pharm_._II_Year_I_II_Semesters_-1.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "3rd Year",
+            "text": "3rd Year"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_III_YEAR_I_II_SEMESTERS_.pdf\">View</a>",
+            "text": "View"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_III_YEAR_I_II_SEMESTERS_-1.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "4th Year",
+            "text": "4th Year"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_IV_YEAR_I_II_SEMESTERS_.pdf\">View</a>",
+            "text": "View"
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_IV_YEAR_I_II_SEMESTERS_-1.pdf\">View</a>",
+            "text": "View"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_of_B.Tech_._-_B_.Pharm_._I_Year_I_II_Semesters_-1.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/de-230401-184829-BTech_I_Year_II_Sem_Revised_Academic_Calendar_AY_2022_23.pdf",
+      "label": "View Revised",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_of_B.Tech_._-_B_.Pharm_._I_Year_I_II_Semesters_.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/de-230401-184829-BTech_I_Year_II_Sem_Revised_Academic_Calendar_AY_2022_23-1.pdf",
+      "label": "View Revised",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_for_B.Tech_.-B_.Pharm_._II_Year_I_II_Semesters_.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/Academic_Calendar_for_B.Tech_.-B_.Pharm_._II_Year_I_II_Semesters_-1.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_III_YEAR_I_II_SEMESTERS_.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_III_YEAR_I_II_SEMESTERS_-1.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_IV_YEAR_I_II_SEMESTERS_.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/B.Tech_B_.Pharm_IV_YEAR_I_II_SEMESTERS_-1.pdf",
+      "label": "View",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

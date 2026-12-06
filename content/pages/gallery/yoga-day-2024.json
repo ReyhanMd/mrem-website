@@ -1,0 +1,45 @@
+{
+  "key": "gallery/yoga-day-2024",
+  "wpId": 232715,
+  "kind": "page",
+  "title": "Yoga Day 2024",
+  "oldPath": "/gallery/yoga-day-2024/",
+  "sourceUrl": "https://mrem.ac.in/gallery/yoga-day-2024/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:21:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong>&nbsp;<a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/647161361.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/940428606.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/968717624.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1398883103.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1512026989.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1718471831.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0019.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

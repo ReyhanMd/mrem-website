@@ -1,0 +1,63 @@
+{
+  "key": "audit-statement",
+  "wpId": 227797,
+  "kind": "page",
+  "title": "IT Returns and Audit Reports",
+  "oldPath": "/audit-statement/",
+  "sourceUrl": "https://mrem.ac.in/audit-statement/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2023-11-10T13:15:24",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2019-20.pdf\">IT Returns and Audit Reports F.Y. 2019-20</a>",
+      "text": "IT Returns and Audit Reports F.Y. 2019-20"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2020-21.pdf\">IT Returns and Audit Reports F.Y. 2020-21</a>",
+      "text": "IT Returns and Audit Reports F.Y. 2020-21"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2021-22.pdf\">IT Returns and Audit Reports F.Y. 2021-22</a>",
+      "text": "IT Returns and Audit Reports F.Y. 2021-22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2022-23.pdf\">IT Returns and Audit Reports F.Y. 2022-23</a>",
+      "text": "IT Returns and Audit Reports F.Y. 2022-23"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2019-20.pdf",
+      "label": "IT Returns and Audit Reports F.Y. 2019-20",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2020-21.pdf",
+      "label": "IT Returns and Audit Reports F.Y. 2020-21",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2021-22.pdf",
+      "label": "IT Returns and Audit Reports F.Y. 2021-22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/11/IT-Returns-and-Audit-Reports-F.Y.-2022-23.pdf",
+      "label": "IT Returns and Audit Reports F.Y. 2022-23",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

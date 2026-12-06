@@ -1,0 +1,82 @@
+{
+  "key": "rd/objective",
+  "wpId": 231991,
+  "kind": "page",
+  "title": "Objective",
+  "oldPath": "/rd/objective/",
+  "sourceUrl": "https://mrem.ac.in/rd/objective/",
+  "parentKey": "rd",
+  "breadcrumbs": [
+    {
+      "key": "rd",
+      "title": "R&D"
+    }
+  ],
+  "modified": "2024-11-24T06:16:54",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Aligned with the vision and mission of the Malla Reddy Engineering College and Management Sciences enunciated by it, the R&amp;D objectives for the institution and the metrics for each are enumerated below:",
+      "text": "Aligned with the vision and mission of the Malla Reddy Engineering College and Management Sciences enunciated by it, the R&D objectives for the institution and the metrics for each are enumerated below:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "Increase Research Output",
+          "text": "Increase Research Output"
+        },
+        {
+          "html": "Enhance Interdisciplinary Research",
+          "text": "Enhance Interdisciplinary Research"
+        },
+        {
+          "html": "Strengthen External Collaborations",
+          "text": "Strengthen External Collaborations"
+        },
+        {
+          "html": "Secure Research Funding",
+          "text": "Secure Research Funding"
+        },
+        {
+          "html": "Widen R&amp;D Footprints",
+          "text": "Widen R&D Footprints"
+        },
+        {
+          "html": "Improve Research Impact",
+          "text": "Improve Research Impact"
+        },
+        {
+          "html": "Promote Student Involvement in Research",
+          "text": "Promote Student Involvement in Research"
+        },
+        {
+          "html": "Establish Centers of Excellence",
+          "text": "Establish Centers of Excellence"
+        },
+        {
+          "html": "Enhance Research Infrastructure",
+          "text": "Enhance Research Infrastructure"
+        },
+        {
+          "html": "Promote Ethical Research Practices",
+          "text": "Promote Ethical Research Practices"
+        },
+        {
+          "html": "Knowledge Sharing and Dissemination",
+          "text": "Knowledge Sharing and Dissemination"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

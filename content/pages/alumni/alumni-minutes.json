@@ -1,0 +1,35 @@
+{
+  "key": "alumni/alumni-minutes",
+  "wpId": 228177,
+  "kind": "page",
+  "title": "Alumni Minutes",
+  "oldPath": "/alumni/alumni-minutes/",
+  "sourceUrl": "https://mrem.ac.in/alumni/alumni-minutes/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2023-12-06T10:23:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Alumni Minutes"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

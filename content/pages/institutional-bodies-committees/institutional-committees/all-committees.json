@@ -1,0 +1,42 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/all-committees",
+  "wpId": 228946,
+  "kind": "page",
+  "title": "All Committees",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/all-committees/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/all-committees/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-01-26T18:32:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/All-Committees-List.pdf\">All Committees List</a>",
+      "text": "All Committees List"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/All-Committees-List.pdf",
+      "label": "All Committees List",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

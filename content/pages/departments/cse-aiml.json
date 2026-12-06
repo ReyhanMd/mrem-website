@@ -1,0 +1,42 @@
+{
+  "key": "departments/cse-aiml",
+  "wpId": 748,
+  "kind": "page",
+  "title": "CSE – AI&ML",
+  "oldPath": "/departments/cse-aiml/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/",
+  "parentKey": "departments",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    }
+  ],
+  "modified": "2022-10-14T08:09:20",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "The Department of Computer Science and Engineering – Artificial Intelligence and Machine Learning is established in the year 2020. This B.Tech program in Computer Science and Engineering (Artificial Intelligence and Machine Learning) is specifically designed and offered by the department of Computer Science and Engineering in response to the rapidly developing field of Artificial Intelligence and Machine Learning. This program has been started with an intake of 120 in the year 2020. AI is the formalisation of the theory and development of computer systems that can perform tasks normally requiring human intelligence, such as visual perception, speech recognition, decision-making, and translation and interpretation.",
+      "text": "The Department of Computer Science and Engineering – Artificial Intelligence and Machine Learning is established in the year 2020. This B.Tech program in Computer Science and Engineering (Artificial Intelligence and Machine Learning) is specifically designed and offered by the department of Computer Science and Engineering in response to the rapidly developing field of Artificial Intelligence and Machine Learning. This program has been started with an intake of 120 in the year 2020. AI is the formalisation of the theory and development of computer systems that can perform tasks normally requiring human intelligence, such as visual perception, speech recognition, decision-making, and translation and interpretation."
+    },
+    {
+      "type": "paragraph",
+      "html": "Keeping the same in mind, MREM provides a four-year under-graduate B.Tech (CSE with Artificial Intelligence and Machine Learning) program for laying a strong foundation by utilising the principles and technologies that include many aspects of Artificial Intelligence such as logic and probabilistic models of Machine Learning. Students will be able to design intelligent solutions for a variety of business problems in a variety of domains and business applications, as well as investigate fields such as neural networks, natural language processing, robotics, deep learning, computer vision, reasoning, and problem-solving.",
+      "text": "Keeping the same in mind, MREM provides a four-year under-graduate B.Tech (CSE with Artificial Intelligence and Machine Learning) program for laying a strong foundation by utilising the principles and technologies that include many aspects of Artificial Intelligence such as logic and probabilistic models of Machine Learning. Students will be able to design intelligent solutions for a variety of business problems in a variety of domains and business applications, as well as investigate fields such as neural networks, natural language processing, robotics, deep learning, computer vision, reasoning, and problem-solving."
+    },
+    {
+      "type": "paragraph",
+      "html": "This curriculum is ideal for students who want to develop world-class expertise in Artificial Intelligence, Machine Learning, and emerging technologies that will help them stand out from the crowd and advance their careers in the growing technological era.",
+      "text": "This curriculum is ideal for students who want to develop world-class expertise in Artificial Intelligence, Machine Learning, and emerging technologies that will help them stand out from the crowd and advance their careers in the growing technological era."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

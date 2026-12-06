@@ -1,0 +1,3084 @@
+{
+  "key": "infrastructure/library/e-resources",
+  "wpId": 225384,
+  "kind": "page",
+  "title": "E Resources",
+  "oldPath": "/infrastructure/library/e-resources/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/e-resources/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2024-12-11T07:21:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "E-Resources"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "DIGITAL LIBRARY"
+    },
+    {
+      "type": "paragraph",
+      "html": "MREM Institution Library provides various e-Resources in the Digital Library.",
+      "text": "MREM Institution Library provides various e-Resources in the Digital Library."
+    },
+    {
+      "type": "paragraph",
+      "html": "The Digital Library offers an abundant supply of e-resources that you utilize for your academic &amp; research work.",
+      "text": "The Digital Library offers an abundant supply of e-resources that you utilize for your academic & research work."
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>TO ACCESS E-RESOURCES USE THE BELOW LINKS</b>",
+      "text": "TO ACCESS E-RESOURCES USE THE BELOW LINKS"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>KNIMBUS ONLINE LIBRARY PORTAL/KNIMBUS m LIBRARY MOBILE APP</b>",
+          "text": "KNIMBUS ONLINE LIBRARY PORTAL/KNIMBUS m LIBRARY MOBILE APP"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.knimbus.com/user#/home\">https://mrem.knimbus.com/user#/home</a>",
+      "text": "https://mrem.knimbus.com/user#/home"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Login id: Your Registered Mail id</b>",
+      "text": "Login id: Your Registered Mail id"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Password: user@knimbus</b>",
+      "text": "Password: user@knimbus"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>DELNET (DEVELOPING LIBRARY NETWORK)</b>",
+          "text": "DELNET (DEVELOPING LIBRARY NETWORK)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"http://delnet.in/\">http://delnet.in</a><b>&nbsp; Click” New Discovery Portal”&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b>",
+      "text": "http://delnet.in Click” New Discovery Portal”"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Login id: tgmrecms</b>",
+      "text": "Login id: tgmrecms"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Password: mre5664</b><b></b>",
+      "text": "Password: mre5664"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>IEEE Xplore ( Digital Library)</b>",
+          "text": "IEEE Xplore ( Digital Library)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"http://ieeexplore.ieee.org/xplore/home.jsp\">http://ieeexplore.ieee.org/xplore/home.jsp</a><b>&nbsp;</b>",
+      "text": "http://ieeexplore.ieee.org/xplore/home.jsp"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Login through KNIMBUS</b>",
+      "text": "Login through KNIMBUS"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>EBSCO e-Books (https://www.search.ebscohost.com/)</b>",
+          "text": "EBSCO e-Books (https://www.search.ebscohost.com/)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"http://172.16.0.136:8080/newgenlibctct/\">http://172.16.0.136:8080/newgenlibctct/</a><b></b>",
+      "text": "http://172.16.0.136:8080/newgenlibctct/"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>NDLI (NATIONAL DIGITAL LIBRARY OF INDIA) (FREE ACCESS)</b>",
+          "text": "NDLI (NATIONAL DIGITAL LIBRARY OF INDIA) (FREE ACCESS)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://ndl.iitkgp.ac.in/\">https://ndl.iitkgp.ac.in</a>",
+      "text": "https://ndl.iitkgp.ac.in"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>MREM LIBRARY PROVIDES BRITISH LIBRARY MEMBERSHIP</b>",
+      "text": "MREM LIBRARY PROVIDES BRITISH LIBRARY MEMBERSHIP"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>How to Access the Institutional Membership:</b>",
+      "text": "How to Access the Institutional Membership:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Visit the British Council Library’s official website: <a href=\"https://www.britishcouncil.in/library\">British Council Library Website</a>.",
+      "text": "Visit the British Council Library’s official website: British Council Library Website."
+    },
+    {
+      "type": "paragraph",
+      "html": "*** &nbsp; &nbsp; <a href=\"https://www.britishcouncil.in/library\">https://www.britishcouncil.in/library</a> &nbsp; &nbsp; ***",
+      "text": "*** https://www.britishcouncil.in/library ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "Please use below login credentials:",
+      "text": "Please use below login credentials:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Login id: <a href=\"mailto:library@mrem.ac.in\">library@mrem.ac.in </a>",
+      "text": "Login id: library@mrem.ac.in"
+    },
+    {
+      "type": "paragraph",
+      "html": "Password: Library123",
+      "text": "Password: Library123"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Digital Library Web Links"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Consortium for Educational Communication",
+            "text": "Consortium for Educational Communication"
+          },
+          {
+            "html": "<a href=\"http://cec.nic.in/\">http://cec.nic.in</a>",
+            "text": "http://cec.nic.in"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Directory of Open Access Repositories",
+            "text": "Directory of Open Access Repositories"
+          },
+          {
+            "html": "<a href=\"http://www.opendoar.org/find.php\">http://www.opendoar.org/find.php</a>",
+            "text": "http://www.opendoar.org/find.php"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "eGyanKosh (IGNOU)",
+            "text": "eGyanKosh (IGNOU)"
+          },
+          {
+            "html": "<a href=\"http://www.egyankosh.ac.in/\">http://www.egyankosh.ac.in/</a>",
+            "text": "http://www.egyankosh.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Library of Congress",
+            "text": "Library of Congress"
+          },
+          {
+            "html": "<a href=\"http://www.loc.gov/\">http://www.loc.gov</a>",
+            "text": "http://www.loc.gov"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "National Digital Library of India",
+            "text": "National Digital Library of India"
+          },
+          {
+            "html": "<a href=\"https://ndl.iitkgp.ac.in/\">https://ndl.iitkgp.ac.in/</a>",
+            "text": "https://ndl.iitkgp.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "National Science Digital Library (NSDL)",
+            "text": "National Science Digital Library (NSDL)"
+          },
+          {
+            "html": "<a href=\"http://nsdl.org/\">http://nsdl.org/</a>",
+            "text": "http://nsdl.org/"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "NISCAIR Online Periodicals Repository",
+            "text": "NISCAIR Online Periodicals Repository"
+          },
+          {
+            "html": "<a href=\"http://nopr.niscair.res.in/\">http://nopr.niscair.res.in/</a>",
+            "text": "http://nopr.niscair.res.in/"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "NPTEL provides E-learning through online Web and Video courses in Engineering, Science and humanities streams",
+            "text": "NPTEL provides E-learning through online Web and Video courses in Engineering, Science and humanities streams"
+          },
+          {
+            "html": "<a href=\"http://nptel.ac.in/\">http://nptel.ac.in/</a>",
+            "text": "http://nptel.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "The British Library",
+            "text": "The British Library"
+          },
+          {
+            "html": "<a href=\"http://www.bl.uk/\">http://www.bl.uk</a>",
+            "text": "http://www.bl.uk"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "UNESCO Library",
+            "text": "UNESCO Library"
+          },
+          {
+            "html": "<a href=\"http://www.unesco.org/library/\">http://www.unesco.org/library/</a>",
+            "text": "http://www.unesco.org/library/"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Virtual Library",
+            "text": "Virtual Library"
+          },
+          {
+            "html": "<a href=\"http://www.vlib.org/\">http://www.vlib.org</a>",
+            "text": "http://www.vlib.org"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "World Digital Library",
+            "text": "World Digital Library"
+          },
+          {
+            "html": "<a href=\"http://www.wdl.org/\">http://www.wdl.org</a>",
+            "text": "http://www.wdl.org"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "E-Books Web Links"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source of Journals",
+            "text": "Source of Journals"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "4eBooks has a huge collection of computer programming ebooks.",
+            "text": "4eBooks has a huge collection of computer programming ebooks."
+          },
+          {
+            "html": "<a href=\"http://4ebooks.org/\">http://4ebooks.org/</a>",
+            "text": "http://4ebooks.org/"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Arts &amp; Photography",
+            "text": "Arts & Photography"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=108\">http://www.e-booksdirectory.com/listing.php?category=108</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=108"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Ask Sam Ebooks has a collection of free e-books like Shakespeare, and assorted legal &amp; governmental texts",
+            "text": "Ask Sam Ebooks has a collection of free e-books like Shakespeare, and assorted legal & governmental texts"
+          },
+          {
+            "html": "<a href=\"http://www.asksam.com/ebooks/\">http://www.asksam.com/ebooks/</a>",
+            "text": "http://www.asksam.com/ebooks/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Audio books",
+            "text": "Audio books"
+          },
+          {
+            "html": "<a href=\"http://www.audible.com/t1/PBRP0329WS022409?source_code=PBRP0310WS012709\">http://www.audible.com/t1/PBRP0329WS022409?source_code=PBRP0310WS012709</a>",
+            "text": "http://www.audible.com/t1/PBRP0329WS022409?source_code=PBRP0310WS012709"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Baen Free Library is an online library of downloadable science fiction novels.",
+            "text": "Baen Free Library is an online library of downloadable science fiction novels."
+          },
+          {
+            "html": "<a href=\"http://www.baen.com/library/\">http://www.baen.com/library/</a>",
+            "text": "http://www.baen.com/library/"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Biographies &amp; Memoirs",
+            "text": "Biographies & Memoirs"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=146\">http://www.e-booksdirectory.com/listing.php?category=146</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=146"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Blue Portal provides ebooks in various subjects",
+            "text": "Blue Portal provides ebooks in various subjects"
+          },
+          {
+            "html": "<a href=\"http://www.zillr.org/\">http://www.zillr.org/</a>",
+            "text": "http://www.zillr.org/"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Book Yards is a web portal which contains books, education materials, information etc.",
+            "text": "Book Yards is a web portal which contains books, education materials, information etc."
+          },
+          {
+            "html": "<a href=\"http://www.bookyards.com/\">http://www.bookyards.com/</a>",
+            "text": "http://www.bookyards.com/"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Brill Open E-Book Collection",
+            "text": "Brill Open E-Book Collection"
+          },
+          {
+            "html": "<a href=\"http://booksandjournals.brillonline.com/content/books\">http://booksandjournals.brillonline.com/content/books</a>",
+            "text": "http://booksandjournals.brillonline.com/content/books"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Business &amp; Investing",
+            "text": "Business & Investing"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=118\">http://www.e-booksdirectory.com/listing.php?category=118</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=118"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Computers Science &amp; Internet",
+            "text": "Computers Science & Internet"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=9\">http://www.e-booksdirectory.com/listing.php?category=9</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=9"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Darwin Online",
+            "text": "Darwin Online"
+          },
+          {
+            "html": "<a href=\"http://darwin-online.org.uk/\">http://darwin-online.org.uk/</a>",
+            "text": "http://darwin-online.org.uk/"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Directory of Open access Books",
+            "text": "Directory of Open access Books"
+          },
+          {
+            "html": "<a href=\"http://www.doabooks.org/\">http://www.doabooks.org/</a>",
+            "text": "http://www.doabooks.org/"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "eBookLobby containing collection of various subjects.",
+            "text": "eBookLobby containing collection of various subjects."
+          },
+          {
+            "html": "<a href=\"htt15p://www.ebooklobby.com/\">htt15p://www.ebooklobby.com/</a>",
+            "text": "htt15p://www.ebooklobby.com/"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "Engineering &amp; Technology",
+            "text": "Engineering & Technology"
+          },
+          {
+            "html": "<a href=\"htt17p://www.e-book18sdirectory.com/listing.php?category=73\">htt17p://www.e-book18sdirectory.com/listing.php?category=73</a>",
+            "text": "htt17p://www.e-book18sdirectory.com/listing.php?category=73"
+          }
+        ],
+        [
+          {
+            "html": "16",
+            "text": "16"
+          },
+          {
+            "html": "Entertainment &amp; Games",
+            "text": "Entertainment & Games"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=21\">http://www.e-booksdirectory.com/listing.php?category=21</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=21"
+          }
+        ],
+        [
+          {
+            "html": "17",
+            "text": "17"
+          },
+          {
+            "html": "ENVIS Bulletin “Telemetry in Wildlife Science”",
+            "text": "ENVIS Bulletin “Telemetry in Wildlife Science”"
+          },
+          {
+            "html": "<a href=\"http://www2.wii.gov.in/envis/telemetry/index.html\">http://www2.wii.gov.in/envis/telemetry/index.html</a>",
+            "text": "http://www2.wii.gov.in/envis/telemetry/index.html"
+          }
+        ],
+        [
+          {
+            "html": "18",
+            "text": "18"
+          },
+          {
+            "html": "Free Book Spot is an online source of free ebooks download with 4485 Titles in various subjects",
+            "text": "Free Book Spot is an online source of free ebooks download with 4485 Titles in various subjects"
+          },
+          {
+            "html": "<a href=\"http://www.freebookspot.es/\">http://www.freebookspot.es/</a>",
+            "text": "http://www.freebookspot.es/"
+          }
+        ],
+        [
+          {
+            "html": "19",
+            "text": "19"
+          },
+          {
+            "html": "Free Computer Books consists of a huge collection of free online Computer, Programming, Mathematics, Technical Books",
+            "text": "Free Computer Books consists of a huge collection of free online Computer, Programming, Mathematics, Technical Books"
+          },
+          {
+            "html": "<a href=\"http://freecomputerbooks.com/\">http://freecomputerbooks.com/</a>",
+            "text": "http://freecomputerbooks.com/"
+          }
+        ],
+        [
+          {
+            "html": "20",
+            "text": "20"
+          },
+          {
+            "html": "Free Tech Books lists free online computer science, engineering and programming books, textbooks and lecture notes",
+            "text": "Free Tech Books lists free online computer science, engineering and programming books, textbooks and lecture notes"
+          },
+          {
+            "html": "<a href=\"http://www.freetechbooks.com/\">http://www.freetechbooks.com/</a>",
+            "text": "http://www.freetechbooks.com/"
+          }
+        ],
+        [
+          {
+            "html": "21",
+            "text": "21"
+          },
+          {
+            "html": "Get Free EBooks",
+            "text": "Get Free EBooks"
+          },
+          {
+            "html": "<a href=\"http://www.getfreeebooks.com/\">http://www.getfreeebooks.com/</a>",
+            "text": "http://www.getfreeebooks.com/"
+          }
+        ],
+        [
+          {
+            "html": "22",
+            "text": "22"
+          },
+          {
+            "html": "Globusz is a unique ePublishing house, specializing in free eBook downloads",
+            "text": "Globusz is a unique ePublishing house, specializing in free eBook downloads"
+          },
+          {
+            "html": "<a href=\"http://www.globusz.com/\">http://www.globusz.com/</a>",
+            "text": "http://www.globusz.com/"
+          }
+        ],
+        [
+          {
+            "html": "23",
+            "text": "23"
+          },
+          {
+            "html": "Gutenberg- more than 20,000 public domain books that are out of copyright and also world’s greatest fiction available.",
+            "text": "Gutenberg- more than 20,000 public domain books that are out of copyright and also world’s greatest fiction available."
+          },
+          {
+            "html": "<a href=\"http://www.gutenberg.org/\">http://www.gutenberg.org/</a>",
+            "text": "http://www.gutenberg.org/"
+          }
+        ],
+        [
+          {
+            "html": "24",
+            "text": "24"
+          },
+          {
+            "html": "Health, Mind &amp; Body",
+            "text": "Health, Mind & Body"
+          },
+          {
+            "html": "<a href=\"http://www.e-booksdirectory.com/listing.php?category=83\">http://www.e-booksdirectory.com/listing.php?category=83</a>",
+            "text": "http://www.e-booksdirectory.com/listing.php?category=83"
+          }
+        ],
+        [
+          {
+            "html": "25",
+            "text": "25"
+          },
+          {
+            "html": "Historical Mathematics Collection",
+            "text": "Historical Mathematics Collection"
+          },
+          {
+            "html": "<a href=\"http://quod.lib.umich.edu/u/umhistmath/\">http://quod.lib.umich.edu/u/umhistmath/</a>",
+            "text": "http://quod.lib.umich.edu/u/umhistmath/"
+          }
+        ],
+        [
+          {
+            "html": "26",
+            "text": "26"
+          },
+          {
+            "html": "History",
+            "text": "History"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=110\">http://www.ebooksdirectory.com/listing.php?category=110</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=110"
+          }
+        ],
+        [
+          {
+            "html": "27",
+            "text": "27"
+          },
+          {
+            "html": "Humanities",
+            "text": "Humanities"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=282\">http://www.ebooksdirectory.com/listing.php?category=282</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=282"
+          }
+        ],
+        [
+          {
+            "html": "28",
+            "text": "28"
+          },
+          {
+            "html": "Know Free is a web portal where users are able to exchange freely e-books, video training and other materials for educational purposes and self-practice",
+            "text": "Know Free is a web portal where users are able to exchange freely e-books, video training and other materials for educational purposes and self-practice"
+          },
+          {
+            "html": "<a href=\"http://knowfree.net/\">http://knowfree.net/</a>",
+            "text": "http://knowfree.net/"
+          }
+        ],
+        [
+          {
+            "html": "29",
+            "text": "29"
+          },
+          {
+            "html": "Law",
+            "text": "Law"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=268\">http://www.ebooksdirectory.com/listing.php?category=268</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=268"
+          }
+        ],
+        [
+          {
+            "html": "30",
+            "text": "30"
+          },
+          {
+            "html": "Literature &amp; Fiction",
+            "text": "Literature & Fiction"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=74\">http://www.ebooksdirectory.com/listing.php?category=74</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=74"
+          }
+        ],
+        [
+          {
+            "html": "31",
+            "text": "31"
+          },
+          {
+            "html": "Many Books provides more than 20,000 ebooks in various subjects",
+            "text": "Many Books provides more than 20,000 ebooks in various subjects"
+          },
+          {
+            "html": "<a href=\"http://www.manybooks.net/\">http://www.manybooks.net/</a>",
+            "text": "http://www.manybooks.net/"
+          }
+        ],
+        [
+          {
+            "html": "32",
+            "text": "32"
+          },
+          {
+            "html": "Mathematics",
+            "text": "Mathematics"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=3\">http://www.ebooksdirectory.com/listing.php?category=3</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=3"
+          }
+        ],
+        [
+          {
+            "html": "33",
+            "text": "33"
+          },
+          {
+            "html": "Medical Science",
+            "text": "Medical Science"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=77\">http://www.ebooksdirectory.com/listing.php?category=77</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=77"
+          }
+        ],
+        [
+          {
+            "html": "34",
+            "text": "34"
+          },
+          {
+            "html": "Memo Ware has a unique collection of thousands of documents (databases, literature, maps, technical references, lists, etc.)",
+            "text": "Memo Ware has a unique collection of thousands of documents (databases, literature, maps, technical references, lists, etc.)"
+          },
+          {
+            "html": "<a href=\"http://www.memoware.com/\">http://www.memoware.com/</a>",
+            "text": "http://www.memoware.com/"
+          }
+        ],
+        [
+          {
+            "html": "35",
+            "text": "35"
+          },
+          {
+            "html": "Nonfication",
+            "text": "Nonfication"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=19\">http://www.ebooksdirectory.com/listing.php?category=19</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=19"
+          }
+        ],
+        [
+          {
+            "html": "36",
+            "text": "36"
+          },
+          {
+            "html": "Online Books for children",
+            "text": "Online Books for children"
+          },
+          {
+            "html": "<a href=\"http://www.biguniverse.com/\">http://www.biguniverse.com/</a>",
+            "text": "http://www.biguniverse.com/"
+          }
+        ],
+        [
+          {
+            "html": "37",
+            "text": "37"
+          },
+          {
+            "html": "Online Computer Books contains details about free computer books",
+            "text": "Online Computer Books contains details about free computer books"
+          },
+          {
+            "html": "<a href=\"http://www.onlineprogrammingbooks.com/\">http://www.onlineprogrammingbooks.com/</a>",
+            "text": "http://www.onlineprogrammingbooks.com/"
+          }
+        ],
+        [
+          {
+            "html": "38",
+            "text": "38"
+          },
+          {
+            "html": "Online Free EBooks provides various subject ebooks",
+            "text": "Online Free EBooks provides various subject ebooks"
+          },
+          {
+            "html": "<a href=\"http://www.onlinefreeebooks.net/\">http://www.onlinefreeebooks.net/</a>",
+            "text": "http://www.onlinefreeebooks.net/"
+          }
+        ],
+        [
+          {
+            "html": "39",
+            "text": "39"
+          },
+          {
+            "html": "Open Book Publishers – Publishing open access academic books in the humanities and social sciences",
+            "text": "Open Book Publishers – Publishing open access academic books in the humanities and social sciences"
+          },
+          {
+            "html": "<a href=\"http://www.openbookpublishers.com/\">http://www.openbookpublishers.com</a>",
+            "text": "http://www.openbookpublishers.com"
+          }
+        ],
+        [
+          {
+            "html": "40",
+            "text": "40"
+          },
+          {
+            "html": "Outdoors &amp; Nature",
+            "text": "Outdoors & Nature"
+          },
+          {
+            "html": "<a href=\"http://www.ebooksdirectory.com/listing.php?category=136\">http://www.ebooksdirectory.com/listing.php?category=136</a>",
+            "text": "http://www.ebooksdirectory.com/listing.php?category=136"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "E-Journals Web Links"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source of Journals",
+            "text": "Source of Journals"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Access to Global online Research in Agriculture (AGORA)",
+            "text": "Access to Global online Research in Agriculture (AGORA)"
+          },
+          {
+            "html": "<a href=\"http://www.aginternetwork.org/en\">http://www.aginternetwork.org/en</a>",
+            "text": "http://www.aginternetwork.org/en"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Bioline international – Open Source Journals and Online Resources Directories News and guide to scientific information on the Web",
+            "text": "Bioline international – Open Source Journals and Online Resources Directories News and guide to scientific information on the Web"
+          },
+          {
+            "html": "<a href=\"http://www.bioline.org.br/journals\">http://www.bioline.org.br/journals</a>",
+            "text": "http://www.bioline.org.br/journals"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Brill Open E-Journals Collection",
+            "text": "Brill Open E-Journals Collection"
+          },
+          {
+            "html": "<a href=\"http://booksandjournals.brillonline.com/content/journals\">http://booksandjournals.brillonline.com/content/journals</a>",
+            "text": "http://booksandjournals.brillonline.com/content/journals"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Cambridge University Press: Open Access – Open Access journals from Cambridge University Press.",
+            "text": "Cambridge University Press: Open Access – Open Access journals from Cambridge University Press."
+          },
+          {
+            "html": "<a href=\"http://journals.cambridge.org/action/openAccessContent\">http://journals.cambridge.org/action/openAccessContent</a>",
+            "text": "http://journals.cambridge.org/action/openAccessContent"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "CIMMYT : an international Maize and Wheat Improvement Centre",
+            "text": "CIMMYT : an international Maize and Wheat Improvement Centre"
+          },
+          {
+            "html": "<a href=\"http://www.cimmyt.org/\">http://www.cimmyt.org</a>",
+            "text": "http://www.cimmyt.org"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "cogent oa",
+            "text": "cogent oa"
+          },
+          {
+            "html": "<a href=\"https://www.cogentoa.com/\">https://www.cogentoa.com/</a>",
+            "text": "https://www.cogentoa.com/"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Directory of Open Access Journals",
+            "text": "Directory of Open Access Journals"
+          },
+          {
+            "html": "<a href=\"http://www.doaj.org/\">http://www.doaj.org</a>",
+            "text": "http://www.doaj.org"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "EPW (Economic and Political Weekly)",
+            "text": "EPW (Economic and Political Weekly)"
+          },
+          {
+            "html": "<a href=\"http://www.epw.in/\">http://www.epw.in/</a>",
+            "text": "http://www.epw.in/"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "European Scientific Co-operative on Phytotherapy – European Phytojournal – free online",
+            "text": "European Scientific Co-operative on Phytotherapy – European Phytojournal – free online"
+          },
+          {
+            "html": "<a href=\"http://www.escop.com/\">http://www.escop.com</a>",
+            "text": "http://www.escop.com"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Evidence-Based Complementary and Alternative Medicine",
+            "text": "Evidence-Based Complementary and Alternative Medicine"
+          },
+          {
+            "html": "<a href=\"http://www.hindawi.com/journals/ecam/\">http://www.hindawi.com/journals/ecam/</a>",
+            "text": "http://www.hindawi.com/journals/ecam/"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Free Medical Journals",
+            "text": "Free Medical Journals"
+          },
+          {
+            "html": "<a href=\"http://www.freemedicaljournals.com/\">http://www.freemedicaljournals.com/</a>",
+            "text": "http://www.freemedicaljournals.com/"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Free On-line Chemistry journals",
+            "text": "Free On-line Chemistry journals"
+          },
+          {
+            "html": "<a href=\"http://www.abc.chemistry.bsu.by/current/fulltext.htm\">http://www.abc.chemistry.bsu.by/current/fulltext.htm</a>",
+            "text": "http://www.abc.chemistry.bsu.by/current/fulltext.htm"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Free scholarly electronic journals: an annotated webliography",
+            "text": "Free scholarly electronic journals: an annotated webliography"
+          },
+          {
+            "html": "<a href=\"http://www.istl.org/00-fall/internet.html\">http://www.istl.org/00-fall/internet.html</a>",
+            "text": "http://www.istl.org/00-fall/internet.html"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "Health InterNetwork Access to Research Initiative",
+            "text": "Health InterNetwork Access to Research Initiative"
+          },
+          {
+            "html": "<a href=\"http://www.who.int/hinari/en\">http://www.who.int/hinari/en</a>",
+            "text": "http://www.who.int/hinari/en"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "HighWire Press hosts the largest repository of free full-text peer-reviewed content",
+            "text": "HighWire Press hosts the largest repository of free full-text peer-reviewed content"
+          },
+          {
+            "html": "<a href=\"http://intl.highwire.org/lists/freeart.dtl\">http://intl.highwire.org/lists/freeart.dtl</a>",
+            "text": "http://intl.highwire.org/lists/freeart.dtl"
+          }
+        ],
+        [
+          {
+            "html": "16",
+            "text": "16"
+          },
+          {
+            "html": "Hindawi – Open Access Journals",
+            "text": "Hindawi – Open Access Journals"
+          },
+          {
+            "html": "<a href=\"http://www.hindawi.com/oa/\">http://www.hindawi.com/oa/</a>",
+            "text": "http://www.hindawi.com/oa/"
+          }
+        ],
+        [
+          {
+            "html": "17",
+            "text": "17"
+          },
+          {
+            "html": "Indian Academy of Sciences (IAS)",
+            "text": "Indian Academy of Sciences (IAS)"
+          },
+          {
+            "html": "<a href=\"http://www.ias.ac.in/\">http://www.ias.ac.in/</a>",
+            "text": "http://www.ias.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "18",
+            "text": "18"
+          },
+          {
+            "html": "International Network for the Availability of Scientific Publications (INASP)",
+            "text": "International Network for the Availability of Scientific Publications (INASP)"
+          },
+          {
+            "html": "<a href=\"http://www.inasp.info/\">http://www.inasp.info/</a>",
+            "text": "http://www.inasp.info/"
+          }
+        ],
+        [
+          {
+            "html": "19",
+            "text": "19"
+          },
+          {
+            "html": "Journal of Postgraduate Medicine",
+            "text": "Journal of Postgraduate Medicine"
+          },
+          {
+            "html": "<a href=\"http://www.jpgmonline.com/\">http://www.jpgmonline.com/</a>",
+            "text": "http://www.jpgmonline.com/"
+          }
+        ],
+        [
+          {
+            "html": "20",
+            "text": "20"
+          },
+          {
+            "html": "MedInd-medical journals – fulltext of 33 Journals",
+            "text": "MedInd-medical journals – fulltext of 33 Journals"
+          },
+          {
+            "html": "<a href=\"http://www.medind.nic.in/\">http://www.medind.nic.in</a>",
+            "text": "http://www.medind.nic.in"
+          }
+        ],
+        [
+          {
+            "html": "21",
+            "text": "21"
+          },
+          {
+            "html": "Molecular Diversity Preservation International (MDPI)",
+            "text": "Molecular Diversity Preservation International (MDPI)"
+          },
+          {
+            "html": "<a href=\"http://www.mdpi.org/\">http://www.mdpi.org/</a>",
+            "text": "http://www.mdpi.org/"
+          }
+        ],
+        [
+          {
+            "html": "22",
+            "text": "22"
+          },
+          {
+            "html": "National Preservation Office – NPO ejournals",
+            "text": "National Preservation Office – NPO ejournals"
+          },
+          {
+            "html": "<a href=\"http://www.bl.uk/blpac/journaltemp.html\">http://www.bl.uk/blpac/journaltemp.html</a>",
+            "text": "http://www.bl.uk/blpac/journaltemp.html"
+          }
+        ],
+        [
+          {
+            "html": "23",
+            "text": "23"
+          },
+          {
+            "html": "Nature Precedings – Preprint server for the Life Science community.",
+            "text": "Nature Precedings – Preprint server for the Life Science community."
+          },
+          {
+            "html": "<a href=\"http://precedings.nature.com/\">http://precedings.nature.com/</a>",
+            "text": "http://precedings.nature.com/"
+          }
+        ],
+        [
+          {
+            "html": "24",
+            "text": "24"
+          },
+          {
+            "html": "Nature Publishing Group – Open Acess Journals",
+            "text": "Nature Publishing Group – Open Acess Journals"
+          },
+          {
+            "html": "<a href=\"http://lib.pondiuni.edu.in/nature.php\">http://lib.pondiuni.edu.in/nature.php</a>",
+            "text": "http://lib.pondiuni.edu.in/nature.php"
+          }
+        ],
+        [
+          {
+            "html": "25",
+            "text": "25"
+          },
+          {
+            "html": "Nutrition Bytes – Free fulltext",
+            "text": "Nutrition Bytes – Free fulltext"
+          },
+          {
+            "html": "<a href=\"http://escholarship.org/uc/uclabiolchem_nutritionbytes\">http://escholarship.org/uc/uclabiolchem_nutritionbytes</a>",
+            "text": "http://escholarship.org/uc/uclabiolchem_nutritionbytes"
+          }
+        ],
+        [
+          {
+            "html": "26",
+            "text": "26"
+          },
+          {
+            "html": "OMICS Publishing Group – Open Access Journals",
+            "text": "OMICS Publishing Group – Open Access Journals"
+          },
+          {
+            "html": "<a href=\"http://www.omicsonline.org/open-access-journals-list.php\">http://www.omicsonline.org/open-access-journals-list.php</a>",
+            "text": "http://www.omicsonline.org/open-access-journals-list.php"
+          }
+        ],
+        [
+          {
+            "html": "27",
+            "text": "27"
+          },
+          {
+            "html": "Open Access Library (OALIB) – Free Access to 263,388 Academic Articles",
+            "text": "Open Access Library (OALIB) – Free Access to 263,388 Academic Articles"
+          },
+          {
+            "html": "<a href=\"http://www.oalib.com/\">http://www.oalib.com/</a>",
+            "text": "http://www.oalib.com/"
+          }
+        ],
+        [
+          {
+            "html": "28",
+            "text": "28"
+          },
+          {
+            "html": "Open Science Directory – Developed by EBSCO and the Hasselt University Library",
+            "text": "Open Science Directory – Developed by EBSCO and the Hasselt University Library"
+          },
+          {
+            "html": "<a href=\"http://www.opensciencedirectory.net/\">http://www.opensciencedirectory.net/</a>",
+            "text": "http://www.opensciencedirectory.net/"
+          }
+        ],
+        [
+          {
+            "html": "29",
+            "text": "29"
+          },
+          {
+            "html": "Palgrave Macmillan – Open Access Journals",
+            "text": "Palgrave Macmillan – Open Access Journals"
+          },
+          {
+            "html": "<a href=\"http://www.palgrave-journals.com/palgraveopen/index.html\">http://www.palgrave-journals.com/palgraveopen/index.html</a>",
+            "text": "http://www.palgrave-journals.com/palgraveopen/index.html"
+          }
+        ],
+        [
+          {
+            "html": "30",
+            "text": "30"
+          },
+          {
+            "html": "Parivartan Quarterly E-Patrika (Hindi online Magazine)",
+            "text": "Parivartan Quarterly E-Patrika (Hindi online Magazine)"
+          },
+          {
+            "html": "<a href=\"http://www.parivartanpatrika.in/\">http://www.parivartanpatrika.in/</a>",
+            "text": "http://www.parivartanpatrika.in/"
+          }
+        ],
+        [
+          {
+            "html": "31",
+            "text": "31"
+          },
+          {
+            "html": "Physics related free access journals",
+            "text": "Physics related free access journals"
+          },
+          {
+            "html": "<a href=\"http://de.physnet.net/PhysNet/journals.html\">http://de.physnet.net/PhysNet/journals.html</a>",
+            "text": "http://de.physnet.net/PhysNet/journals.html"
+          }
+        ],
+        [
+          {
+            "html": "32",
+            "text": "32"
+          },
+          {
+            "html": "PSIgate provides access to evaluated network based information services and resources in the physical sciences",
+            "text": "PSIgate provides access to evaluated network based information services and resources in the physical sciences"
+          },
+          {
+            "html": "<a href=\"http://www.psigate.org/\">http://www.psigate.org</a>",
+            "text": "http://www.psigate.org"
+          }
+        ],
+        [
+          {
+            "html": "33",
+            "text": "33"
+          },
+          {
+            "html": "Public Library of Science – premier open-access journals in Biology and Medicine",
+            "text": "Public Library of Science – premier open-access journals in Biology and Medicine"
+          },
+          {
+            "html": "<a href=\"http://www.plos.org/\">http://www.plos.org</a>",
+            "text": "http://www.plos.org"
+          }
+        ],
+        [
+          {
+            "html": "34",
+            "text": "34"
+          },
+          {
+            "html": "Publisher of more than 150 peer-reviewed Open Access Journals",
+            "text": "Publisher of more than 150 peer-reviewed Open Access Journals"
+          },
+          {
+            "html": "<a href=\"http://www.biomedcentral.com/\">http://www.biomedcentral.com/</a>",
+            "text": "http://www.biomedcentral.com/"
+          }
+        ],
+        [
+          {
+            "html": "35",
+            "text": "35"
+          },
+          {
+            "html": "SAGE Open Subject Collections",
+            "text": "SAGE Open Subject Collections"
+          },
+          {
+            "html": "<a href=\"http://sgo.sagepub.com/\">http://sgo.sagepub.com/</a>",
+            "text": "http://sgo.sagepub.com/"
+          }
+        ],
+        [
+          {
+            "html": "36",
+            "text": "36"
+          },
+          {
+            "html": "Science and Education Publishing (SciEP) is a multidisciplinary open access publisher of 85 Journals",
+            "text": "Science and Education Publishing (SciEP) is a multidisciplinary open access publisher of 85 Journals"
+          },
+          {
+            "html": "<a href=\"http://www.sciepub.com/portal/Home\">http://www.sciepub.com/portal/Home</a>",
+            "text": "http://www.sciepub.com/portal/Home"
+          }
+        ],
+        [
+          {
+            "html": "37",
+            "text": "37"
+          },
+          {
+            "html": "Social Science Research Network (SSRN) – Worldwide dissemination of social science research.",
+            "text": "Social Science Research Network (SSRN) – Worldwide dissemination of social science research."
+          },
+          {
+            "html": "<a href=\"http://www.ssrn.com/\">http://www.ssrn.com/</a>",
+            "text": "http://www.ssrn.com/"
+          }
+        ],
+        [
+          {
+            "html": "38",
+            "text": "38"
+          },
+          {
+            "html": "SPIE Journals (Open Access)",
+            "text": "SPIE Journals (Open Access)"
+          },
+          {
+            "html": "<a href=\"http://journals.spiedigitallibrary.org/journals.aspx\">http://journals.spiedigitallibrary.org/journals.aspx</a>",
+            "text": "http://journals.spiedigitallibrary.org/journals.aspx"
+          }
+        ],
+        [
+          {
+            "html": "39",
+            "text": "39"
+          },
+          {
+            "html": "Springer Open gives you free access in Science, Technology and Medicine",
+            "text": "Springer Open gives you free access in Science, Technology and Medicine"
+          },
+          {
+            "html": "<a href=\"http://www.springeropen.com/\">http://www.springeropen.com/</a>",
+            "text": "http://www.springeropen.com/"
+          }
+        ],
+        [
+          {
+            "html": "40",
+            "text": "40"
+          },
+          {
+            "html": "Taylor &amp; Francis Online :: Open Journals",
+            "text": "Taylor & Francis Online :: Open Journals"
+          },
+          {
+            "html": "<a href=\"http://www.tandfonline.com/page/openaccess/openjournals\">http://www.tandfonline.com/page/openaccess/openjournals</a>",
+            "text": "http://www.tandfonline.com/page/openaccess/openjournals"
+          }
+        ],
+        [
+          {
+            "html": "41",
+            "text": "41"
+          },
+          {
+            "html": "The African Journal Archive",
+            "text": "The African Journal Archive"
+          },
+          {
+            "html": "<a href=\"http://www.sabinet.co.za/?page=african-journal-archive\">http://www.sabinet.co.za/?page=african-journal-archive</a>",
+            "text": "http://www.sabinet.co.za/?page=african-journal-archive"
+          }
+        ],
+        [
+          {
+            "html": "42",
+            "text": "42"
+          },
+          {
+            "html": "The U.S. National Institutes of Health (NIH) free digital archive of biomedical and life sciences journal literature.",
+            "text": "The U.S. National Institutes of Health (NIH) free digital archive of biomedical and life sciences journal literature."
+          },
+          {
+            "html": "<a href=\"http://www.pubmedcentral.com/\">http://www.pubmedcentral.com</a>",
+            "text": "http://www.pubmedcentral.com"
+          }
+        ],
+        [
+          {
+            "html": "43",
+            "text": "43"
+          },
+          {
+            "html": "University of Tennessee – Research Guides – Citation Formats and Style Manuals, Databases and other e-resources collection.",
+            "text": "University of Tennessee – Research Guides – Citation Formats and Style Manuals, Databases and other e-resources collection."
+          },
+          {
+            "html": "<a href=\"http://libguides.utk.edu/style\">http://libguides.utk.edu/style</a>",
+            "text": "http://libguides.utk.edu/style"
+          }
+        ],
+        [
+          {
+            "html": "44",
+            "text": "44"
+          },
+          {
+            "html": "Wiley Open Access Journal",
+            "text": "Wiley Open Access Journal"
+          },
+          {
+            "html": "<a href=\"http://www.wileyopenaccess.com/index.html\">http://www.wileyopenaccess.com/index.html</a>",
+            "text": "http://www.wileyopenaccess.com/index.html"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Open Access Journals / Useful Links"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Directory of Open Access Journals -Provides access to over 1500 + learned journals covering all major disciplines.",
+            "text": "Directory of Open Access Journals -Provides access to over 1500 + learned journals covering all major disciplines."
+          },
+          {
+            "html": "<a href=\"https://www.doaj.org/\">https://www.doaj.org/</a>",
+            "text": "https://www.doaj.org/"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Indian Academy of Sciences (IAS) – 11 free Indian online journals.",
+            "text": "Indian Academy of Sciences (IAS) – 11 free Indian online journals."
+          },
+          {
+            "html": "<a href=\"https://www.ias.ac.in/\">https://www.ias.ac.in/</a>",
+            "text": "https://www.ias.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "NISCAIR full Text Journals.",
+            "text": "NISCAIR full Text Journals."
+          },
+          {
+            "html": "<a href=\"http://nopr.niscair.res.in/\">http://nopr.niscair.res.in/</a>",
+            "text": "http://nopr.niscair.res.in/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "BENTHAM 175 open access journals.",
+            "text": "BENTHAM 175 open access journals."
+          },
+          {
+            "html": "<a href=\"https://www.bentham.org/\">https://www.bentham.org/</a>",
+            "text": "https://www.bentham.org/"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "High Wire Press- Earths largest free-full science archives (journals) 320 journals",
+            "text": "High Wire Press- Earths largest free-full science archives (journals) 320 journals"
+          },
+          {
+            "html": "<a href=\"https://www.highwirepress.com/\">https://www.highwirepress.com/</a>",
+            "text": "https://www.highwirepress.com/"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Institute of Physics electronic journals(IOP) 60 e-journals",
+            "text": "Institute of Physics electronic journals(IOP) 60 e-journals"
+          },
+          {
+            "html": "<a href=\"https://iopscience.iop.org/journalList\">https://iopscience.iop.org/journalList</a>",
+            "text": "https://iopscience.iop.org/journalList"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Journal of the Indian Institute of Science",
+            "text": "Journal of the Indian Institute of Science"
+          },
+          {
+            "html": "<a href=\"http://journal.library.iisc.ernet.in/index.php/iisc\">http://journal.library.iisc.ernet.in/index.php/iisc</a>",
+            "text": "http://journal.library.iisc.ernet.in/index.php/iisc"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Down to Earth",
+            "text": "Down to Earth"
+          },
+          {
+            "html": "<a href=\"https://www.downtoearth.org.in/\">https://www.downtoearth.org.in/</a>",
+            "text": "https://www.downtoearth.org.in/"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Indian National Science Academy journals (INSA)",
+            "text": "Indian National Science Academy journals (INSA)"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Indian Journals",
+            "text": "Indian Journals"
+          },
+          {
+            "html": "<a href=\"http://indianjournals.com/ijor.aspx\">http://indianjournals.com/ijor.aspx</a>",
+            "text": "http://indianjournals.com/ijor.aspx"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "IETE Journals",
+            "text": "IETE Journals"
+          },
+          {
+            "html": "<a href=\"https://ietejournals.org/\">https://ietejournals.org/</a>",
+            "text": "https://ietejournals.org/"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Open j-Gate 4805 Open Access Journals",
+            "text": "Open j-Gate 4805 Open Access Journals"
+          },
+          {
+            "html": "<a href=\"https://jgateplus.com/home/\">https://jgateplus.com/home/</a>",
+            "text": "https://jgateplus.com/home/"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Open Access Journals Search Engine",
+            "text": "Open Access Journals Search Engine"
+          },
+          {
+            "html": "<a href=\"http://www.oajse.com/\">http://www.oajse.com/</a>",
+            "text": "http://www.oajse.com/"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "Medknow Publications Journals",
+            "text": "Medknow Publications Journals"
+          },
+          {
+            "html": "<a href=\"https://www.medknow.com/\">https://www.medknow.com/</a>",
+            "text": "https://www.medknow.com/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Directories / Encyclopedia"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "One look Dictionary",
+            "text": "One look Dictionary"
+          },
+          {
+            "html": "<a href=\"https://www.onelook.com/\">https://www.onelook.com/</a>",
+            "text": "https://www.onelook.com/"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Encyclopedia",
+            "text": "Encyclopedia"
+          },
+          {
+            "html": "<a href=\"https://www.encyclopedia.com/\">https://www.encyclopedia.com/</a>",
+            "text": "https://www.encyclopedia.com/"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Encyclopedia Britannica",
+            "text": "Encyclopedia Britannica"
+          },
+          {
+            "html": "<a href=\"https://www.britannica.com/\">https://www.britannica.com/</a>",
+            "text": "https://www.britannica.com/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Merriam Webster Dictionary",
+            "text": "Merriam Webster Dictionary"
+          },
+          {
+            "html": "<a href=\"https://www.merriam-webster.com/\">https://www.merriam-webster.com/</a>",
+            "text": "https://www.merriam-webster.com/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Higher Education In India"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Higher Education in India News",
+            "text": "Higher Education in India News"
+          },
+          {
+            "html": "<a href=\"http://www.academics-india.com/\">http://www.academics-india.com/</a>",
+            "text": "http://www.academics-india.com/"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "University Grants Commission (UGC)",
+            "text": "University Grants Commission (UGC)"
+          },
+          {
+            "html": "<a href=\"https://www.ugc.ac.in/\">https://www.ugc.ac.in/</a>",
+            "text": "https://www.ugc.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Ministry of Human Resource Development (MHRD)",
+            "text": "Ministry of Human Resource Development (MHRD)"
+          },
+          {
+            "html": "<a href=\"https://www.education.gov.in/en\">https://www.education.gov.in/en</a>",
+            "text": "https://www.education.gov.in/en"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "AICTE",
+            "text": "AICTE"
+          },
+          {
+            "html": "<a href=\"https://www.aicte-india.org/\">https://www.aicte-india.org/</a>",
+            "text": "https://www.aicte-india.org/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Free E-Books"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Digital Library of India is digitizing all the significant literary, artistic, and scientific works of mankind and making them freely available, in every corner of the world, for our education, study and appreciation and for all our future generations",
+            "text": "Digital Library of India is digitizing all the significant literary, artistic, and scientific works of mankind and making them freely available, in every corner of the world, for our education, study and appreciation and for all our future generations"
+          },
+          {
+            "html": "<a href=\"https://ndl.iitkgp.ac.in/\">https://ndl.iitkgp.ac.in</a>",
+            "text": "https://ndl.iitkgp.ac.in"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Project Gutenberg offers over 38,000 free ebooks",
+            "text": "Project Gutenberg offers over 38,000 free ebooks"
+          },
+          {
+            "html": "<a href=\"https://www.gutenberg.org/\">https://www.gutenberg.org/</a>",
+            "text": "https://www.gutenberg.org/"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Free fiction books",
+            "text": "Free fiction books"
+          },
+          {
+            "html": "<a href=\"https://www.couponmonk.us/blog/2020/07/freefictionbooks.html\">https://www.couponmonk.us/blog/2020/07/freefictionbooks.html</a>",
+            "text": "https://www.couponmonk.us/blog/2020/07/freefictionbooks.html"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Ebook4free",
+            "text": "Ebook4free"
+          },
+          {
+            "html": "<a href=\"https://ebooks4free.net/\">https://ebooks4free.net/</a>",
+            "text": "https://ebooks4free.net/"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Free-Books",
+            "text": "Free-Books"
+          },
+          {
+            "html": "<a href=\"http://ww1.free-books.org/?terms=ebooks%20secure%20file%20server,document%20management%20software,ebook%20readers\">http://ww1.free-books.org/?terms=ebooks%20secure%20file%20server,document%20management%20software,ebook%20readers</a>",
+            "text": "http://ww1.free-books.org/?terms=ebooks%20secure%20file%20server,document%20management%20software,ebook%20readers"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Virtual Books",
+            "text": "Virtual Books"
+          },
+          {
+            "html": "<a href=\"http://virtualbooks4u.blogspot.com/\">http://virtualbooks4u.blogspot.com/</a>",
+            "text": "http://virtualbooks4u.blogspot.com/"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Free E-Books",
+            "text": "Free E-Books"
+          },
+          {
+            "html": "<a href=\"https://bookfordownload.com/\">https://bookfordownload.com/</a>",
+            "text": "https://bookfordownload.com/"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Free Tech Books",
+            "text": "Free Tech Books"
+          },
+          {
+            "html": "<a href=\"https://www.freetechbooks.com/\">https://www.freetechbooks.com/</a>",
+            "text": "https://www.freetechbooks.com/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The Science Citation Index (SCI)"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Science Citation Index",
+            "text": "Science Citation Index"
+          },
+          {
+            "html": "<a href=\"https://clarivate.com/webofsciencegroup\">https://clarivate.com/webofsciencegroup</a>",
+            "text": "https://clarivate.com/webofsciencegroup"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "General Engineering"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Greatest Engineering Achievements",
+            "text": "Greatest Engineering Achievements"
+          },
+          {
+            "html": "<a href=\"http://www.greatachievements.org/\">http://www.greatachievements.org/</a>",
+            "text": "http://www.greatachievements.org/"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Vidyanidhi enhances access to Indian theses and enlarges the reach and audience for Indian doctoral research works",
+            "text": "Vidyanidhi enhances access to Indian theses and enlarges the reach and audience for Indian doctoral research works"
+          },
+          {
+            "html": "<a href=\"https://www.vidyanidhi.org.in/\">https://www.vidyanidhi.org.in/</a>",
+            "text": "https://www.vidyanidhi.org.in/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Open Course Wares"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "National Programme on Technology Enhanced Learning (NPTEL)",
+            "text": "National Programme on Technology Enhanced Learning (NPTEL)"
+          },
+          {
+            "html": "<a href=\"https://onlinecourses.nptel.ac.in/\">https://onlinecourses.Nptel.ac.in</a>",
+            "text": "https://onlinecourses.Nptel.ac.in"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Massachusetts Institute of Technology (MIT)",
+            "text": "Massachusetts Institute of Technology (MIT)"
+          },
+          {
+            "html": "<a href=\"https://ocw.mit.edu/\">https://ocw.mit.edu/</a>",
+            "text": "https://ocw.mit.edu/"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Open Course Wears Consortium",
+            "text": "Open Course Wears Consortium"
+          },
+          {
+            "html": "<a href=\"https://www.oeconsortium.org/members/\">https://www.oeconsortium.org/members/</a>",
+            "text": "https://www.oeconsortium.org/members/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Berkeley’s Open Courseware",
+            "text": "Berkeley’s Open Courseware"
+          },
+          {
+            "html": "<a href=\"https://rtl.berkeley.edu/webcast-and-legacy-course-capture\">https://rtl.berkeley.edu/webcast-and-legacy-course-capture</a>",
+            "text": "https://rtl.berkeley.edu/webcast-and-legacy-course-capture"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "IGNOU Resources",
+            "text": "IGNOU Resources"
+          },
+          {
+            "html": "<a href=\"https://www.egyankosh.ac.in/\">https://www.egyankosh.ac.in/</a>",
+            "text": "https://www.egyankosh.ac.in/"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Open Yale Courses",
+            "text": "Open Yale Courses"
+          },
+          {
+            "html": "<a href=\"https://oyc.yale.edu/\">https://oyc.yale.edu/</a>",
+            "text": "https://oyc.yale.edu/"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "National Science Digital Library at NISCAIR",
+            "text": "National Science Digital Library at NISCAIR"
+          },
+          {
+            "html": "<a href=\"http://op.niscair.res.in/\">http://op.NISCAIR.res.in</a>",
+            "text": "http://op.NISCAIR.res.in"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Networked Digital Library of Theses and Dissertations (NDLTD)",
+            "text": "Networked Digital Library of Theses and Dissertations (NDLTD)"
+          },
+          {
+            "html": "<a href=\"http://www.ndltd.org/\">http://www.ndltd.org/</a>",
+            "text": "http://www.ndltd.org/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Patent"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Indian Patent Searchable Database",
+            "text": "Indian Patent Searchable Database"
+          },
+          {
+            "html": "<a href=\"http://www.pfc.org.in/db/db.htm\">http://www.pfc.org.in/db/db.htm</a>",
+            "text": "http://www.pfc.org.in/db/db.htm"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "GOVT of India Patent Website",
+            "text": "GOVT of India Patent Website"
+          },
+          {
+            "html": "<a href=\"https://ipindia.gov.in/\">https://ipindia.gov.in</a>",
+            "text": "https://ipindia.gov.in"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "National Intellectual Property Organization",
+            "text": "National Intellectual Property Organization"
+          },
+          {
+            "html": "<a href=\"http://www.nipo.in/\">http://www.nipo.in/</a>",
+            "text": "http://www.nipo.in/"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "India Patent Website",
+            "text": "India Patent Website"
+          },
+          {
+            "html": "<a href=\"https://ipindia.gov.in/\">https://ipindia.gov.in/</a>",
+            "text": "https://ipindia.gov.in/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Newspaper Directory For The World"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S.No",
+            "text": "S.No"
+          },
+          {
+            "html": "Source",
+            "text": "Source"
+          },
+          {
+            "html": "Access",
+            "text": "Access"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Online Newspaper Directory for the World",
+            "text": "Online Newspaper Directory for the World"
+          },
+          {
+            "html": "<a href=\"https://onlinenewspapers.com/index.shtml\">https://onlinenewspapers.com/index.shtml</a>",
+            "text": "https://onlinenewspapers.com/index.shtml"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "India News Papers Directory",
+            "text": "India News Papers Directory"
+          },
+          {
+            "html": "<a href=\"http://www.e-paperview.com/bharat.html\">http://www.e-paperview.com/bharat.html</a>",
+            "text": "http://www.e-paperview.com/bharat.html"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://mrem.knimbus.com/user#/home",
+      "label": "https://mrem.knimbus.com/user#/home"
+    },
+    {
+      "href": "http://delnet.in/",
+      "label": "http://delnet.in"
+    },
+    {
+      "href": "http://ieeexplore.ieee.org/xplore/home.jsp",
+      "label": "http://ieeexplore.ieee.org/xplore/home.jsp"
+    },
+    {
+      "href": "http://172.16.0.136:8080/newgenlibctct/",
+      "label": "http://172.16.0.136:8080/newgenlibctct/"
+    },
+    {
+      "href": "https://ndl.iitkgp.ac.in/",
+      "label": "https://ndl.iitkgp.ac.in"
+    },
+    {
+      "href": "https://www.britishcouncil.in/library",
+      "label": "British Council Library Website"
+    },
+    {
+      "href": "http://cec.nic.in/",
+      "label": "http://cec.nic.in"
+    },
+    {
+      "href": "http://www.opendoar.org/find.php",
+      "label": "http://www.opendoar.org/find.php"
+    },
+    {
+      "href": "http://www.egyankosh.ac.in/",
+      "label": "http://www.egyankosh.ac.in/"
+    },
+    {
+      "href": "http://www.loc.gov/",
+      "label": "http://www.loc.gov"
+    },
+    {
+      "href": "http://nsdl.org/",
+      "label": "http://nsdl.org/"
+    },
+    {
+      "href": "http://nopr.niscair.res.in/",
+      "label": "http://nopr.niscair.res.in/"
+    },
+    {
+      "href": "http://nptel.ac.in/",
+      "label": "http://nptel.ac.in/"
+    },
+    {
+      "href": "http://www.bl.uk/",
+      "label": "http://www.bl.uk"
+    },
+    {
+      "href": "http://www.unesco.org/library/",
+      "label": "http://www.unesco.org/library/"
+    },
+    {
+      "href": "http://www.vlib.org/",
+      "label": "http://www.vlib.org"
+    },
+    {
+      "href": "http://www.wdl.org/",
+      "label": "http://www.wdl.org"
+    },
+    {
+      "href": "http://4ebooks.org/",
+      "label": "http://4ebooks.org/"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=108",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=108"
+    },
+    {
+      "href": "http://www.asksam.com/ebooks/",
+      "label": "http://www.asksam.com/ebooks/"
+    },
+    {
+      "href": "http://www.audible.com/t1/PBRP0329WS022409?source_code=PBRP0310WS012709",
+      "label": "http://www.audible.com/t1/PBRP0329WS022409?source_code=PBRP0310WS012709"
+    },
+    {
+      "href": "http://www.baen.com/library/",
+      "label": "http://www.baen.com/library/"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=146",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=146"
+    },
+    {
+      "href": "http://www.zillr.org/",
+      "label": "http://www.zillr.org/"
+    },
+    {
+      "href": "http://www.bookyards.com/",
+      "label": "http://www.bookyards.com/"
+    },
+    {
+      "href": "http://booksandjournals.brillonline.com/content/books",
+      "label": "http://booksandjournals.brillonline.com/content/books"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=118",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=118"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=9",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=9"
+    },
+    {
+      "href": "http://darwin-online.org.uk/",
+      "label": "http://darwin-online.org.uk/"
+    },
+    {
+      "href": "http://www.doabooks.org/",
+      "label": "http://www.doabooks.org/"
+    },
+    {
+      "href": "htt15p://www.ebooklobby.com/",
+      "label": "htt15p://www.ebooklobby.com/"
+    },
+    {
+      "href": "htt17p://www.e-book18sdirectory.com/listing.php?category=73",
+      "label": "htt17p://www.e-book18sdirectory.com/listing.php?category=73"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=21",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=21"
+    },
+    {
+      "href": "http://www2.wii.gov.in/envis/telemetry/index.html",
+      "label": "http://www2.wii.gov.in/envis/telemetry/index.html"
+    },
+    {
+      "href": "http://www.freebookspot.es/",
+      "label": "http://www.freebookspot.es/"
+    },
+    {
+      "href": "http://freecomputerbooks.com/",
+      "label": "http://freecomputerbooks.com/"
+    },
+    {
+      "href": "http://www.freetechbooks.com/",
+      "label": "http://www.freetechbooks.com/"
+    },
+    {
+      "href": "http://www.getfreeebooks.com/",
+      "label": "http://www.getfreeebooks.com/"
+    },
+    {
+      "href": "http://www.globusz.com/",
+      "label": "http://www.globusz.com/"
+    },
+    {
+      "href": "http://www.gutenberg.org/",
+      "label": "http://www.gutenberg.org/"
+    },
+    {
+      "href": "http://www.e-booksdirectory.com/listing.php?category=83",
+      "label": "http://www.e-booksdirectory.com/listing.php?category=83"
+    },
+    {
+      "href": "http://quod.lib.umich.edu/u/umhistmath/",
+      "label": "http://quod.lib.umich.edu/u/umhistmath/"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=110",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=110"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=282",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=282"
+    },
+    {
+      "href": "http://knowfree.net/",
+      "label": "http://knowfree.net/"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=268",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=268"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=74",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=74"
+    },
+    {
+      "href": "http://www.manybooks.net/",
+      "label": "http://www.manybooks.net/"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=3",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=3"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=77",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=77"
+    },
+    {
+      "href": "http://www.memoware.com/",
+      "label": "http://www.memoware.com/"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=19",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=19"
+    },
+    {
+      "href": "http://www.biguniverse.com/",
+      "label": "http://www.biguniverse.com/"
+    },
+    {
+      "href": "http://www.onlineprogrammingbooks.com/",
+      "label": "http://www.onlineprogrammingbooks.com/"
+    },
+    {
+      "href": "http://www.onlinefreeebooks.net/",
+      "label": "http://www.onlinefreeebooks.net/"
+    },
+    {
+      "href": "http://www.openbookpublishers.com/",
+      "label": "http://www.openbookpublishers.com"
+    },
+    {
+      "href": "http://www.ebooksdirectory.com/listing.php?category=136",
+      "label": "http://www.ebooksdirectory.com/listing.php?category=136"
+    },
+    {
+      "href": "http://www.aginternetwork.org/en",
+      "label": "http://www.aginternetwork.org/en"
+    },
+    {
+      "href": "http://www.bioline.org.br/journals",
+      "label": "http://www.bioline.org.br/journals"
+    },
+    {
+      "href": "http://booksandjournals.brillonline.com/content/journals",
+      "label": "http://booksandjournals.brillonline.com/content/journals"
+    },
+    {
+      "href": "http://journals.cambridge.org/action/openAccessContent",
+      "label": "http://journals.cambridge.org/action/openAccessContent"
+    },
+    {
+      "href": "http://www.cimmyt.org/",
+      "label": "http://www.cimmyt.org"
+    },
+    {
+      "href": "https://www.cogentoa.com/",
+      "label": "https://www.cogentoa.com/"
+    },
+    {
+      "href": "http://www.doaj.org/",
+      "label": "http://www.doaj.org"
+    },
+    {
+      "href": "http://www.epw.in/",
+      "label": "http://www.epw.in/"
+    },
+    {
+      "href": "http://www.escop.com/",
+      "label": "http://www.escop.com"
+    },
+    {
+      "href": "http://www.hindawi.com/journals/ecam/",
+      "label": "http://www.hindawi.com/journals/ecam/"
+    },
+    {
+      "href": "http://www.freemedicaljournals.com/",
+      "label": "http://www.freemedicaljournals.com/"
+    },
+    {
+      "href": "http://www.abc.chemistry.bsu.by/current/fulltext.htm",
+      "label": "http://www.abc.chemistry.bsu.by/current/fulltext.htm"
+    },
+    {
+      "href": "http://www.istl.org/00-fall/internet.html",
+      "label": "http://www.istl.org/00-fall/internet.html"
+    },
+    {
+      "href": "http://www.who.int/hinari/en",
+      "label": "http://www.who.int/hinari/en"
+    },
+    {
+      "href": "http://intl.highwire.org/lists/freeart.dtl",
+      "label": "http://intl.highwire.org/lists/freeart.dtl"
+    },
+    {
+      "href": "http://www.hindawi.com/oa/",
+      "label": "http://www.hindawi.com/oa/"
+    },
+    {
+      "href": "http://www.ias.ac.in/",
+      "label": "http://www.ias.ac.in/"
+    },
+    {
+      "href": "http://www.inasp.info/",
+      "label": "http://www.inasp.info/"
+    },
+    {
+      "href": "http://www.jpgmonline.com/",
+      "label": "http://www.jpgmonline.com/"
+    },
+    {
+      "href": "http://www.medind.nic.in/",
+      "label": "http://www.medind.nic.in"
+    },
+    {
+      "href": "http://www.mdpi.org/",
+      "label": "http://www.mdpi.org/"
+    },
+    {
+      "href": "http://www.bl.uk/blpac/journaltemp.html",
+      "label": "http://www.bl.uk/blpac/journaltemp.html"
+    },
+    {
+      "href": "http://precedings.nature.com/",
+      "label": "http://precedings.nature.com/"
+    },
+    {
+      "href": "http://lib.pondiuni.edu.in/nature.php",
+      "label": "http://lib.pondiuni.edu.in/nature.php"
+    },
+    {
+      "href": "http://escholarship.org/uc/uclabiolchem_nutritionbytes",
+      "label": "http://escholarship.org/uc/uclabiolchem_nutritionbytes"
+    },
+    {
+      "href": "http://www.omicsonline.org/open-access-journals-list.php",
+      "label": "http://www.omicsonline.org/open-access-journals-list.php"
+    },
+    {
+      "href": "http://www.oalib.com/",
+      "label": "http://www.oalib.com/"
+    },
+    {
+      "href": "http://www.opensciencedirectory.net/",
+      "label": "http://www.opensciencedirectory.net/"
+    },
+    {
+      "href": "http://www.palgrave-journals.com/palgraveopen/index.html",
+      "label": "http://www.palgrave-journals.com/palgraveopen/index.html"
+    },
+    {
+      "href": "http://www.parivartanpatrika.in/",
+      "label": "http://www.parivartanpatrika.in/"
+    },
+    {
+      "href": "http://de.physnet.net/PhysNet/journals.html",
+      "label": "http://de.physnet.net/PhysNet/journals.html"
+    },
+    {
+      "href": "http://www.psigate.org/",
+      "label": "http://www.psigate.org"
+    },
+    {
+      "href": "http://www.plos.org/",
+      "label": "http://www.plos.org"
+    },
+    {
+      "href": "http://www.biomedcentral.com/",
+      "label": "http://www.biomedcentral.com/"
+    },
+    {
+      "href": "http://sgo.sagepub.com/",
+      "label": "http://sgo.sagepub.com/"
+    },
+    {
+      "href": "http://www.sciepub.com/portal/Home",
+      "label": "http://www.sciepub.com/portal/Home"
+    },
+    {
+      "href": "http://www.ssrn.com/",
+      "label": "http://www.ssrn.com/"
+    },
+    {
+      "href": "http://journals.spiedigitallibrary.org/journals.aspx",
+      "label": "http://journals.spiedigitallibrary.org/journals.aspx"
+    },
+    {
+      "href": "http://www.springeropen.com/",
+      "label": "http://www.springeropen.com/"
+    },
+    {
+      "href": "http://www.tandfonline.com/page/openaccess/openjournals",
+      "label": "http://www.tandfonline.com/page/openaccess/openjournals"
+    },
+    {
+      "href": "http://www.sabinet.co.za/?page=african-journal-archive",
+      "label": "http://www.sabinet.co.za/?page=african-journal-archive"
+    },
+    {
+      "href": "http://www.pubmedcentral.com/",
+      "label": "http://www.pubmedcentral.com"
+    },
+    {
+      "href": "http://libguides.utk.edu/style",
+      "label": "http://libguides.utk.edu/style"
+    },
+    {
+      "href": "http://www.wileyopenaccess.com/index.html",
+      "label": "http://www.wileyopenaccess.com/index.html"
+    },
+    {
+      "href": "https://www.doaj.org/",
+      "label": "https://www.doaj.org/"
+    },
+    {
+      "href": "https://www.ias.ac.in/",
+      "label": "https://www.ias.ac.in/"
+    },
+    {
+      "href": "https://www.bentham.org/",
+      "label": "https://www.bentham.org/"
+    },
+    {
+      "href": "https://www.highwirepress.com/",
+      "label": "https://www.highwirepress.com/"
+    },
+    {
+      "href": "https://iopscience.iop.org/journalList",
+      "label": "https://iopscience.iop.org/journalList"
+    },
+    {
+      "href": "http://journal.library.iisc.ernet.in/index.php/iisc",
+      "label": "http://journal.library.iisc.ernet.in/index.php/iisc"
+    },
+    {
+      "href": "https://www.downtoearth.org.in/",
+      "label": "https://www.downtoearth.org.in/"
+    },
+    {
+      "href": "http://indianjournals.com/ijor.aspx",
+      "label": "http://indianjournals.com/ijor.aspx"
+    },
+    {
+      "href": "https://ietejournals.org/",
+      "label": "https://ietejournals.org/"
+    },
+    {
+      "href": "https://jgateplus.com/home/",
+      "label": "https://jgateplus.com/home/"
+    },
+    {
+      "href": "http://www.oajse.com/",
+      "label": "http://www.oajse.com/"
+    },
+    {
+      "href": "https://www.medknow.com/",
+      "label": "https://www.medknow.com/"
+    },
+    {
+      "href": "https://www.onelook.com/",
+      "label": "https://www.onelook.com/"
+    },
+    {
+      "href": "https://www.encyclopedia.com/",
+      "label": "https://www.encyclopedia.com/"
+    },
+    {
+      "href": "https://www.britannica.com/",
+      "label": "https://www.britannica.com/"
+    },
+    {
+      "href": "https://www.merriam-webster.com/",
+      "label": "https://www.merriam-webster.com/"
+    },
+    {
+      "href": "http://www.academics-india.com/",
+      "label": "http://www.academics-india.com/"
+    },
+    {
+      "href": "https://www.ugc.ac.in/",
+      "label": "https://www.ugc.ac.in/"
+    },
+    {
+      "href": "https://www.education.gov.in/en",
+      "label": "https://www.education.gov.in/en"
+    },
+    {
+      "href": "https://www.aicte-india.org/",
+      "label": "https://www.aicte-india.org/"
+    },
+    {
+      "href": "https://www.gutenberg.org/",
+      "label": "https://www.gutenberg.org/"
+    },
+    {
+      "href": "https://www.couponmonk.us/blog/2020/07/freefictionbooks.html",
+      "label": "https://www.couponmonk.us/blog/2020/07/freefictionbooks.html"
+    },
+    {
+      "href": "https://ebooks4free.net/",
+      "label": "https://ebooks4free.net/"
+    },
+    {
+      "href": "http://ww1.free-books.org/?terms=ebooks%20secure%20file%20server,document%20management%20software,ebook%20readers",
+      "label": "http://ww1.free-books.org/?terms=ebooks%20secure%20file%20server,document%20management%20software,ebook%20readers"
+    },
+    {
+      "href": "http://virtualbooks4u.blogspot.com/",
+      "label": "http://virtualbooks4u.blogspot.com/"
+    },
+    {
+      "href": "https://bookfordownload.com/",
+      "label": "https://bookfordownload.com/"
+    },
+    {
+      "href": "https://www.freetechbooks.com/",
+      "label": "https://www.freetechbooks.com/"
+    },
+    {
+      "href": "https://clarivate.com/webofsciencegroup",
+      "label": "https://clarivate.com/webofsciencegroup"
+    },
+    {
+      "href": "http://www.greatachievements.org/",
+      "label": "http://www.greatachievements.org/"
+    },
+    {
+      "href": "https://www.vidyanidhi.org.in/",
+      "label": "https://www.vidyanidhi.org.in/"
+    },
+    {
+      "href": "https://onlinecourses.nptel.ac.in/",
+      "label": "https://onlinecourses.Nptel.ac.in"
+    },
+    {
+      "href": "https://ocw.mit.edu/",
+      "label": "https://ocw.mit.edu/"
+    },
+    {
+      "href": "https://www.oeconsortium.org/members/",
+      "label": "https://www.oeconsortium.org/members/"
+    },
+    {
+      "href": "https://rtl.berkeley.edu/webcast-and-legacy-course-capture",
+      "label": "https://rtl.berkeley.edu/webcast-and-legacy-course-capture"
+    },
+    {
+      "href": "https://www.egyankosh.ac.in/",
+      "label": "https://www.egyankosh.ac.in/"
+    },
+    {
+      "href": "https://oyc.yale.edu/",
+      "label": "https://oyc.yale.edu/"
+    },
+    {
+      "href": "http://op.niscair.res.in/",
+      "label": "http://op.NISCAIR.res.in"
+    },
+    {
+      "href": "http://www.ndltd.org/",
+      "label": "http://www.ndltd.org/"
+    },
+    {
+      "href": "http://www.pfc.org.in/db/db.htm",
+      "label": "http://www.pfc.org.in/db/db.htm"
+    },
+    {
+      "href": "https://ipindia.gov.in/",
+      "label": "https://ipindia.gov.in"
+    },
+    {
+      "href": "http://www.nipo.in/",
+      "label": "http://www.nipo.in/"
+    },
+    {
+      "href": "https://onlinenewspapers.com/index.shtml",
+      "label": "https://onlinenewspapers.com/index.shtml"
+    },
+    {
+      "href": "http://www.e-paperview.com/bharat.html",
+      "label": "http://www.e-paperview.com/bharat.html"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": [
+      "library@mrem.ac.in"
+    ]
+  },
+  "flags": []
+}

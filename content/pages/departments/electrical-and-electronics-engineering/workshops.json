@@ -1,0 +1,428 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/workshops",
+  "wpId": 229451,
+  "kind": "page",
+  "title": "Workshops",
+  "oldPath": "/departments/electrical-and-electronics-engineering/workshops/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/workshops/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-01-31T18:10:04",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>List of workshops conducted in A.Y 2022-2023</strong>",
+      "text": "List of workshops conducted in A.Y 2022-2023"
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "S. No",
+            "text": "S. No"
+          },
+          {
+            "html": "Topic",
+            "text": "Topic"
+          },
+          {
+            "html": "Faculty",
+            "text": "Faculty"
+          },
+          {
+            "html": "Designation",
+            "text": "Designation"
+          },
+          {
+            "html": "Date",
+            "text": "Date"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "“Modern Trends in Electrical Machines Design and Operation”",
+            "text": "“Modern Trends in Electrical Machines Design and Operation”"
+          },
+          {
+            "html": "Dr. M. Chiranjeevi",
+            "text": "Dr. M. Chiranjeevi"
+          },
+          {
+            "html": "Assoc. Professor, HITAM, Hyderabad",
+            "text": "Assoc. Professor, HITAM, Hyderabad"
+          },
+          {
+            "html": "25-10-2022",
+            "text": "25-10-2022"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Advancement of Power Electronics applications with RES",
+            "text": "Advancement of Power Electronics applications with RES"
+          },
+          {
+            "html": "Dr. O. P. Suresh",
+            "text": "Dr. O. P. Suresh"
+          },
+          {
+            "html": "Prof, Dept. of EEE, HITAM College, Hyderabad.",
+            "text": "Prof, Dept. of EEE, HITAM College, Hyderabad."
+          },
+          {
+            "html": "01-06-2023",
+            "text": "01-06-2023"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "“HVDC Transmission Overview: Technology, Applications, and Future Trends”",
+            "text": "“HVDC Transmission Overview: Technology, Applications, and Future Trends”"
+          },
+          {
+            "html": "Mr. Ch. Srinivas",
+            "text": "Mr. Ch. Srinivas"
+          },
+          {
+            "html": "Assoc. Professor, SMEC, Hyderabad",
+            "text": "Assoc. Professor, SMEC, Hyderabad"
+          },
+          {
+            "html": "03-02-2023",
+            "text": "03-02-2023"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "“Electric Machine Control Techniques and Applications Workshop”",
+            "text": "“Electric Machine Control Techniques and Applications Workshop”"
+          },
+          {
+            "html": "Mr. V. Sunil Kumar &nbsp;",
+            "text": "Mr. V. Sunil Kumar"
+          },
+          {
+            "html": "Assoc. Professor, CMREC, Hyderabad &nbsp;",
+            "text": "Assoc. Professor, CMREC, Hyderabad"
+          },
+          {
+            "html": "24-02-2023",
+            "text": "24-02-2023"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "“Modelling and Simulation of Electrical Machines using MATLAB”",
+            "text": "“Modelling and Simulation of Electrical Machines using MATLAB”"
+          },
+          {
+            "html": "Dr. N.V. Ramana &nbsp;",
+            "text": "Dr. N.V. Ramana"
+          },
+          {
+            "html": "Professor, JNTUH, Hyderabad &nbsp;",
+            "text": "Professor, JNTUH, Hyderabad"
+          },
+          {
+            "html": "10-03-2023",
+            "text": "10-03-2023"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "“The Role of Electrical Engineers in Addressing Global Socio-Technological Challenges”",
+            "text": "“The Role of Electrical Engineers in Addressing Global Socio-Technological Challenges”"
+          },
+          {
+            "html": "Dr.Ch. Santhan Kumar",
+            "text": "Dr.Ch. Santhan Kumar"
+          },
+          {
+            "html": "HOD and Associate Professor, Lord’s institute of Eng&amp; Tech, Hyderabad",
+            "text": "HOD and Associate Professor, Lord’s institute of Eng& Tech, Hyderabad"
+          },
+          {
+            "html": "21-03-2023",
+            "text": "21-03-2023"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "“Smart Grid Technologies for Environmental Sustainability”",
+            "text": "“Smart Grid Technologies for Environmental Sustainability”"
+          },
+          {
+            "html": "Dr. B. Srinivas",
+            "text": "Dr. B. Srinivas"
+          },
+          {
+            "html": "Assoc Prof, Dept. of EEE, MREM Engineering college, Hyderabad",
+            "text": "Assoc Prof, Dept. of EEE, MREM Engineering college, Hyderabad"
+          },
+          {
+            "html": "29-03-2023",
+            "text": "29-03-2023"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Principle of Ethics in Electrical Engineering",
+            "text": "Principle of Ethics in Electrical Engineering"
+          },
+          {
+            "html": "Dr. S. MastanVali",
+            "text": "Dr. S. MastanVali"
+          },
+          {
+            "html": "Assoc Prof, MREM, Hyderabad",
+            "text": "Assoc Prof, MREM, Hyderabad"
+          },
+          {
+            "html": "04-03-2023",
+            "text": "04-03-2023"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "“Enhancing Communication Skills for Electrical Engineering Teams”",
+            "text": "“Enhancing Communication Skills for Electrical Engineering Teams”"
+          },
+          {
+            "html": "Dr. K Srinivas Rao",
+            "text": "Dr. K Srinivas Rao"
+          },
+          {
+            "html": "Assoc Prof, ANITS Engineering college",
+            "text": "Assoc Prof, ANITS Engineering college"
+          },
+          {
+            "html": "07-02-2023",
+            "text": "07-02-2023"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "“Advanced Modulation Techniques for Communication Systems”",
+            "text": "“Advanced Modulation Techniques for Communication Systems”"
+          },
+          {
+            "html": "Dr. PVSN RAJU",
+            "text": "Dr. PVSN RAJU"
+          },
+          {
+            "html": "Professor, English, MREM",
+            "text": "Professor, English, MREM"
+          },
+          {
+            "html": "04-04-2023",
+            "text": "04-04-2023"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "“Effective Project Planning and Execution in Electrical Engineering”",
+            "text": "“Effective Project Planning and Execution in Electrical Engineering”"
+          },
+          {
+            "html": "Mr. M. Siddhartha",
+            "text": "Mr. M. Siddhartha"
+          },
+          {
+            "html": "Assoc Prof, HITAM, Hyderabad",
+            "text": "Assoc Prof, HITAM, Hyderabad"
+          },
+          {
+            "html": "14-03-2023",
+            "text": "14-03-2023"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "“Renewable Energy Technologies: A Lifelong Learning Perspective”",
+            "text": "“Renewable Energy Technologies: A Lifelong Learning Perspective”"
+          },
+          {
+            "html": "Dr. N. Ramachandra &nbsp;",
+            "text": "Dr. N. Ramachandra"
+          },
+          {
+            "html": "Prof, Dept. of EEE, St. Marten’s Engineering College, Hyderabad",
+            "text": "Prof, Dept. of EEE, St. Marten’s Engineering College, Hyderabad"
+          },
+          {
+            "html": "03-04-2023",
+            "text": "03-04-2023"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "“Advanced Technologies in High Voltage DC Transmission Systems”",
+            "text": "“Advanced Technologies in High Voltage DC Transmission Systems”"
+          },
+          {
+            "html": "Dr. K. Bhaumik &nbsp;",
+            "text": "Dr. K. Bhaumik"
+          },
+          {
+            "html": "Assoc. Professor, MREM, Hyderabad",
+            "text": "Assoc. Professor, MREM, Hyderabad"
+          },
+          {
+            "html": "04-05-2023",
+            "text": "04-05-2023"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "“Fundamentals of Electrical Machines: Theory and Applications”",
+            "text": "“Fundamentals of Electrical Machines: Theory and Applications”"
+          },
+          {
+            "html": "Dr. B. MabuSarif &nbsp;",
+            "text": "Dr. B. MabuSarif"
+          },
+          {
+            "html": "Assoc. Professor, MREM, Hyderabad",
+            "text": "Assoc. Professor, MREM, Hyderabad"
+          },
+          {
+            "html": "19-05-2023",
+            "text": "19-05-2023"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "“HVDC Transmission: Modelling and Simulation Workshop”",
+            "text": "“HVDC Transmission: Modelling and Simulation Workshop”"
+          },
+          {
+            "html": "Dr. N.V. Ramana &nbsp;",
+            "text": "Dr. N.V. Ramana"
+          },
+          {
+            "html": "Professor, JNTUH, Hyderabad",
+            "text": "Professor, JNTUH, Hyderabad"
+          },
+          {
+            "html": "12-04-2023",
+            "text": "12-04-2023"
+          }
+        ],
+        [
+          {
+            "html": "16",
+            "text": "16"
+          },
+          {
+            "html": "“Design and Operation of Electric Motors and Generators”",
+            "text": "“Design and Operation of Electric Motors and Generators”"
+          },
+          {
+            "html": "Dr. N. Ramachandra &nbsp;",
+            "text": "Dr. N. Ramachandra"
+          },
+          {
+            "html": "Prof, Dept. of EEE, St. Marten’s Engineering College, Hyderabad",
+            "text": "Prof, Dept. of EEE, St. Marten’s Engineering College, Hyderabad"
+          },
+          {
+            "html": "15-03-2023",
+            "text": "15-03-2023"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop1.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop2.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop3.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop4.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop5.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop6.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop7.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop8.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop9.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop10.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/workshop11.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

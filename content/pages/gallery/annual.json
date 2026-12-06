@@ -1,0 +1,54 @@
+{
+  "key": "gallery/annual",
+  "wpId": 227111,
+  "kind": "page",
+  "title": "Annual Day",
+  "oldPath": "/gallery/annual/",
+  "sourceUrl": "https://mrem.ac.in/gallery/annual/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:07:51",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Annaul Day 2023:</strong><br>",
+      "text": "Annaul Day 2023:"
+    },
+    {
+      "type": "paragraph",
+      "html": "IGNITE 2025",
+      "text": "IGNITE 2025"
+    },
+    {
+      "type": "link",
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad1.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad2.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad3.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad4.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad5.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2023/06/ad6.jpeg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,39 @@
+{
+  "key": "departments/cse-aiml/class-coordinators",
+  "wpId": 225503,
+  "kind": "page",
+  "title": "Class Coordinators",
+  "oldPath": "/departments/cse-aiml/class-coordinators/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/class-coordinators/",
+  "parentKey": "departments/cse-aiml",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-aiml",
+      "title": "CSE – AI&ML"
+    }
+  ],
+  "modified": "2022-07-30T07:05:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Class Coordinators"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

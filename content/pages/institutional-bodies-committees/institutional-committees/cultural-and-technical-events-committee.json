@@ -1,0 +1,272 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee",
+  "wpId": 229177,
+  "kind": "page",
+  "title": "Cultural and Technical Events Committee",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-06-27T07:09:10",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S No.</strong>",
+            "text": "S No."
+          },
+          {
+            "html": "<strong>Name</strong>",
+            "text": "Name"
+          },
+          {
+            "html": "<strong>Back Ground</strong>",
+            "text": "Back Ground"
+          },
+          {
+            "html": "<strong>Designation in the Committee</strong>",
+            "text": "Designation in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr. M. Sreedhar Reddy",
+            "text": "Dr. M. Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of MREM",
+            "text": "Principal of MREM"
+          },
+          {
+            "html": "Chairperson",
+            "text": "Chairperson"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Mrs. M. Revathi",
+            "text": "Mrs. M. Revathi"
+          },
+          {
+            "html": "Assistant Professor of Civil",
+            "text": "Assistant Professor of Civil"
+          },
+          {
+            "html": "Coordinator",
+            "text": "Coordinator"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr. B. Subba Ratnam",
+            "text": "Dr. B. Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mrs. P. Ashwini",
+            "text": "Mrs. P. Ashwini"
+          },
+          {
+            "html": "Assistant Professor of CSM",
+            "text": "Assistant Professor of CSM"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mrs. P. Kavitha",
+            "text": "Mrs. P. Kavitha"
+          },
+          {
+            "html": "Assistant Professor of CSC",
+            "text": "Assistant Professor of CSC"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mrs. P. Sumalatha",
+            "text": "Mrs. P. Sumalatha"
+          },
+          {
+            "html": "Assistant Professor of Physics",
+            "text": "Assistant Professor of Physics"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mrs. T. Shirisha",
+            "text": "Mrs. T. Shirisha"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Dr. M. Priyanka",
+            "text": "Dr. M. Priyanka"
+          },
+          {
+            "html": "Assistant Professor of Civil",
+            "text": "Assistant Professor of Civil"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr. B. Ravi",
+            "text": "Mr. B. Ravi"
+          },
+          {
+            "html": "Assistant Professor of Mech",
+            "text": "Assistant Professor of Mech"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Mrs. Geetha Rani",
+            "text": "Mrs. Geetha Rani"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Mr. N. Prashanth",
+            "text": "Mr. N. Prashanth"
+          },
+          {
+            "html": "Physical Director",
+            "text": "Physical Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Mr. B. Mahesh",
+            "text": "Mr. B. Mahesh"
+          },
+          {
+            "html": "Administrative Officer",
+            "text": "Administrative Officer"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

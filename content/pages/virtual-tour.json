@@ -1,0 +1,27 @@
+{
+  "key": "virtual-tour",
+  "wpId": 232968,
+  "kind": "page",
+  "title": "Virtual Tour",
+  "oldPath": "/virtual-tour/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2025-06-06T09:27:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749202056410!6m8!1m7!1sCAoSHENJQUJJaEI5Rk1JU0k5bzFwMWdxemlHQjJYSGM.!2m2!1d17.63288872199893!2d78.5059462688726!3f281.7811212874055!4f-10.413930081559968!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

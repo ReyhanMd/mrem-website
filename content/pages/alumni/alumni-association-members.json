@@ -1,0 +1,195 @@
+{
+  "key": "alumni/alumni-association-members",
+  "wpId": 228170,
+  "kind": "page",
+  "title": "Alumni Association Members",
+  "oldPath": "/alumni/alumni-association-members/",
+  "sourceUrl": "https://mrem.ac.in/alumni/alumni-association-members/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2024-06-27T08:29:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/12/80383e9b-31d3-464e-8775-04c1e7626a3e_page-0001-724x1024.jpg",
+      "alt": ""
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>NAME OF THE ALUMNI MEMBER</strong>",
+            "text": "NAME OF THE ALUMNI MEMBER"
+          },
+          {
+            "html": "<strong>POSITION</strong>",
+            "text": "POSITION"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1.",
+            "text": "1."
+          },
+          {
+            "html": "S. ABHISHEK YADAV<br> <sub>Assistant Professor of IT, Alumni</sub>",
+            "text": "S. ABHISHEK YADAV Assistant Professor of IT, Alumni"
+          },
+          {
+            "html": "President",
+            "text": "President"
+          }
+        ],
+        [
+          {
+            "html": "2.",
+            "text": "2."
+          },
+          {
+            "html": "V. BHARATH SIMHA REDDY<br> <sub>Assistant Professor of Mech</sub>",
+            "text": "V. BHARATH SIMHA REDDY Assistant Professor of Mech"
+          },
+          {
+            "html": "Vice president",
+            "text": "Vice president"
+          }
+        ],
+        [
+          {
+            "html": "3.",
+            "text": "3."
+          },
+          {
+            "html": "Dr. SHAIK MASTAN VALI<br> <sub>Associate Professor of MBA, Alumni</sub>",
+            "text": "Dr. SHAIK MASTAN VALI Associate Professor of MBA, Alumni"
+          },
+          {
+            "html": "General Secretary",
+            "text": "General Secretary"
+          }
+        ],
+        [
+          {
+            "html": "4.",
+            "text": "4."
+          },
+          {
+            "html": "T. SRIKANTH<br> <sub>Assistant Professor of MBA, Alumni</sub>",
+            "text": "T. SRIKANTH Assistant Professor of MBA, Alumni"
+          },
+          {
+            "html": "Joint Secretary",
+            "text": "Joint Secretary"
+          }
+        ],
+        [
+          {
+            "html": "5.",
+            "text": "5."
+          },
+          {
+            "html": "S. PRANAY KUMAR<br> <sub>Assistant Professor of CE, Alumni</sub>",
+            "text": "S. PRANAY KUMAR Assistant Professor of CE, Alumni"
+          },
+          {
+            "html": "Treasurer",
+            "text": "Treasurer"
+          }
+        ],
+        [
+          {
+            "html": "6.",
+            "text": "6."
+          },
+          {
+            "html": "S. SUHASINI<br> <sub>Assistant Professor of EEE, Alumni</sub>",
+            "text": "S. SUHASINI Assistant Professor of EEE, Alumni"
+          },
+          {
+            "html": "Executive Member",
+            "text": "Executive Member"
+          }
+        ],
+        [
+          {
+            "html": "7.",
+            "text": "7."
+          },
+          {
+            "html": "K. GEETHA RANI<br> <sub>Assistant Professor of EEE, Alumni</sub>",
+            "text": "K. GEETHA RANI Assistant Professor of EEE, Alumni"
+          },
+          {
+            "html": "Executive Member",
+            "text": "Executive Member"
+          }
+        ],
+        [
+          {
+            "html": "8.",
+            "text": "8."
+          },
+          {
+            "html": "GOPA RAJU<br> <sub>Alumni, Software Engineer, ATOS-Syntel Link RD MIDC</sub>",
+            "text": "GOPA RAJU Alumni, Software Engineer, ATOS-Syntel Link RD MIDC"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9.",
+            "text": "9."
+          },
+          {
+            "html": "SANA KUSHIRRIA SHAIK<br> <sub>Alumni, Product Manager, ICICI Bank</sub>",
+            "text": "SANA KUSHIRRIA SHAIK Alumni, Product Manager, ICICI Bank"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10.",
+            "text": "10."
+          },
+          {
+            "html": "S. SAHAS REDDY<br> Alumni, Infosys, Bangalore.",
+            "text": "S. SAHAS REDDY Alumni, Infosys, Bangalore."
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/12/80383e9b-31d3-464e-8775-04c1e7626a3e_page-0001-724x1024.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

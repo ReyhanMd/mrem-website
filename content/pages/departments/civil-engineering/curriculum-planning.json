@@ -1,0 +1,39 @@
+{
+  "key": "departments/civil-engineering/curriculum-planning",
+  "wpId": 231917,
+  "kind": "page",
+  "title": "Curriculum Planning",
+  "oldPath": "/departments/civil-engineering/curriculum-planning/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/curriculum-planning/",
+  "parentKey": "departments/civil-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/civil-engineering",
+      "title": "CIVIL Engineering"
+    }
+  ],
+  "modified": "2024-09-19T10:08:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Curriculum Planning"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "key": "departments/electronics-communications-engineering/course-outcomes-cos",
+  "wpId": 232180,
+  "kind": "page",
+  "title": "ECE – Course Outcomes (COs)",
+  "oldPath": "/departments/electronics-communications-engineering/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/course-outcomes-cos/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2024-11-14T11:19:19",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R22-6.pdf\">R22</a>",
+      "text": "R22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R18-6.pdf\">R18</a>",
+      "text": "R18"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R16-4.pdf\">R16</a>",
+      "text": "R16"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R22-6.pdf",
+      "label": "R22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R18-6.pdf",
+      "label": "R18",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R16-4.pdf",
+      "label": "R16",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

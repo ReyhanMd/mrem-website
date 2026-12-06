@@ -1,0 +1,30 @@
+{
+  "key": "annual-report-for-the-celebration-events",
+  "wpId": 229704,
+  "kind": "page",
+  "title": "Annual Report for the Celebration & Events",
+  "oldPath": "/annual-report-for-the-celebration-events/",
+  "sourceUrl": "https://mrem.ac.in/annual-report-for-the-celebration-events/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-05-22T09:25:45",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Annual Report for the Celebration & Events"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

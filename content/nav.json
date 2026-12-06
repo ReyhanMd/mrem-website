@@ -1,0 +1,659 @@
+{
+  "menus": {
+    "main-menu": [
+      {
+        "label": "HOME",
+        "href": "https://mrem.ac.in/",
+        "children": []
+      },
+      {
+        "label": "ABOUT COLLEGE",
+        "href": null,
+        "children": [
+          {
+            "label": "Vision & Mission",
+            "href": "https://mrem.ac.in/about-college/vision-mission/",
+            "children": []
+          },
+          {
+            "label": "Governing Body",
+            "href": "https://mrem.ac.in/about-college/about-governing-body/",
+            "children": []
+          },
+          {
+            "label": "Chairman’s Message",
+            "href": "https://mrem.ac.in/about-college/about-chairman/",
+            "children": []
+          },
+          {
+            "label": "Secretary’s Message",
+            "href": "https://mrem.ac.in/about-college/about-secretary/",
+            "children": []
+          },
+          {
+            "label": "Principal’s Welcome Address",
+            "href": "https://mrem.ac.in/about-college/about-principal/",
+            "children": []
+          },
+          {
+            "label": "Director – Finance & Accounts",
+            "href": "https://mrem.ac.in/about-college/director-finance-accounts/",
+            "children": []
+          },
+          {
+            "label": "Director-Training and Placements",
+            "href": "https://mrem.ac.in/about-college/director-training-and-placements/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Admissions",
+        "href": null,
+        "children": [
+          {
+            "label": "Admissions",
+            "href": "https://mrem.ac.in/admissions/admissions/",
+            "children": []
+          },
+          {
+            "label": "Fee Structure",
+            "href": "https://mrem.ac.in/admissions/fee-structure/",
+            "children": []
+          },
+          {
+            "label": "Courses Offered",
+            "href": "https://mrem.ac.in/admissions/courses-offered/",
+            "children": []
+          },
+          {
+            "label": "EAPCET Cut Ranks of 2025-26",
+            "href": "https://mrem.ac.in/admissions/admission-process/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "AFFILIATIONS",
+        "href": "https://mrem.ac.in/academics/affiliations/",
+        "children": []
+      },
+      {
+        "label": "FACILITIES",
+        "href": "https://mrem.ac.in/infrastructure/",
+        "children": [
+          {
+            "label": "Seminar Halls",
+            "href": "https://mrem.ac.in/infrastructure/seminar-halls/",
+            "children": []
+          },
+          {
+            "label": "Library",
+            "href": "https://mrem.ac.in/infrastructure/library/",
+            "children": []
+          },
+          {
+            "label": "NCC",
+            "href": "https://mrem.ac.in/facilities/ncc/",
+            "children": []
+          },
+          {
+            "label": "NSS",
+            "href": "https://mrem.ac.in/facilities/nss/",
+            "children": []
+          },
+          {
+            "label": "Hostels",
+            "href": "https://mrem.ac.in/infrastructure/admin-office/",
+            "children": []
+          },
+          {
+            "label": "Transport",
+            "href": "https://mrem.ac.in/infrastructure/transport/",
+            "children": []
+          },
+          {
+            "label": "WiFi Enabled Campus",
+            "href": "https://mrem.ac.in/infrastructure/wifi-enabled-campus/",
+            "children": []
+          },
+          {
+            "label": "Medical Centre",
+            "href": "https://mrem.ac.in/infrastructure/medical-centre/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "PLACEMENT CELL",
+        "href": "https://mrem.ac.in/placements-cell/placement-cell-intro/",
+        "children": []
+      },
+      {
+        "label": "DEPARTMENTS",
+        "href": "https://mrem.ac.in/departments/",
+        "children": [
+          {
+            "label": "Computer Science and Engineering",
+            "href": "https://mrem.ac.in/departments/computer-science-and-engineering/",
+            "children": []
+          },
+          {
+            "label": "CSE – AIML",
+            "href": "https://mrem.ac.in/departments/cse-aiml/",
+            "children": []
+          },
+          {
+            "label": "CSE – Data Science",
+            "href": "https://mrem.ac.in/departments/cse-data-science/",
+            "children": []
+          },
+          {
+            "label": "Information Technology",
+            "href": "https://mrem.ac.in/departments/information-technology/",
+            "children": []
+          },
+          {
+            "label": "CIVIL Engineering",
+            "href": "https://mrem.ac.in/departments/civil-engineering/",
+            "children": []
+          },
+          {
+            "label": "Mechanical Engineering",
+            "href": "https://mrem.ac.in/departments/mechanical-engineering/",
+            "children": []
+          },
+          {
+            "label": "Electronics & Communications Engineering",
+            "href": "https://mrem.ac.in/departments/electronics-communications-engineering/",
+            "children": []
+          },
+          {
+            "label": "Electrical and Electronics Engineering",
+            "href": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/",
+            "children": []
+          },
+          {
+            "label": "Humanities & Sciences",
+            "href": "https://mrem.ac.in/departments/humanities-sciences/",
+            "children": []
+          },
+          {
+            "label": "MBA",
+            "href": "https://mrem.ac.in/departments/master-of-business-administration-mba/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Exam Section",
+        "href": "https://mrem.ac.in/exam-section/about/",
+        "children": [
+          {
+            "label": "Controller of Examinations",
+            "href": "https://mrem.ac.in/exam-section/coe/",
+            "children": []
+          },
+          {
+            "label": "Academic Calendar",
+            "href": "https://mrem.ac.in/exam-section/academic-calendar/",
+            "children": []
+          },
+          {
+            "label": "Notifications",
+            "href": "https://mrem.ac.in/exam-section/notifications/",
+            "children": []
+          },
+          {
+            "label": "Exam Schedules",
+            "href": "https://mrem.ac.in/exam-section/exam-schedules/",
+            "children": []
+          },
+          {
+            "label": "Exam Results",
+            "href": "https://mrem.ac.in/exam-section/exam-results/",
+            "children": []
+          },
+          {
+            "label": "Academic Regulations",
+            "href": "https://mrem.ac.in/exam-section/academic-regulations/",
+            "children": []
+          },
+          {
+            "label": "Exam Fee",
+            "href": "https://mrem.ac.in/exam-section/exam-fee/",
+            "children": []
+          },
+          {
+            "label": "Exam Applications",
+            "href": "https://mrem.ac.in/exam-section/exam-applications/",
+            "children": []
+          },
+          {
+            "label": "Previous Question Papers",
+            "href": "https://mrem.ac.in/exam-section/previous-question-papers/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Professional Bodies",
+        "href": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/",
+        "children": []
+      },
+      {
+        "label": "Institutional Committee",
+        "href": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/all-committees/",
+        "children": []
+      },
+      {
+        "label": "IQAC",
+        "href": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/",
+        "children": []
+      },
+      {
+        "label": "NBA",
+        "href": "https://mrem.ac.in/nba/",
+        "children": []
+      },
+      {
+        "label": "NAAC",
+        "href": "https://mrem.ac.in/naac/naac/",
+        "children": []
+      },
+      {
+        "label": "NIRF",
+        "href": "https://mrem.ac.in/nirf/",
+        "children": []
+      },
+      {
+        "label": "Sports",
+        "href": "https://mrem.ac.in/sports/",
+        "children": []
+      },
+      {
+        "label": "R&D",
+        "href": "https://mrem.ac.in/rd/",
+        "children": []
+      },
+      {
+        "label": "Incubation Center",
+        "href": "https://mrem.ac.in/incubation-center/",
+        "children": []
+      },
+      {
+        "label": "Alumni",
+        "href": "https://mrem.ac.in/alumni/",
+        "children": []
+      },
+      {
+        "label": "MoU’s",
+        "href": "https://mrem.ac.in/mous/",
+        "children": []
+      }
+    ],
+    "mobile-menu": [
+      {
+        "label": "HOME",
+        "href": "https://mrem.ac.in/",
+        "children": []
+      },
+      {
+        "label": "ABOUT COLLEGE",
+        "href": null,
+        "children": []
+      },
+      {
+        "label": "FACILITIES",
+        "href": "https://mrem.ac.in/infrastructure/",
+        "children": [
+          {
+            "label": "Library",
+            "href": "https://mrem.ac.in/infrastructure/library/",
+            "children": []
+          },
+          {
+            "label": "Transport",
+            "href": "https://mrem.ac.in/infrastructure/transport/",
+            "children": []
+          },
+          {
+            "label": "Medical Centre",
+            "href": "https://mrem.ac.in/infrastructure/medical-centre/",
+            "children": []
+          },
+          {
+            "label": "NCC",
+            "href": "https://mrem.ac.in/facilities/ncc/",
+            "children": []
+          },
+          {
+            "label": "NSS",
+            "href": "https://mrem.ac.in/facilities/nss/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "DEPARTMENTS",
+        "href": "https://mrem.ac.in/departments/",
+        "children": [
+          {
+            "label": "Computer Science and Engineering",
+            "href": "https://mrem.ac.in/departments/computer-science-and-engineering/",
+            "children": []
+          },
+          {
+            "label": "CSE – AIML",
+            "href": "https://mrem.ac.in/departments/cse-aiml/",
+            "children": []
+          },
+          {
+            "label": "CSE – Data Science",
+            "href": "https://mrem.ac.in/departments/cse-data-science/",
+            "children": []
+          },
+          {
+            "label": "CSE – Cyber Security",
+            "href": "https://mrem.ac.in/departments/cse-cyber-security/",
+            "children": []
+          },
+          {
+            "label": "CSE – Internet of Things(IoT)",
+            "href": "https://mrem.ac.in/departments/cse-iot/",
+            "children": []
+          },
+          {
+            "label": "Information Technology",
+            "href": "https://mrem.ac.in/departments/information-technology/",
+            "children": []
+          },
+          {
+            "label": "Electronics & Communications Engineering",
+            "href": "https://mrem.ac.in/departments/electronics-communications-engineering/",
+            "children": []
+          },
+          {
+            "label": "Electrical and Electronics Engineering",
+            "href": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/",
+            "children": []
+          },
+          {
+            "label": "CIVIL Engineering",
+            "href": "https://mrem.ac.in/departments/civil-engineering/",
+            "children": []
+          },
+          {
+            "label": "Mechanical Engineering",
+            "href": "https://mrem.ac.in/departments/mechanical-engineering/",
+            "children": []
+          },
+          {
+            "label": "Humanities & Sciences",
+            "href": "https://mrem.ac.in/departments/humanities-sciences/",
+            "children": []
+          },
+          {
+            "label": "Master of Business Administration (MBA)",
+            "href": "https://mrem.ac.in/departments/master-of-business-administration-mba/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "EXAM SECTION",
+        "href": "https://mrem.ac.in/exam-section/",
+        "children": [
+          {
+            "label": "Academic Calendar",
+            "href": "https://mrem.ac.in/academics/academic-calendar/",
+            "children": []
+          },
+          {
+            "label": "Notifications",
+            "href": "https://mrem.ac.in/exam-section/notifications/",
+            "children": []
+          },
+          {
+            "label": "Consolidated Internal Marks",
+            "href": "https://mrem.ac.in/exam-section/consolidated-internal-marks/",
+            "children": []
+          },
+          {
+            "label": "Exam Applications",
+            "href": "https://mrem.ac.in/exam-section/exam-applications/",
+            "children": []
+          },
+          {
+            "label": "Exam Schedules",
+            "href": "https://mrem.ac.in/exam-section/exam-schedules/",
+            "children": []
+          },
+          {
+            "label": "Exam Results",
+            "href": "https://mrem.ac.in/exam-section/exam-results/",
+            "children": []
+          },
+          {
+            "label": "Previous Question Papers",
+            "href": "https://mrem.ac.in/exam-section/previous-question-papers/",
+            "children": []
+          },
+          {
+            "label": "Syllabus",
+            "href": "https://mrem.ac.in/exam-section/syllabus/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Placement Cell",
+        "href": null,
+        "children": [
+          {
+            "label": "Placement Cell",
+            "href": "https://mrem.ac.in/placement-cell/",
+            "children": []
+          },
+          {
+            "label": "Student Training",
+            "href": "https://mrem.ac.in/placements-cell/student-training/",
+            "children": []
+          },
+          {
+            "label": "Students Placed",
+            "href": "https://mrem.ac.in/placements-cell/students-placed/",
+            "children": []
+          },
+          {
+            "label": "Career Guidance",
+            "href": "https://mrem.ac.in/placements-cell/career-guidance/",
+            "children": []
+          },
+          {
+            "label": "Entrepreneur Development Cell",
+            "href": "https://mrem.ac.in/placement-cell/entrepreneur-development-cell/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Professional Bodies",
+        "href": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/",
+        "children": []
+      },
+      {
+        "label": "Institutional Committees",
+        "href": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/",
+        "children": []
+      },
+      {
+        "label": "IQAC",
+        "href": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/",
+        "children": []
+      },
+      {
+        "label": "NBA",
+        "href": "https://mrem.ac.in/nba/",
+        "children": []
+      },
+      {
+        "label": "NAAC",
+        "href": "https://mrem.ac.in/naac/naac/",
+        "children": []
+      }
+    ],
+    "academics-footer": [
+      {
+        "label": "Courses Offered",
+        "href": "https://mrem.ac.in/admissions/courses-offered/",
+        "children": []
+      },
+      {
+        "label": "Admissions",
+        "href": "https://mrem.ac.in/admissions/admissions/",
+        "children": []
+      },
+      {
+        "label": "Fee Structure",
+        "href": "https://mrem.ac.in/admissions/fee-structure/",
+        "children": []
+      },
+      {
+        "label": "Affiliations",
+        "href": "https://mrem.ac.in/academics/affiliations/",
+        "children": []
+      },
+      {
+        "label": "Academic Regulations",
+        "href": "https://mrem.ac.in/exam-section/academic-regulations/",
+        "children": []
+      },
+      {
+        "label": "Syllabi",
+        "href": "https://mrem.ac.in/academics/syllabi/",
+        "children": []
+      }
+    ],
+    "quick-links-footer-menu": [
+      {
+        "label": "Mandatory Disclosure",
+        "href": "https://mrem.ac.in/mandatory-disclosure/",
+        "children": []
+      },
+      {
+        "label": "Terms and Conditions of Online Fee",
+        "href": "https://mrem.ac.in/terms-and-conditions-of-online-fee/",
+        "children": []
+      },
+      {
+        "label": "Feedback",
+        "href": "https://mrem.ac.in/quick-links/feedback/",
+        "children": []
+      },
+      {
+        "label": "IT Returns and Audit Reports",
+        "href": "https://mrem.ac.in/audit-statement/",
+        "children": []
+      },
+      {
+        "label": "Roles and Responsibilities of Governing Body",
+        "href": "https://mrem.ac.in/wp-content/uploads/2024/01/Governing-Boy-RoR.pdf",
+        "children": []
+      },
+      {
+        "label": "HR Policy",
+        "href": "https://mrem.ac.in/wp-content/uploads/2024/01/HR-POLICY.pdf",
+        "children": []
+      },
+      {
+        "label": "MREM Strategic Plan",
+        "href": "https://mrem.ac.in/wp-content/uploads/2024/01/MREM-Strategic-plan-_-2020-25.pdf",
+        "children": []
+      },
+      {
+        "label": "OBE Plan",
+        "href": "https://mrem.ac.in/wp-content/uploads/2024/01/MREM_OBE_MANUAL.pdf",
+        "children": []
+      },
+      {
+        "label": "IQAC – Internal Quality Assessment Cell",
+        "href": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/",
+        "children": []
+      },
+      {
+        "label": "AICTE APPROVALS",
+        "href": "https://mrem.ac.in/quick-links/aicte-approvals/",
+        "children": []
+      },
+      {
+        "label": "Under Section (2f)/12B of the UGC Act 1956",
+        "href": "https://mrem.ac.in/quick-links/under-section-2f-12b-of-the-ugc-act-1956/",
+        "children": []
+      },
+      {
+        "label": "Ombuds",
+        "href": "https://mrem.ac.in/wp-content/uploads/2024/01/713Ombudsperson-Cir.pdf.crdownload.pdf",
+        "children": []
+      }
+    ]
+  },
+  "headerFooterLinks": [
+    {
+      "href": "https://www.facebook.com/MREMOFFICIAL08",
+      "label": "Follow"
+    },
+    {
+      "href": "https://www.instagram.com/MREMOFFICIAL08",
+      "label": "Follow"
+    },
+    {
+      "href": "https://www.twitter.com/MREMOFFICIAL08",
+      "label": "Follow"
+    },
+    {
+      "href": "https://www.linkedin.com/MREMOFFICIAL08",
+      "label": "Follow"
+    },
+    {
+      "href": "https://www.youtube.com/MREMOFFICIAL08",
+      "label": "Follow"
+    },
+    {
+      "href": "mailto:info@mrem.ac.in",
+      "label": "info@mrem.ac.in"
+    },
+    {
+      "href": "tel:+919346009494",
+      "label": "93460 09494"
+    },
+    {
+      "href": "https://mremerp.in/",
+      "label": "Student Login"
+    },
+    {
+      "href": "https://mrem.schoolsera.com/esaap/index.action",
+      "label": "Staff Login"
+    },
+    {
+      "href": "https://forms.gle/JHGpfRe3dGrWtneT9",
+      "label": "Grievance"
+    },
+    {
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSe6Ya1hZIrkmeiSfbPRVAYetEyWPY-u2rh61Wssywe4GpxIEA/viewform",
+      "label": "Fill the form"
+    },
+    {
+      "href": "tel:+91-9346009494",
+      "label": "9346009494"
+    },
+    {
+      "href": "tel:+91-9346009393",
+      "label": "9346009393"
+    },
+    {
+      "href": "tel:+91-9346009696",
+      "label": "9346009696"
+    }
+  ]
+}

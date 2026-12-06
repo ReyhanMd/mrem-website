@@ -1,0 +1,39 @@
+{
+  "key": "exam-section/nominal-rolls/mba",
+  "wpId": 229102,
+  "kind": "page",
+  "title": "MBA",
+  "oldPath": "/exam-section/nominal-rolls/mba/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/nominal-rolls/mba/",
+  "parentKey": "exam-section/nominal-rolls",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    },
+    {
+      "key": "exam-section/nominal-rolls",
+      "title": "Nominal Rolls"
+    }
+  ],
+  "modified": "2024-01-29T07:38:05",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "MBA"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

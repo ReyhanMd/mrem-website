@@ -1,0 +1,250 @@
+{
+  "key": "placements-cell/entrepreneur-development-cell",
+  "wpId": 229146,
+  "kind": "page",
+  "title": "Entrepreneur Development Cell",
+  "oldPath": "/placements-cell/entrepreneur-development-cell/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/entrepreneur-development-cell/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:45:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name &amp; Designation</strong>",
+            "text": "Name & Designation"
+          },
+          {
+            "html": "<strong>Back Ground</strong>",
+            "text": "Back Ground"
+          },
+          {
+            "html": "<strong>Designation in the Committee</strong>",
+            "text": "Designation in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr M Sreedhar Reddy",
+            "text": "Dr M Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of MREM",
+            "text": "Principal of MREM"
+          },
+          {
+            "html": "Chair Person",
+            "text": "Chair Person"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Dr V Swathi",
+            "text": "Dr V Swathi"
+          },
+          {
+            "html": "Assistant Professor of Civil",
+            "text": "Assistant Professor of Civil"
+          },
+          {
+            "html": "Coordinator",
+            "text": "Coordinator"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr B Subba Ratnam",
+            "text": "Dr B Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mr MD Sohail Baba",
+            "text": "Mr MD Sohail Baba"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mrs S Spandana",
+            "text": "Mrs S Spandana"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mr MD Sayeed Pasha",
+            "text": "Mr MD Sayeed Pasha"
+          },
+          {
+            "html": "Assistant Professor of IT",
+            "text": "Assistant Professor of IT"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mr J Harilal",
+            "text": "Mr J Harilal"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mr V Ramalingeswara Rao",
+            "text": "Mr V Ramalingeswara Rao"
+          },
+          {
+            "html": "Assistant Professor of Mech.",
+            "text": "Assistant Professor of Mech."
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr P Venkaiah",
+            "text": "Mr P Venkaiah"
+          },
+          {
+            "html": "Assistant Professor of EEE",
+            "text": "Assistant Professor of EEE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Mr G Prudhvidhar",
+            "text": "Mr G Prudhvidhar"
+          },
+          {
+            "html": "Assistant Professor of Maths",
+            "text": "Assistant Professor of Maths"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Dr B Mabu Sarif",
+            "text": "Dr B Mabu Sarif"
+          },
+          {
+            "html": "CC",
+            "text": "CC"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

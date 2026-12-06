@@ -1,0 +1,149 @@
+{
+  "key": "academics/affiliations",
+  "wpId": 670,
+  "kind": "page",
+  "title": "Affiliations",
+  "oldPath": "/academics/affiliations/",
+  "sourceUrl": "https://mrem.ac.in/academics/affiliations/",
+  "parentKey": "academics",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    }
+  ],
+  "modified": "2024-11-23T10:06:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>AICTE</strong>",
+      "text": "AICTE"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2018-19.pdf\">AICTE APPROVAL 2018-19</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2019-20.pdf\">AICTE APPROVAL 2019-20</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2020-21.pdf\">AICTE APPROVAL 2020-21</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2021-22.pdf\">AICTE APPROVAL 2021-22</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2022-23.pdf\">AICTE APPROVAL 2022-23</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2023-24.pdf\">AICTE APPROVAL 2023-24</a><br> <a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2024-25.pdf\">AICTE APPROVAL 2024-25</a>",
+      "text": "AICTE APPROVAL 2018-19 AICTE APPROVAL 2019-20 AICTE APPROVAL 2020-21 AICTE APPROVAL 2021-22 AICTE APPROVAL 2022-23 AICTE APPROVAL 2023-24 AICTE APPROVAL 2024-25"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>JNTUH</strong>",
+      "text": "JNTUH"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-Affiliation-Proceedings-2018-19.pdf",
+      "label": "JNTUH AFFILIATIONS 2018-19",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-Affiliation-Proceedings-2019-20.pdf",
+      "label": "JNTUH AFFILIATIONS 2019-20",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2021-22.pdf",
+      "label": "JNTUH AFFILIATIONS 2021-22",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2022-23.pdf",
+      "label": "JNTUH AFFILIATIONS 2022-23",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2023-24.pdf",
+      "label": "JNTUH AFFILIATIONS 2023-24",
+      "ext": "pdf"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>UGC</strong>",
+      "text": "UGC"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/2f204-2023.pdf",
+      "label": "APPROVED UNDER SECTION 2(f) OF THE UGC Act 1956",
+      "ext": "pdf"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2018-19.pdf",
+      "label": "AICTE APPROVAL 2018-19",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2019-20.pdf",
+      "label": "AICTE APPROVAL 2019-20",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2020-21.pdf",
+      "label": "AICTE APPROVAL 2020-21",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2021-22.pdf",
+      "label": "AICTE APPROVAL 2021-22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2022-23.pdf",
+      "label": "AICTE APPROVAL 2022-23",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2023-24.pdf",
+      "label": "AICTE APPROVAL 2023-24",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EOA_Report-2024-25.pdf",
+      "label": "AICTE APPROVAL 2024-25",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-Affiliation-Proceedings-2018-19.pdf",
+      "label": "JNTUH AFFILIATIONS 2018-19",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-Affiliation-Proceedings-2019-20.pdf",
+      "label": "JNTUH AFFILIATIONS 2019-20",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2021-22.pdf",
+      "label": "JNTUH AFFILIATIONS 2021-22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2022-23.pdf",
+      "label": "JNTUH AFFILIATIONS 2022-23",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/UJ-AffiliationProceedings-2023-24.pdf",
+      "label": "JNTUH AFFILIATIONS 2023-24",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/2f204-2023.pdf",
+      "label": "APPROVED UNDER SECTION 2(f) OF THE UGC Act 1956",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,96 @@
+{
+  "key": "dvv-clarification/criteria-4",
+  "wpId": 230418,
+  "kind": "page",
+  "title": "Criteria-4.",
+  "oldPath": "/dvv-clarification/criteria-4/",
+  "sourceUrl": "https://mrem.ac.in/dvv-clarification/criteria-4/",
+  "parentKey": "dvv-clarification",
+  "breadcrumbs": [
+    {
+      "key": "dvv-clarification",
+      "title": "DVV Clarification"
+    }
+  ],
+  "modified": "2025-02-01T07:07:46",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "Criteria 4 – Infrastructure and Learning Resources (100)",
+            "text": "Criteria 4 – Infrastructure and Learning Resources (100)"
+          }
+        ],
+        [
+          {
+            "html": "Metric",
+            "text": "Metric"
+          },
+          {
+            "html": "Parameter",
+            "text": "Parameter"
+          },
+          {
+            "html": "Link",
+            "text": "Link"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "4.1.2",
+            "text": "4.1.2"
+          },
+          {
+            "html": "Percentage of expenditure for infrastructure development and augmentation excluding salary during the last five years.",
+            "text": "Percentage of expenditure for infrastructure development and augmentation excluding salary during the last five years."
+          },
+          {
+            "html": "View Document",
+            "text": "View Document"
+          }
+        ],
+        [
+          {
+            "html": "4.3.2",
+            "text": "4.3.2"
+          },
+          {
+            "html": "Student – Computer ratio (Data for the latest completed academic year)<br> Number of computers available for students usage during the latest completed academic year:",
+            "text": "Student – Computer ratio (Data for the latest completed academic year) Number of computers available for students usage during the latest completed academic year:"
+          },
+          {
+            "html": "View Document",
+            "text": "View Document"
+          }
+        ],
+        [
+          {
+            "html": "4.4.1",
+            "text": "4.4.1"
+          },
+          {
+            "html": "Percentage of expenditure incurred on maintenance of infrastructure (physical and academic support facilities) excluding salary component during the last ﬁve years (INR in Lakhs)",
+            "text": "Percentage of expenditure incurred on maintenance of infrastructure (physical and academic support facilities) excluding salary component during the last ﬁve years (INR in Lakhs)"
+          },
+          {
+            "html": "View Document",
+            "text": "View Document"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

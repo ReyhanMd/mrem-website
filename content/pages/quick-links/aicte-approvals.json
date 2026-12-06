@@ -1,0 +1,35 @@
+{
+  "key": "quick-links/aicte-approvals",
+  "wpId": 227891,
+  "kind": "page",
+  "title": "AICTE APPROVALS",
+  "oldPath": "/quick-links/aicte-approvals/",
+  "sourceUrl": "https://mrem.ac.in/quick-links/aicte-approvals/",
+  "parentKey": "quick-links",
+  "breadcrumbs": [
+    {
+      "key": "quick-links",
+      "title": "Quick Links"
+    }
+  ],
+  "modified": "2023-11-10T14:06:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "AICTE APPROVALS"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

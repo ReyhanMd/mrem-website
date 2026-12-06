@@ -1,0 +1,126 @@
+{
+  "key": "infrastructure/library/staff",
+  "wpId": 225380,
+  "kind": "page",
+  "title": "Staff",
+  "oldPath": "/infrastructure/library/staff/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/staff/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2025-05-12T08:41:44",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<b>S.NO</b>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<b>Name of the faculty</b>",
+            "text": "Name of the faculty"
+          },
+          {
+            "html": "<b>QUALIFICATION</b>",
+            "text": "QUALIFICATION"
+          },
+          {
+            "html": "<b>DESIGNATION</b>",
+            "text": "DESIGNATION"
+          },
+          {
+            "html": "<b>MOBILE NUMBER</b>",
+            "text": "MOBILE NUMBER"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<b>1</b>",
+            "text": "1"
+          },
+          {
+            "html": "G. JAYA KRISHNA",
+            "text": "G. JAYA KRISHNA"
+          },
+          {
+            "html": "M.A, M.Li.Sc.",
+            "text": "M.A, M.Li.Sc."
+          },
+          {
+            "html": "Librarian",
+            "text": "Librarian"
+          },
+          {
+            "html": "9618961454",
+            "text": "9618961454"
+          }
+        ],
+        [
+          {
+            "html": "<b>2</b>",
+            "text": "2"
+          },
+          {
+            "html": "K. Swathi",
+            "text": "K. Swathi"
+          },
+          {
+            "html": "B. A M.Li.Sc.",
+            "text": "B. A M.Li.Sc."
+          },
+          {
+            "html": "Asst. Librarian",
+            "text": "Asst. Librarian"
+          },
+          {
+            "html": "6302287913",
+            "text": "6302287913"
+          }
+        ],
+        [
+          {
+            "html": "<b>3</b>",
+            "text": "3"
+          },
+          {
+            "html": "G. Manasa",
+            "text": "G. Manasa"
+          },
+          {
+            "html": "B.Com&nbsp;",
+            "text": "B.Com"
+          },
+          {
+            "html": "Book Bearer",
+            "text": "Book Bearer"
+          },
+          {
+            "html": "7396961870",
+            "text": "7396961870"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

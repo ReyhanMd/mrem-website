@@ -1,0 +1,227 @@
+[
+  {
+    "id": 384,
+    "date": "2022-07-06T15:00:51",
+    "date_gmt": "2022-07-06T15:00:51",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=courses_offered&#038;p=384"
+    },
+    "modified": "2022-07-12T15:54:29",
+    "modified_gmt": "2022-07-12T15:54:29",
+    "slug": "computer-science-and-engineeringiot",
+    "status": "publish",
+    "type": "courses_offered",
+    "link": "https://mrem.ac.in/courses_offered/computer-science-and-engineeringiot/",
+    "title": {
+      "rendered": "Computer Science and Engineering(IoT)"
+    },
+    "featured_media": 385,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-384",
+      "courses_offered",
+      "type-courses_offered",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered/384",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/courses_offered"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/385"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=384"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 360,
+    "date": "2022-07-06T14:30:21",
+    "date_gmt": "2022-07-06T14:30:21",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=courses_offered&#038;p=360"
+    },
+    "modified": "2022-07-06T14:30:21",
+    "modified_gmt": "2022-07-06T14:30:21",
+    "slug": "computer-science-engineeringdata-science",
+    "status": "publish",
+    "type": "courses_offered",
+    "link": "https://mrem.ac.in/courses_offered/computer-science-engineeringdata-science/",
+    "title": {
+      "rendered": "Computer Science &#038; Engineering(Data Science)"
+    },
+    "featured_media": 361,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-360",
+      "courses_offered",
+      "type-courses_offered",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered/360",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/courses_offered"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/361"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=360"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 342,
+    "date": "2022-07-06T10:10:42",
+    "date_gmt": "2022-07-06T10:10:42",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=courses_offered&#038;p=342"
+    },
+    "modified": "2022-07-06T14:19:28",
+    "modified_gmt": "2022-07-06T14:19:28",
+    "slug": "computer-science-and-engineering",
+    "status": "publish",
+    "type": "courses_offered",
+    "link": "https://mrem.ac.in/courses_offered/computer-science-and-engineering/",
+    "title": {
+      "rendered": "Computer Science and Engineering"
+    },
+    "featured_media": 355,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-342",
+      "courses_offered",
+      "type-courses_offered",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered/342",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/courses_offered"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/courses_offered"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/355"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=342"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

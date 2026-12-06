@@ -1,0 +1,79 @@
+{
+  "key": "admissions/fee-structure",
+  "wpId": 668,
+  "kind": "page",
+  "title": "Fee Structure",
+  "oldPath": "/admissions/fee-structure/",
+  "sourceUrl": "https://mrem.ac.in/admissions/fee-structure/",
+  "parentKey": "admissions",
+  "breadcrumbs": [
+    {
+      "key": "admissions",
+      "title": "ADMISSIONS"
+    }
+  ],
+  "modified": "2024-01-03T05:16:44",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fee Structure"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "COURSE",
+            "text": "COURSE"
+          },
+          {
+            "html": "TUITION FEE",
+            "text": "TUITION FEE"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "B.TECH",
+            "text": "B.TECH"
+          },
+          {
+            "html": "Rs.70,000",
+            "text": "Rs.70,000"
+          }
+        ],
+        [
+          {
+            "html": "M.TECH",
+            "text": "M.TECH"
+          },
+          {
+            "html": "Rs. 57,000",
+            "text": "Rs. 57,000"
+          }
+        ],
+        [
+          {
+            "html": "MBA",
+            "text": "MBA"
+          },
+          {
+            "html": "Rs. 40,000",
+            "text": "Rs. 40,000"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

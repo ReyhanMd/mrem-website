@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/canteen",
+  "wpId": 233072,
+  "kind": "page",
+  "title": "CANTEEN",
+  "oldPath": "/virtual-tour/canteen/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/canteen/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:36:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749231370416!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYjVnQURaMnI.!2m2!1d17.63294102179423!2d78.50595987962758!3f331.73!4f-4.6200000000000045!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

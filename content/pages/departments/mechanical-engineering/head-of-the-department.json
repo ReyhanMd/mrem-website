@@ -1,0 +1,63 @@
+{
+  "key": "departments/mechanical-engineering/head-of-the-department",
+  "wpId": 225887,
+  "kind": "page",
+  "title": "Head of the department",
+  "oldPath": "/departments/mechanical-engineering/head-of-the-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/mechanical-engineering/head-of-the-department/",
+  "parentKey": "departments/mechanical-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/mechanical-engineering",
+      "title": "Mechanical Engineering"
+    }
+  ],
+  "modified": "2023-11-06T11:21:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.40.29-249x300.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Mr. Bairapaka Ravi </b>",
+      "text": "Mr. Bairapaka Ravi"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>M.Tech., (Ph.D)</b>",
+      "text": "M.Tech., (Ph.D)"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>+91 8008696432</strong>",
+      "text": "+91 8008696432"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Email: hod.mech@mrem.ac.in</strong>",
+      "text": "Email: hod.mech@mrem.ac.in"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Mr. Bairapaka Ravi</b>, Assistant Professor, HOD of Department of Mechanical Engineering , has acquired her M.Tech from JNTU, Kakinada and pursuing Ph.D in Mechanical Engineering from Osmania University, Hyderabad. His Research and teaching experience spans a period of 12 years in Engineering Colleges and Universities. He has Industrial Experience of 5 years in the field of CAD. He possesses the capability of handling various Mechanical Engineering subjects effectively and has cultivated the necessary administrative, inter-personal and communication skills to manage both academic and extra-curricular activities in a typical educational environment. Project guidance for students in B.Tech and M.Tech streams in the areas of Solar power energy, Robotics, Thermal Energy, Machine Designing, CAD&amp; CAM etc. He has published 4 journal papers in peer reviewed journals and presented 2 papers in International conferences. During his tenure he has attended and conducted several subject related workshops and seminars in contemporary domains.",
+      "text": "Mr. Bairapaka Ravi, Assistant Professor, HOD of Department of Mechanical Engineering , has acquired her M.Tech from JNTU, Kakinada and pursuing Ph.D in Mechanical Engineering from Osmania University, Hyderabad. His Research and teaching experience spans a period of 12 years in Engineering Colleges and Universities. He has Industrial Experience of 5 years in the field of CAD. He possesses the capability of handling various Mechanical Engineering subjects effectively and has cultivated the necessary administrative, inter-personal and communication skills to manage both academic and extra-curricular activities in a typical educational environment. Project guidance for students in B.Tech and M.Tech streams in the areas of Solar power energy, Robotics, Thermal Energy, Machine Designing, CAD& CAM etc. He has published 4 journal papers in peer reviewed journals and presented 2 papers in International conferences. During his tenure he has attended and conducted several subject related workshops and seminars in contemporary domains."
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.40.29-249x300.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

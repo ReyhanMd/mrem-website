@@ -1,0 +1,30 @@
+{
+  "key": "naac",
+  "wpId": 229681,
+  "kind": "page",
+  "title": "NAAC",
+  "oldPath": "/naac/",
+  "sourceUrl": "https://mrem.ac.in/naac/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-05-22T09:17:48",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "NAAC"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

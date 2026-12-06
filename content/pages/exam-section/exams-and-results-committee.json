@@ -1,0 +1,404 @@
+{
+  "key": "exam-section/exams-and-results-committee",
+  "wpId": 229202,
+  "kind": "page",
+  "title": "Exams and Results Committee",
+  "oldPath": "/exam-section/exams-and-results-committee/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/exams-and-results-committee/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2024-05-17T16:43:55",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<b>The main purpose of Examination Policy of Institute is:</b>",
+      "text": "The main purpose of Examination Policy of Institute is:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To ensure the planning and management of examinations is conducted efficiently and in the best interest of students.",
+          "text": "To ensure the planning and management of examinations is conducted efficiently and in the best interest of students."
+        },
+        {
+          "html": "To ensure the operation of an efficient exam system with clear guidelines for all relevant staff.",
+          "text": "To ensure the operation of an efficient exam system with clear guidelines for all relevant staff."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The Function’s of the committee:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Any Circular, Guideline, Office Order, Notification prepared by Examination Branch with Principal’s signature will be released in the institute website and communicated to students through notice boards.",
+          "text": "Any Circular, Guideline, Office Order, Notification prepared by Examination Branch with Principal’s signature will be released in the institute website and communicated to students through notice boards."
+        },
+        {
+          "html": "Examination Notices received from the University are also duly served to all concerned.",
+          "text": "Examination Notices received from the University are also duly served to all concerned."
+        },
+        {
+          "html": "The notices indicating details regarding fee collection, the last date of fee collection, modalities of payments of fine etc. will be released in the institute website and communicated to students through notice boards.",
+          "text": "The notices indicating details regarding fee collection, the last date of fee collection, modalities of payments of fine etc. will be released in the institute website and communicated to students through notice boards."
+        },
+        {
+          "html": "Preparation of&nbsp; invigilation duty chart, seat allotment in the examination halls etc.",
+          "text": "Preparation of invigilation duty chart, seat allotment in the examination halls etc."
+        },
+        {
+          "html": "During the examination time, proper staff mobilization, assigning the duty as per the duty chart already prepared.",
+          "text": "During the examination time, proper staff mobilization, assigning the duty as per the duty chart already prepared."
+        },
+        {
+          "html": "After completion of examination, distribution of answer books to the concerned teachers for evaluation and receiving the answer books and award list, and preparing in the desired format for further results processing.",
+          "text": "After completion of examination, distribution of answer books to the concerned teachers for evaluation and receiving the answer books and award list, and preparing in the desired format for further results processing."
+        },
+        {
+          "html": "After the results of various examinations are processed in the examination Branch or Cell , distribution of semester marks sheets to students.",
+          "text": "After the results of various examinations are processed in the examination Branch or Cell , distribution of semester marks sheets to students."
+        },
+        {
+          "html": "All examination results and in consultation with the Principal, prepares the report thereof for submission to appropriate authorities for follow up action.",
+          "text": "All examination results and in consultation with the Principal, prepares the report thereof for submission to appropriate authorities for follow up action."
+        },
+        {
+          "html": "The Provisional data of students will be sent to University for Original degree from the University.",
+          "text": "The Provisional data of students will be sent to University for Original degree from the University."
+        },
+        {
+          "html": "Examination Branch or Cell prepare all inputs for preparation and organizing the Graduation day.",
+          "text": "Examination Branch or Cell prepare all inputs for preparation and organizing the Graduation day."
+        },
+        {
+          "html": "The Examination Branch or Cell coordinates the conduct of Internal Examinations for all the UG and PG programmes.",
+          "text": "The Examination Branch or Cell coordinates the conduct of Internal Examinations for all the UG and PG programmes."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Major Activities of Exam Cell"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Issue of Hall Tickets",
+          "text": "Issue of Hall Tickets"
+        },
+        {
+          "html": "Issue of Duplicate Hall Ticket if required",
+          "text": "Issue of Duplicate Hall Ticket if required"
+        },
+        {
+          "html": "Revaluation Procedures",
+          "text": "Revaluation Procedures"
+        },
+        {
+          "html": "Issue of Provisional Certificates",
+          "text": "Issue of Provisional Certificates"
+        },
+        {
+          "html": "Graduation Day Arrangements",
+          "text": "Graduation Day Arrangements"
+        },
+        {
+          "html": "Conduct of Internal Assessment Tests",
+          "text": "Conduct of Internal Assessment Tests"
+        },
+        {
+          "html": "Conduct of any Government Recruitment Exams",
+          "text": "Conduct of any Government Recruitment Exams"
+        },
+        {
+          "html": "Preparation of Tentative Schedules for Internal Assessment Tests",
+          "text": "Preparation of Tentative Schedules for Internal Assessment Tests"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Reports"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Examination Notification: https://exams.jntuh.ac.in/Portal/common/load.action",
+          "text": "Examination Notification: https://exams.jntuh.ac.in/Portal/common/load.action"
+        },
+        {
+          "html": "Results&nbsp;: https://jntuhresults.in/",
+          "text": "Results : https://jntuhresults.in/"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name</strong>",
+            "text": "Name"
+          },
+          {
+            "html": "<strong>Background</strong>",
+            "text": "Background"
+          },
+          {
+            "html": "<strong>Designation in the Committee</strong>",
+            "text": "Designation in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr M Sreedhar Reddy",
+            "text": "Dr M Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of MREM",
+            "text": "Principal of MREM"
+          },
+          {
+            "html": "Chairperson",
+            "text": "Chairperson"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Mr I Murali Krishna",
+            "text": "Mr I Murali Krishna"
+          },
+          {
+            "html": "Assistant Professor of Mech.",
+            "text": "Assistant Professor of Mech."
+          },
+          {
+            "html": "Coordinator",
+            "text": "Coordinator"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr B Subba Ratnam",
+            "text": "Dr B Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Dr G Vishwanath",
+            "text": "Dr G Vishwanath"
+          },
+          {
+            "html": "Officer Exam Branch in Charge",
+            "text": "Officer Exam Branch in Charge"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mrs P Sumalatha",
+            "text": "Mrs P Sumalatha"
+          },
+          {
+            "html": "Assistant Professor of Physics",
+            "text": "Assistant Professor of Physics"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Ms G Priya Darshini",
+            "text": "Ms G Priya Darshini"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mrs A Lavanya",
+            "text": "Mrs A Lavanya"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mrs K Hima Bindu",
+            "text": "Mrs K Hima Bindu"
+          },
+          {
+            "html": "Assistant Professor of IT",
+            "text": "Assistant Professor of IT"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mrs G Swathi",
+            "text": "Mrs G Swathi"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Mr B Mohan Babu",
+            "text": "Mr B Mohan Babu"
+          },
+          {
+            "html": "Assistant Professor of Civil",
+            "text": "Assistant Professor of Civil"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Mr D Aravind",
+            "text": "Mr D Aravind"
+          },
+          {
+            "html": "Assistant Professor of EEE",
+            "text": "Assistant Professor of EEE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Dr B Mabu Sarif",
+            "text": "Dr B Mabu Sarif"
+          },
+          {
+            "html": "Coordinator, IQAC",
+            "text": "Coordinator, IQAC"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

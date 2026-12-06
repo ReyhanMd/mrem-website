@@ -1,0 +1,134 @@
+{
+  "key": "departments/cse-cyber-security/peos-pos-psos",
+  "wpId": 225548,
+  "kind": "page",
+  "title": "PEOs, POs & PSOs",
+  "oldPath": "/departments/cse-cyber-security/peos-pos-psos/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/peos-pos-psos/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2023-11-10T17:05:26",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "PROGRAM EDUCATIONAL OBJECTIVES (PEOs):"
+    },
+    {
+      "type": "paragraph",
+      "html": "<em><b>PEO 1: </b>MREM B.Tech CSE- Cyber Security graduates shall have a strong foundation in computer science, mathematics and engineering necessary to deal with technological challenges of modern society and the Industry needs.</em>",
+      "text": "PEO 1: MREM B.Tech CSE- Cyber Security graduates shall have a strong foundation in computer science, mathematics and engineering necessary to deal with technological challenges of modern society and the Industry needs."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em><b>PEO 2: </b>MREM B.Tech CSE- Cyber Security graduates shall have a broad understanding of computer science and related engineering disciplines and make them capable of understanding engineering trade-offs, and achieve success in careers with a wide range of opportunities as per the industry needs.</em>",
+      "text": "PEO 2: MREM B.Tech CSE- Cyber Security graduates shall have a broad understanding of computer science and related engineering disciplines and make them capable of understanding engineering trade-offs, and achieve success in careers with a wide range of opportunities as per the industry needs."
+    },
+    {
+      "type": "paragraph",
+      "html": "<em><b>PEO 3: </b>MREM B.Tech CSE- Cyber Security graduates shall be well trained in terms of problem solving, design thinking skills, and make them aware of laws pertaining to cyber usage with ethical issues related to computing as demanded by the society.</em>",
+      "text": "PEO 3: MREM B.Tech CSE- Cyber Security graduates shall be well trained in terms of problem solving, design thinking skills, and make them aware of laws pertaining to cyber usage with ethical issues related to computing as demanded by the society."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "PROGRAM OUTCOMES (POs):"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Engineering Graduates will be able to"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<em><b>PO 1. Engineering Knowledge:&nbsp;</b>Apply the knowledge of mathematics, science, engineering Fundamentals and an engineering specialization to the solution of complex engineering problems.</em>",
+          "text": "PO 1. Engineering Knowledge: Apply the knowledge of mathematics, science, engineering Fundamentals and an engineering specialization to the solution of complex engineering problems."
+        },
+        {
+          "html": "<em><b>PO 2. Problem analysis:</b>&nbsp;Identify, formulate, review research literature, and analyze complex Engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.</em>",
+          "text": "PO 2. Problem analysis: Identify, formulate, review research literature, and analyze complex Engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences."
+        },
+        {
+          "html": "<em><b>PO 3. Design / development of solutions:&nbsp;</b>Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and Environmental considerations.</em>",
+          "text": "PO 3. Design / development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and Environmental considerations."
+        },
+        {
+          "html": "<em><b>PO 4. Conduct investigations of complex problems:</b>&nbsp;Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.</em>",
+          "text": "PO 4. Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions."
+        },
+        {
+          "html": "<em><b>PO 5. Modern tool usage:</b>&nbsp;Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.</em>",
+          "text": "PO 5. Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations."
+        },
+        {
+          "html": "<em><b>PO 6. The engineer and society:&nbsp;</b>Apply reasoning informed by the contextual knowledge to assess Societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.</em>",
+          "text": "PO 6. The engineer and society: Apply reasoning informed by the contextual knowledge to assess Societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice."
+        },
+        {
+          "html": "<em><b>PO 7. Environment and sustainability:</b>&nbsp;Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of and need for sustainable development.</em>",
+          "text": "PO 7. Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of and need for sustainable development."
+        },
+        {
+          "html": "<em><b>PO 8. Ethics:</b>&nbsp;Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.</em>",
+          "text": "PO 8. Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice."
+        },
+        {
+          "html": "<em><b>PO 9. Individual and team work:</b>&nbsp;Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.</em>",
+          "text": "PO 9. Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings."
+        },
+        {
+          "html": "<em><b>PO 10. Communications:</b>&nbsp;Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give receive clear instructions.</em>",
+          "text": "PO 10. Communications: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give receive clear instructions."
+        },
+        {
+          "html": "<em><b>PO 11. Project management and finance:</b>&nbsp;Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.</em>",
+          "text": "PO 11. Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments."
+        },
+        {
+          "html": "<em><b>PO 12. Life-long learning:&nbsp;</b>Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.</em>",
+          "text": "PO 12. Life-long learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "PROGRAM SPECIFIC OUTCOMES (PSOs):"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<em><b>PSO1:</b>Adopt modern computer languages, upgraded software’s skills in due course of career paths along with an eagerness of higher studies.</em>",
+          "text": "PSO1:Adopt modern computer languages, upgraded software’s skills in due course of career paths along with an eagerness of higher studies."
+        },
+        {
+          "html": "<em><b>PSO2:</b>Students will exhibits design thinking skills, and ethical issues related to computing as demanded by the society.</em>",
+          "text": "PSO2:Students will exhibits design thinking skills, and ethical issues related to computing as demanded by the society."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

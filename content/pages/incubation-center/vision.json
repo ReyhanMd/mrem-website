@@ -1,0 +1,32 @@
+{
+  "key": "incubation-center/vision",
+  "wpId": 231976,
+  "kind": "page",
+  "title": "Vision",
+  "oldPath": "/incubation-center/vision/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/vision/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T10:53:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "“To establish and sustain an efficient system of support for systematic and entrepreneurial endeavours”",
+      "text": "“To establish and sustain an efficient system of support for systematic and entrepreneurial endeavours”"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

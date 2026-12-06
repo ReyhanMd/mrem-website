@@ -1,0 +1,63 @@
+{
+  "key": "departments/master-of-business-administration-mba/achievements",
+  "wpId": 226136,
+  "kind": "page",
+  "title": "Achievements",
+  "oldPath": "/departments/master-of-business-administration-mba/achievements/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/achievements/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-09-20T11:29:27",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Department of Master of Business Administration"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Dept. Best Practices:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "We conduct Employment Enhancement Training program for MBA students.",
+          "text": "We conduct Employment Enhancement Training program for MBA students."
+        },
+        {
+          "html": "We conduct ‘program on promoting Professional Ethics’ for MBA students.",
+          "text": "We conduct ‘program on promoting Professional Ethics’ for MBA students."
+        },
+        {
+          "html": "We encourage our students to participate and take active role in conducting workshops and seminars.",
+          "text": "We encourage our students to participate and take active role in conducting workshops and seminars."
+        },
+        {
+          "html": "We Organize Industrial visits to prestigious companies like COCO-COLA, VIJAYA Dairy Milk, The Hindu and Modern Bakery, etc., where our MBA students can get practical exposure from industry giants.",
+          "text": "We Organize Industrial visits to prestigious companies like COCO-COLA, VIJAYA Dairy Milk, The Hindu and Modern Bakery, etc., where our MBA students can get practical exposure from industry giants."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

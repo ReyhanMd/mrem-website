@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/hall-2",
+  "wpId": 233061,
+  "kind": "page",
+  "title": "Hall 2",
+  "oldPath": "/virtual-tour/hall-2/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/hall-2/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:24:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749230644282!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYjFnQURGVzI.!2m2!1d17.63294102179423!2d78.50595987962758!3f46.06!4f-7.780000000000001!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

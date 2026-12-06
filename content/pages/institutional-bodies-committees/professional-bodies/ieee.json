@@ -1,0 +1,421 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies/ieee",
+  "wpId": 229119,
+  "kind": "page",
+  "title": "IEEE",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/ieee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/ieee/",
+  "parentKey": "institutional-bodies-committees/professional-bodies",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/professional-bodies",
+      "title": "Professional Bodies"
+    }
+  ],
+  "modified": "2024-11-26T09:03:53",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/ieee-logo-300x169.jpg",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "The Institute of Electrical and Electronics Engineers (IEEE) is a global professional organization that stands at the forefront of technological innovation. With a vast membership spanning over 420,000 professionals in more than 160 countries, IEEE is a leading authority in various fields, including electrical engineering, computer science, and electronics. Founded in 1963, IEEE plays a pivotal role in advancing technology for the benefit of humanity.",
+      "text": "The Institute of Electrical and Electronics Engineers (IEEE) is a global professional organization that stands at the forefront of technological innovation. With a vast membership spanning over 420,000 professionals in more than 160 countries, IEEE is a leading authority in various fields, including electrical engineering, computer science, and electronics. Founded in 1963, IEEE plays a pivotal role in advancing technology for the benefit of humanity."
+    },
+    {
+      "type": "paragraph",
+      "html": "IEEE facilitates collaboration and knowledge exchange among its members through conferences, publications, and technical standards. The organization is renowned for its influential journals, conferences, and an extensive digital library, providing a wealth of resources to researchers, engineers, and professionals. Additionally, IEEE is instrumental in setting industry standards, ensuring interoperability and reliability in diverse technological domains.",
+      "text": "IEEE facilitates collaboration and knowledge exchange among its members through conferences, publications, and technical standards. The organization is renowned for its influential journals, conferences, and an extensive digital library, providing a wealth of resources to researchers, engineers, and professionals. Additionally, IEEE is instrumental in setting industry standards, ensuring interoperability and reliability in diverse technological domains."
+    },
+    {
+      "type": "paragraph",
+      "html": "With a commitment to fostering innovation, IEEE serves as a hub for cutting-edge research and development, enabling professionals to stay at the forefront of their respective fields. Through its numerous societies, chapters, and conferences, IEEE continues to shape the future of technology, contributing to advancements that have a profound impact on society.",
+      "text": "With a commitment to fostering innovation, IEEE serves as a hub for cutting-edge research and development, enabling professionals to stay at the forefront of their respective fields. Through its numerous societies, chapters, and conferences, IEEE continues to shape the future of technology, contributing to advancements that have a profound impact on society."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Faculty"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name</strong>",
+            "text": "Name"
+          },
+          {
+            "html": "<strong>Department</strong>",
+            "text": "Department"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr. Kallol Bhaumik",
+            "text": "Dr. Kallol Bhaumik"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Dr. Manvinder Sharma",
+            "text": "Dr. Manvinder Sharma"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Ms. Prashanthi",
+            "text": "Ms. Prashanthi"
+          },
+          {
+            "html": "CSE",
+            "text": "CSE"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Students"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>Sl. No.</strong>",
+            "text": "Sl. No."
+          },
+          {
+            "html": "<strong>Name</strong>",
+            "text": "Name"
+          },
+          {
+            "html": "<strong>Roll No.</strong>",
+            "text": "Roll No."
+          },
+          {
+            "html": "<strong>Department</strong>",
+            "text": "Department"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "K. Vasavi",
+            "text": "K. Vasavi"
+          },
+          {
+            "html": "20UJ1A0424",
+            "text": "20UJ1A0424"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "M. Srabani",
+            "text": "M. Srabani"
+          },
+          {
+            "html": "20UJ1A0431",
+            "text": "20UJ1A0431"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "K. Uday Kumar Reddy",
+            "text": "K. Uday Kumar Reddy"
+          },
+          {
+            "html": "20UJ1A0426",
+            "text": "20UJ1A0426"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "G. Venkatesh",
+            "text": "G. Venkatesh"
+          },
+          {
+            "html": "20UJ1A0417",
+            "text": "20UJ1A0417"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "M. Hinduja",
+            "text": "M. Hinduja"
+          },
+          {
+            "html": "20UJ1A0419",
+            "text": "20UJ1A0419"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "B. Surya Prakash",
+            "text": "B. Surya Prakash"
+          },
+          {
+            "html": "21UJ5A0203",
+            "text": "21UJ5A0203"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "B. Keerthi",
+            "text": "B. Keerthi"
+          },
+          {
+            "html": "21UJ5A0204",
+            "text": "21UJ5A0204"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "V. Sridhar Sai",
+            "text": "V. Sridhar Sai"
+          },
+          {
+            "html": "21UJ5A0217",
+            "text": "21UJ5A0217"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "S. Bharath Kumar",
+            "text": "S. Bharath Kumar"
+          },
+          {
+            "html": "21UJ5A0216",
+            "text": "21UJ5A0216"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "V. Sai Kumar",
+            "text": "V. Sai Kumar"
+          },
+          {
+            "html": "20UJ5A0218",
+            "text": "20UJ5A0218"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "J.Ashok",
+            "text": "J.Ashok"
+          },
+          {
+            "html": "20UJ1A0518",
+            "text": "20UJ1A0518"
+          },
+          {
+            "html": "CSE",
+            "text": "CSE"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "V.SaiCharan",
+            "text": "V.SaiCharan"
+          },
+          {
+            "html": "20UJ1A0556",
+            "text": "20UJ1A0556"
+          },
+          {
+            "html": "CSE",
+            "text": "CSE"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "Ravi Krishna",
+            "text": "Ravi Krishna"
+          },
+          {
+            "html": "20UJ1A0544",
+            "text": "20UJ1A0544"
+          },
+          {
+            "html": "CSE",
+            "text": "CSE"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "Sai Keerthi",
+            "text": "Sai Keerthi"
+          },
+          {
+            "html": "20UJ1A1234",
+            "text": "20UJ1A1234"
+          },
+          {
+            "html": "IT",
+            "text": "IT"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "Sadhna",
+            "text": "Sadhna"
+          },
+          {
+            "html": "20UJ1A1228",
+            "text": "20UJ1A1228"
+          },
+          {
+            "html": "IT",
+            "text": "IT"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/ieee-logo-300x169.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

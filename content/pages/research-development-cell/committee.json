@@ -1,0 +1,37 @@
+{
+  "key": "research-development-cell/committee",
+  "wpId": 231997,
+  "kind": "page",
+  "title": "Committee",
+  "oldPath": "/research-development-cell/committee/",
+  "sourceUrl": "https://mrem.ac.in/research-development-cell/committee/",
+  "parentKey": "research-development-cell",
+  "breadcrumbs": [
+    {
+      "key": "research-development-cell",
+      "title": "Research & Development Cell"
+    }
+  ],
+  "modified": "2024-09-19T11:15:05",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Committee"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

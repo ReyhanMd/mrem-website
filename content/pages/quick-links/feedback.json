@@ -1,0 +1,89 @@
+{
+  "key": "quick-links/feedback",
+  "wpId": 226211,
+  "kind": "page",
+  "title": "Feedback",
+  "oldPath": "/quick-links/feedback/",
+  "sourceUrl": "https://mrem.ac.in/quick-links/feedback/",
+  "parentKey": "quick-links",
+  "breadcrumbs": [
+    {
+      "key": "quick-links",
+      "title": "Quick Links"
+    }
+  ],
+  "modified": "2024-11-23T12:02:03",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Who are the stakeholders in higher education? Naturally, the answer is: all those who are favorably affected if the institutions of higher education provide quality education and, conversely, are adversely affected otherwise. Thus, a stakeholder (with regard to an institution of higher education) is a person (or group) that has an interest in the activities of the institution. From this viewpoint, the teachers, both working and superannuated; the students, those presently receiving education in the institution and the alumni; the parents and the non-teaching staff are the direct (or internal) stakeholders since they are directly connected to the institution concerned. In a larger perspective, the students who belong to the catchment domain of the institution of higher education and hence are likely to be admitted to the institution, the industries, the service sector, other educational establishments, the government, etc. that may depend on the institution for the supply of educated/skilled human resources or educational/ research services are all indirect (or external) stakeholders. The people of the area in which the institution of higher education is located also are the indirect stakeholders. An awareness to the perception of those stakeholders as well as the suggestions that they may give, are, therefore, very important for maintaining and improving the quality of services rendered by the institution of higher education.",
+      "text": "Who are the stakeholders in higher education? Naturally, the answer is: all those who are favorably affected if the institutions of higher education provide quality education and, conversely, are adversely affected otherwise. Thus, a stakeholder (with regard to an institution of higher education) is a person (or group) that has an interest in the activities of the institution. From this viewpoint, the teachers, both working and superannuated; the students, those presently receiving education in the institution and the alumni; the parents and the non-teaching staff are the direct (or internal) stakeholders since they are directly connected to the institution concerned. In a larger perspective, the students who belong to the catchment domain of the institution of higher education and hence are likely to be admitted to the institution, the industries, the service sector, other educational establishments, the government, etc. that may depend on the institution for the supply of educated/skilled human resources or educational/ research services are all indirect (or external) stakeholders. The people of the area in which the institution of higher education is located also are the indirect stakeholders. An awareness to the perception of those stakeholders as well as the suggestions that they may give, are, therefore, very important for maintaining and improving the quality of services rendered by the institution of higher education."
+    },
+    {
+      "type": "paragraph",
+      "html": "The format for obtaining the perception and suggestions of different (direct or internal) stakeholders concerned with an institution of higher education is given below:",
+      "text": "The format for obtaining the perception and suggestions of different (direct or internal) stakeholders concerned with an institution of higher education is given below:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/ALUMINI-SURVEY.pdf\"><b>Alumni Feedback on Curriculum</b></a>",
+          "text": "Alumni Feedback on Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EMPLOYE-SURVEY.pdf\"><b>Employer Feedback on the Curriculum</b></a>",
+          "text": "Employer Feedback on the Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/PARENTS-SURVEY.pdf\"><b>Parent Feedback on Curriculum</b></a>",
+          "text": "Parent Feedback on Curriculum"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/EXIT-SURVEY.pdf\"><strong>Program Exit Survey</strong></a>",
+          "text": "Program Exit Survey"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/COURSE-Exit-Survey.pdf\"><strong>Course Exit Survey</strong></a>",
+          "text": "Course Exit Survey"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/ALUMINI-SURVEY.pdf",
+      "label": "Alumni Feedback on Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EMPLOYE-SURVEY.pdf",
+      "label": "Employer Feedback on the Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/PARENTS-SURVEY.pdf",
+      "label": "Parent Feedback on Curriculum",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/EXIT-SURVEY.pdf",
+      "label": "Program Exit Survey",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/COURSE-Exit-Survey.pdf",
+      "label": "Course Exit Survey",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

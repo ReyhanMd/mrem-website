@@ -1,0 +1,36 @@
+{
+  "key": "departments/cse-cyber-security/about-department",
+  "wpId": 225542,
+  "kind": "page",
+  "title": "About Department",
+  "oldPath": "/departments/cse-cyber-security/about-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/about-department/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2022-10-04T14:33:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "B.Tech. CSE with specialisation in Cyber Security is designed to meet the industry’s growing demand for skilled security professionals in both the public and private sectors. This course is designed specifically to improve mindfulness and redesign the abilities of engineering graduates. The programme is designed by industry experts with current industry needs as well as student academic proficiency in mind. This specially designed programme assists in bridging the gap between industry and academics in order to create an employable workforce ready to take on challenging roles in the field of cybersecurity. This course also covers the dark web, adversaries, and their tools, tactics, and procedures (TTP). Students can use this knowledge to create intelligence-led security programmes in which intelligence gathered on the battlefield about an adversary leads to security decisions and investments. This curriculum provides a solid foundation for understanding various aspects of Cyber Threat Intelligence and a quick start for targeted and result-oriented threat research.",
+      "text": "B.Tech. CSE with specialisation in Cyber Security is designed to meet the industry’s growing demand for skilled security professionals in both the public and private sectors. This course is designed specifically to improve mindfulness and redesign the abilities of engineering graduates. The programme is designed by industry experts with current industry needs as well as student academic proficiency in mind. This specially designed programme assists in bridging the gap between industry and academics in order to create an employable workforce ready to take on challenging roles in the field of cybersecurity. This course also covers the dark web, adversaries, and their tools, tactics, and procedures (TTP). Students can use this knowledge to create intelligence-led security programmes in which intelligence gathered on the battlefield about an adversary leads to security decisions and investments. This curriculum provides a solid foundation for understanding various aspects of Cyber Threat Intelligence and a quick start for targeted and result-oriented threat research."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

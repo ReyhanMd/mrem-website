@@ -1,0 +1,193 @@
+{
+  "key": "infrastructure/library/rules",
+  "wpId": 225387,
+  "kind": "page",
+  "title": "Rules & Regulations",
+  "oldPath": "/infrastructure/library/rules/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/rules/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2023-12-24T07:35:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PURPOSE OF LIBRARY RULES"
+    },
+    {
+      "type": "paragraph",
+      "html": "Library Rules and regulations are essential for efficient and successful Management of library. The main purposes of the library rules and regulations are:-",
+      "text": "Library Rules and regulations are essential for efficient and successful Management of library. The main purposes of the library rules and regulations are:-"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To provide guidance to users, aiding them in the use of the library’s resources, facilities and service.",
+          "text": "To provide guidance to users, aiding them in the use of the library’s resources, facilities and service."
+        },
+        {
+          "html": "To protect documents (Books/Journals/Magazines CD-ROM’S, Floppy Disks/Video Cassettes Etc) and other properties of the library and to prevent from damage and misuse.",
+          "text": "To protect documents (Books/Journals/Magazines CD-ROM’S, Floppy Disks/Video Cassettes Etc) and other properties of the library and to prevent from damage and misuse."
+        },
+        {
+          "html": "To inform users of their privileges and limitations in the use of the library.",
+          "text": "To inform users of their privileges and limitations in the use of the library."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Rules & Regulations:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "Library is open from 09:00 A.M. to 06.00 P.M. on all college working days. The library is closed on college holidays.",
+          "text": "Library is open from 09:00 A.M. to 06.00 P.M. on all college working days. The library is closed on college holidays."
+        },
+        {
+          "html": "All the students and staff of the college can avail themselves of the library facilities.",
+          "text": "All the students and staff of the college can avail themselves of the library facilities."
+        },
+        {
+          "html": "All the students and staff members should signature on the gate register first, before entering in the library.",
+          "text": "All the students and staff members should signature on the gate register first, before entering in the library."
+        },
+        {
+          "html": "Person desirous of using the library shall enter his/her name, branch, time and signature legibly in the gate register kept.",
+          "text": "Person desirous of using the library shall enter his/her name, branch, time and signature legibly in the gate register kept."
+        },
+        {
+          "html": "Staff/students are expected to maintain silence in the library. Any form of discussion/conversation will not be allowed.",
+          "text": "Staff/students are expected to maintain silence in the library. Any form of discussion/conversation will not be allowed."
+        },
+        {
+          "html": "The users should leave their belongings at the property racks near the entrance.",
+          "text": "The users should leave their belongings at the property racks near the entrance."
+        },
+        {
+          "html": "No person should write upon, damage or make any mark upon any book, journal/magazine or any property belonging to the library.",
+          "text": "No person should write upon, damage or make any mark upon any book, journal/magazine or any property belonging to the library."
+        },
+        {
+          "html": "All the users of the library are expected to return all documents borrowed by them including and obtain a “No Dues Certificate” before they leave the college.",
+          "text": "All the users of the library are expected to return all documents borrowed by them including and obtain a “No Dues Certificate” before they leave the college."
+        },
+        {
+          "html": "Books will be issued to the student concerned (and not to any one else) on production of proper identity cards only.&nbsp;Books are normally issued for a period of 15(Fifteen) days.",
+          "text": "Books will be issued to the student concerned (and not to any one else) on production of proper identity cards only. Books are normally issued for a period of 15(Fifteen) days."
+        },
+        {
+          "html": "The borrower has to replace the book or pay the twice of the cost of book if it is torn or badly damaged or lost. This is an addition to the payment of fine and binding charges.",
+          "text": "The borrower has to replace the book or pay the twice of the cost of book if it is torn or badly damaged or lost. This is an addition to the payment of fine and binding charges."
+        },
+        {
+          "html": "The Books, journals/magazines should be returned in due time. Else, fine will be levied as per library rules for each day the document (Books/Journals/Magazines, CD etc) kept over time. There will not be any exemption on fine during examinations.",
+          "text": "The Books, journals/magazines should be returned in due time. Else, fine will be levied as per library rules for each day the document (Books/Journals/Magazines, CD etc) kept over time. There will not be any exemption on fine during examinations."
+        },
+        {
+          "html": "Reference (Not to be loaned) books and current journals will not be issued, they can only be referred in the librarian only.",
+          "text": "Reference (Not to be loaned) books and current journals will not be issued, they can only be referred in the librarian only."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Book Issue Rules:"
+    },
+    {
+      "type": "paragraph",
+      "html": "All the students can obtain their library borrowing cards on production of ID card issued by the college. The number of Books that can be issued to the students is as follows.",
+      "text": "All the students can obtain their library borrowing cards on production of ID card issued by the college. The number of Books that can be issued to the students is as follows."
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "Students/Staff",
+            "text": "Students/Staff"
+          },
+          {
+            "html": "No of Books",
+            "text": "No of Books"
+          },
+          {
+            "html": "Timings",
+            "text": "Timings"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "B. Tech Students",
+            "text": "B. Tech Students"
+          },
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "<strong>Issue Timings</strong><br> 12.00-1.20 and 3.00pm – 4.00pm<br> <strong>Return Timings</strong><br> 9.30-10.00a.m and 3.00-4.00pm",
+            "text": "Issue Timings 12.00-1.20 and 3.00pm – 4.00pm Return Timings 9.30-10.00a.m and 3.00-4.00pm"
+          }
+        ],
+        [
+          {
+            "html": "MBA Students",
+            "text": "MBA Students"
+          },
+          {
+            "html": "4",
+            "text": "4"
+          }
+        ],
+        [
+          {
+            "html": "Teaching Faculty",
+            "text": "Teaching Faculty"
+          },
+          {
+            "html": "6",
+            "text": "6"
+          }
+        ],
+        [
+          {
+            "html": "Non – Teaching Faculty",
+            "text": "Non – Teaching Faculty"
+          },
+          {
+            "html": "3",
+            "text": "3"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

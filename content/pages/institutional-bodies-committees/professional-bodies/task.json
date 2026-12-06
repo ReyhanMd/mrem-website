@@ -1,0 +1,54 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies/task",
+  "wpId": 229172,
+  "kind": "page",
+  "title": "TASK",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/task/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/task/",
+  "parentKey": "institutional-bodies-committees/professional-bodies",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/professional-bodies",
+      "title": "Professional Bodies"
+    }
+  ],
+  "modified": "2024-01-30T11:52:12",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/Task-logo-300x199.jpg",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "TASK: Telangana Academy for Skill Knowledge (TASK) is created by Government of Telangana for bringing synergy among institutions of Government, Industry &amp; Academia with an objective of offering quality human resources and services to the industry. Malla Reddy Engineering College and Management Sciences(MREM) has been in association with TASK Since 2017.",
+      "text": "TASK: Telangana Academy for Skill Knowledge (TASK) is created by Government of Telangana for bringing synergy among institutions of Government, Industry & Academia with an objective of offering quality human resources and services to the industry. Malla Reddy Engineering College and Management Sciences(MREM) has been in association with TASK Since 2017."
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/TASK-Certificate.pdf\">View Certificate</a>",
+      "text": "View Certificate"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/TASK-Certificate.pdf",
+      "label": "View Certificate",
+      "ext": "pdf"
+    }
+  ],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/Task-logo-300x199.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

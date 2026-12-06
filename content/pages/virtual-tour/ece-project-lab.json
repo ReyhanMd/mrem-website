@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/ece-project-lab",
+  "wpId": 233020,
+  "kind": "page",
+  "title": "ECE Project Lab",
+  "oldPath": "/virtual-tour/ece-project-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/ece-project-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T16:49:57",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749228582575!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYmMwQUJ2UUw.!2m2!1d17.63294102179423!2d78.50595987962758!3f170.35!4f-6.280000000000001!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

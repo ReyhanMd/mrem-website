@@ -1,0 +1,150 @@
+{
+  "key": "incubation-center/cell-activities",
+  "wpId": 232513,
+  "kind": "page",
+  "title": "Cell Activities",
+  "oldPath": "/incubation-center/cell-activities/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/cell-activities/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:53:02",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Cell Activities</strong>",
+      "text": "Cell Activities"
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "Type of Activity",
+            "text": "Type of Activity"
+          },
+          {
+            "html": "Duration",
+            "text": "Duration"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Workshop on&nbsp; Entrepreneurship &amp; Innovation Skills",
+            "text": "Workshop on Entrepreneurship & Innovation Skills"
+          },
+          {
+            "html": "12-09-2021",
+            "text": "12-09-2021"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Start-up&nbsp; Training",
+            "text": "Start-up Training"
+          },
+          {
+            "html": "08-12-2021",
+            "text": "08-12-2021"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Roadmap to become Entrepreneur",
+            "text": "Roadmap to become Entrepreneur"
+          },
+          {
+            "html": "18-02-2022",
+            "text": "18-02-2022"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Brainstorm to construct detailed Start-ups",
+            "text": "Brainstorm to construct detailed Start-ups"
+          },
+          {
+            "html": "16-07-2021",
+            "text": "16-07-2021"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Workshop on&nbsp; Startup&amp; B-Plan strategies",
+            "text": "Workshop on Startup& B-Plan strategies"
+          },
+          {
+            "html": "06-08-2022 to 12-08-2022",
+            "text": "06-08-2022 to 12-08-2022"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Industry-Institute Partnership awareness",
+            "text": "Industry-Institute Partnership awareness"
+          },
+          {
+            "html": "13-04-2022 to 18-04-2022",
+            "text": "13-04-2022 to 18-04-2022"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Idea Contest Programs",
+            "text": "Idea Contest Programs"
+          },
+          {
+            "html": "10-11-2022 to 13-11-2022",
+            "text": "10-11-2022 to 13-11-2022"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

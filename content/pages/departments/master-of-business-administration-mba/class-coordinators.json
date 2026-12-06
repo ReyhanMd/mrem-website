@@ -1,0 +1,257 @@
+{
+  "key": "departments/master-of-business-administration-mba/class-coordinators",
+  "wpId": 226134,
+  "kind": "page",
+  "title": "Class Coordinators",
+  "oldPath": "/departments/master-of-business-administration-mba/class-coordinators/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/class-coordinators/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2022-10-31T09:30:32",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>CLASS COORDINATORS (A.Y 2022-23)</strong>",
+            "text": "CLASS COORDINATORS (A.Y 2022-23)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>MBA&nbsp;– I Year </strong>",
+            "text": "MBA – I Year"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>&nbsp;SECTION</strong>",
+            "text": "SECTION"
+          },
+          {
+            "html": "<strong>NAME</strong>",
+            "text": "NAME"
+          },
+          {
+            "html": "<strong>CONTACT</strong>",
+            "text": "CONTACT"
+          },
+          {
+            "html": "<strong>EMAIL</strong>",
+            "text": "EMAIL"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "A",
+            "text": "A"
+          },
+          {
+            "html": "Mr Md Sohail Baba, Associate Professor",
+            "text": "Mr Md Sohail Baba, Associate Professor"
+          },
+          {
+            "html": "9966513729",
+            "text": "9966513729"
+          },
+          {
+            "html": "muhammedsohail36@gmail.com",
+            "text": "muhammedsohail36@gmail.com"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "B",
+            "text": "B"
+          },
+          {
+            "html": "Mrs M Rajitha, Assistant Professor",
+            "text": "Mrs M Rajitha, Assistant Professor"
+          },
+          {
+            "html": "9618069585",
+            "text": "9618069585"
+          },
+          {
+            "html": "rajitha.gopani@gmail.com",
+            "text": "rajitha.gopani@gmail.com"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "C",
+            "text": "C"
+          },
+          {
+            "html": "Mrs Thairunnisa, Assistant Professor",
+            "text": "Mrs Thairunnisa, Assistant Professor"
+          },
+          {
+            "html": "8008059232 &nbsp;",
+            "text": "8008059232"
+          },
+          {
+            "html": "anaumrahman28@gmail.com &nbsp;",
+            "text": "anaumrahman28@gmail.com"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>MBA – II Year </strong>",
+            "text": "MBA – II Year"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>&nbsp;SECTION</strong>",
+            "text": "SECTION"
+          },
+          {
+            "html": "<strong>NAME</strong>",
+            "text": "NAME"
+          },
+          {
+            "html": "<strong>CONTACT</strong>",
+            "text": "CONTACT"
+          },
+          {
+            "html": "<strong>EMAIL</strong>",
+            "text": "EMAIL"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "&nbsp;1",
+            "text": "1"
+          },
+          {
+            "html": "A",
+            "text": "A"
+          },
+          {
+            "html": "Mrs K Parimla Kumari, Assistant Professor",
+            "text": "Mrs K Parimla Kumari, Assistant Professor"
+          },
+          {
+            "html": "9618883108",
+            "text": "9618883108"
+          },
+          {
+            "html": "parimala.eathalapaka@gmail.com",
+            "text": "parimala.eathalapaka@gmail.com"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "B",
+            "text": "B"
+          },
+          {
+            "html": "Mrs.B Shirisha Assistant Professor",
+            "text": "Mrs.B Shirisha Assistant Professor"
+          },
+          {
+            "html": "8688491580",
+            "text": "8688491580"
+          },
+          {
+            "html": "bandishirishalucky1@gmail.com",
+            "text": "bandishirishalucky1@gmail.com"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "C",
+            "text": "C"
+          },
+          {
+            "html": "Mrs Y Swetha, Associate Professor",
+            "text": "Mrs Y Swetha, Associate Professor"
+          },
+          {
+            "html": "8500078920 &nbsp;",
+            "text": "8500078920"
+          },
+          {
+            "html": "swethayarram@gmail.com &nbsp;",
+            "text": "swethayarram@gmail.com"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

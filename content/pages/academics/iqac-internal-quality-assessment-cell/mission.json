@@ -1,0 +1,50 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/mission",
+  "wpId": 232529,
+  "kind": "page",
+  "title": "Mission",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/mission/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/mission/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-11-23T18:48:09",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Mission:</strong>",
+      "text": "Mission:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "To ensure innovative teaching learning practices",
+          "text": "To ensure innovative teaching learning practices"
+        },
+        {
+          "html": "To develop benchmark for monitoring various programmes/Activities leading to Quality Improvement",
+          "text": "To develop benchmark for monitoring various programmes/Activities leading to Quality Improvement"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

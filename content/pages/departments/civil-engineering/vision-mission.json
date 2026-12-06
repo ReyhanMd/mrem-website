@@ -1,0 +1,51 @@
+{
+  "key": "departments/civil-engineering/vision-mission",
+  "wpId": 225655,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/civil-engineering/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/vision-mission/",
+  "parentKey": "departments/civil-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/civil-engineering",
+      "title": "CIVIL Engineering"
+    }
+  ],
+  "modified": "2024-09-20T11:13:48",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The intent is to generate qualified civil engineering graduates who can contribute significantly in the profession of Civil Engineering",
+      "text": "The intent is to generate qualified civil engineering graduates who can contribute significantly in the profession of Civil Engineering"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To provide students excellent knowledge in civil engineering while offering them the professional skills to face future challenges<br> To assist students in strengthening multidisciplinary/interdisciplinary skills through practical knowledge hands on learning and problem solving to deal global issues/to address global issues<br> To impart the thought of ethics in profession for healthy development of society",
+      "text": "To provide students excellent knowledge in civil engineering while offering them the professional skills to face future challenges To assist students in strengthening multidisciplinary/interdisciplinary skills through practical knowledge hands on learning and problem solving to deal global issues/to address global issues To impart the thought of ethics in profession for healthy development of society"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

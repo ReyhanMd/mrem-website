@@ -1,0 +1,58 @@
+{
+  "key": "syllabi/mechanical-syllabus",
+  "wpId": 228461,
+  "kind": "page",
+  "title": "Mechanical Syllabus",
+  "oldPath": "/syllabi/mechanical-syllabus/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/mechanical-syllabus/",
+  "parentKey": "syllabi",
+  "breadcrumbs": [
+    {
+      "key": "syllabi",
+      "title": "Syllabi"
+    }
+  ],
+  "modified": "2024-01-05T17:00:55",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECHMECHANICALENGGSyllabus.pdf\"><strong>R-16 SYLLABUS</strong></a>",
+      "text": "R-16 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R18-B.Tech_.Mechanical-Engg.-Syllabus.pdf\"><strong>R-18 SYLLABUS</strong></a>",
+      "text": "R-18 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.MECH_.ENGG_.IIIYearSyllabus1.pdf\"><strong>R-22 SYLLAB</strong></a><a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.MECH_.ENGG_.IIIYearSyllabus1.pdf\"><strong>US</strong></a>",
+      "text": "R-22 SYLLABUS"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECHMECHANICALENGGSyllabus.pdf",
+      "label": "R-16 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R18-B.Tech_.Mechanical-Engg.-Syllabus.pdf",
+      "label": "R-18 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.MECH_.ENGG_.IIIYearSyllabus1.pdf",
+      "label": "R-22 SYLLAB",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

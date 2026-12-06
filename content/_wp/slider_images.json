@@ -1,0 +1,677 @@
+[
+  {
+    "id": 233140,
+    "date": "2025-10-09T12:08:48",
+    "date_gmt": "2025-10-09T12:08:48",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=233140"
+    },
+    "modified": "2026-04-07T08:16:31",
+    "modified_gmt": "2026-04-07T08:16:31",
+    "slug": "master-of-technology-structural-engineering",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/master-of-technology-structural-engineering/",
+    "title": {
+      "rendered": "MASTER OF TECHNOLOGY &#8211; STRUCTURAL ENGINEERING"
+    },
+    "featured_media": 233250,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-233140",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/233140",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233250"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=233140"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 233139,
+    "date": "2025-10-09T12:07:30",
+    "date_gmt": "2025-10-09T12:07:30",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=233139"
+    },
+    "modified": "2026-04-07T08:17:02",
+    "modified_gmt": "2026-04-07T08:17:02",
+    "slug": "mba",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/mba/",
+    "title": {
+      "rendered": "MASTER OF BUSINESS ADMINISTRATION"
+    },
+    "featured_media": 233247,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-233139",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/233139",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233247"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=233139"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227256,
+    "date": "2023-07-06T10:26:45",
+    "date_gmt": "2023-07-06T10:26:45",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227256"
+    },
+    "modified": "2026-04-07T08:17:29",
+    "modified_gmt": "2026-04-07T08:17:29",
+    "slug": "mechanical-engineering",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/mechanical-engineering/",
+    "title": {
+      "rendered": "MECHANICAL ENGINEERING"
+    },
+    "featured_media": 233243,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227256",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227256",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233243"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227256"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227255,
+    "date": "2023-07-06T10:26:20",
+    "date_gmt": "2023-07-06T10:26:20",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227255"
+    },
+    "modified": "2026-04-07T08:17:55",
+    "modified_gmt": "2026-04-07T08:17:55",
+    "slug": "civil-engineering",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/civil-engineering/",
+    "title": {
+      "rendered": "CIVIL ENGINEERING"
+    },
+    "featured_media": 233244,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227255",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227255",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233244"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227255"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227254,
+    "date": "2023-07-06T10:25:17",
+    "date_gmt": "2023-07-06T10:25:17",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227254"
+    },
+    "modified": "2026-04-07T08:18:17",
+    "modified_gmt": "2026-04-07T08:18:17",
+    "slug": "information-technology",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/information-technology/",
+    "title": {
+      "rendered": "INFORMATION TECHNOLOGY"
+    },
+    "featured_media": 233245,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227254",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227254",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233245"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227254"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227252,
+    "date": "2023-07-06T10:24:29",
+    "date_gmt": "2023-07-06T10:24:29",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227252"
+    },
+    "modified": "2026-04-07T08:18:42",
+    "modified_gmt": "2026-04-07T08:18:42",
+    "slug": "electronics-and-communication-engineering",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/electronics-and-communication-engineering/",
+    "title": {
+      "rendered": "ELECTRONICS AND COMMUNICATION ENGINEERING"
+    },
+    "featured_media": 233246,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227252",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227252",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233246"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227252"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227251,
+    "date": "2023-07-06T10:23:54",
+    "date_gmt": "2023-07-06T10:23:54",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227251"
+    },
+    "modified": "2026-04-07T08:19:11",
+    "modified_gmt": "2026-04-07T08:19:11",
+    "slug": "electrical-and-electronics-engineering",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/electrical-and-electronics-engineering/",
+    "title": {
+      "rendered": "ELECTRICAL AND ELECTRONICS ENGINEERING"
+    },
+    "featured_media": 233248,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227251",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227251",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233248"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227251"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227250,
+    "date": "2023-07-06T10:22:23",
+    "date_gmt": "2023-07-06T10:22:23",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227250"
+    },
+    "modified": "2026-04-07T08:19:34",
+    "modified_gmt": "2026-04-07T08:19:34",
+    "slug": "cse-data-science",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/cse-data-science/",
+    "title": {
+      "rendered": "CSE &#8211; DATA SCIENCE"
+    },
+    "featured_media": 233251,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227250",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227250",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233251"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227250"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 227236,
+    "date": "2023-07-05T08:36:49",
+    "date_gmt": "2023-07-05T08:36:49",
+    "guid": {
+      "rendered": "https://mrem.ac.in/?post_type=slider_images&#038;p=227236"
+    },
+    "modified": "2026-04-07T08:19:57",
+    "modified_gmt": "2026-04-07T08:19:57",
+    "slug": "cse-aiml",
+    "status": "publish",
+    "type": "slider_images",
+    "link": "https://mrem.ac.in/slider_images/cse-aiml/",
+    "title": {
+      "rendered": "CSE-AI&#038;ML"
+    },
+    "featured_media": 233252,
+    "template": "",
+    "meta": {
+      "_acf_changed": false,
+      "_et_pb_use_builder": "",
+      "_et_pb_old_content": "",
+      "_et_gb_content_width": ""
+    },
+    "class_list": [
+      "post-227236",
+      "slider_images",
+      "type-slider_images",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "aioseo_notices": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images/227236",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/slider_images"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/types/slider_images"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media/233252"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://mrem.ac.in/wp-json/wp/v2/media?parent=227236"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

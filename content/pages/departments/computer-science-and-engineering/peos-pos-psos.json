@@ -1,0 +1,141 @@
+{
+  "key": "departments/computer-science-and-engineering/peos-pos-psos",
+  "wpId": 225325,
+  "kind": "page",
+  "title": "PEOs, POs & PSOs",
+  "oldPath": "/departments/computer-science-and-engineering/peos-pos-psos/",
+  "sourceUrl": "https://mrem.ac.in/departments/computer-science-and-engineering/peos-pos-psos/",
+  "parentKey": "departments/computer-science-and-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/computer-science-and-engineering",
+      "title": "Computer Science and Engineering"
+    }
+  ],
+  "modified": "2024-09-20T09:37:05",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PROGRAM EDUCATIONAL OBJECTIVES (PEOs)"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Graduates will be able to:"
+    },
+    {
+      "type": "paragraph",
+      "html": "PEO 1: MREM B.Tech CSE graduates shall have a strong foundation in computer science, mathematics and engineering necessary to deal with technological challenges of modern society and the Industry needs.",
+      "text": "PEO 1: MREM B.Tech CSE graduates shall have a strong foundation in computer science, mathematics and engineering necessary to deal with technological challenges of modern society and the Industry needs."
+    },
+    {
+      "type": "paragraph",
+      "html": "PEO 2: MREM B.Tech CSE graduates shall have a broad understanding of computer science and related engineering disciplines and shall be capable of understanding engineering trade-offs, and achieve success in careers with a wide range of opportunities as per the industry needs.",
+      "text": "PEO 2: MREM B.Tech CSE graduates shall have a broad understanding of computer science and related engineering disciplines and shall be capable of understanding engineering trade-offs, and achieve success in careers with a wide range of opportunities as per the industry needs."
+    },
+    {
+      "type": "paragraph",
+      "html": "PEO 3: MREM B.Tech CSE graduates shall be well trained in terms of problem solving, design thinking skills, and shall be aware of laws pertaining to cyber usage with ethical issues related to computing as demanded by the society.",
+      "text": "PEO 3: MREM B.Tech CSE graduates shall be well trained in terms of problem solving, design thinking skills, and shall be aware of laws pertaining to cyber usage with ethical issues related to computing as demanded by the society."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>PROGRAM OUTCOMES (POs)</strong>",
+      "text": "PROGRAM OUTCOMES (POs)"
+    },
+    {
+      "type": "paragraph",
+      "html": "PO1 – Engineering Knowledge:&nbsp;Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.",
+      "text": "PO1 – Engineering Knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO2 – Problem Analysis:&nbsp;Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+      "text": "PO2 – Problem Analysis: Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO3 – Design/Development of Solutions:&nbsp;Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.",
+      "text": "PO3 – Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO4 – Conduct Investigations of Complex Problems:&nbsp;Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+      "text": "PO4 – Conduct Investigations of Complex Problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO5 – Modern Tool Usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling too complex engineering activities with an understanding of the limitations.",
+      "text": "PO5 – Modern Tool Usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling too complex engineering activities with an understanding of the limitations."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO6 – The Engineer and Society:&nbsp;Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.",
+      "text": "PO6 – The Engineer and Society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO7 – Environment and Sustainability:&nbsp;Understand the impact of the professional engineering solutions in societal and environmental contexts and demonstrate the knowledge of, and need for sustainable development.",
+      "text": "PO7 – Environment and Sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts and demonstrate the knowledge of, and need for sustainable development."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO8 – Ethics:&nbsp;Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
+      "text": "PO8 – Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO9 – Individual and Team Work:&nbsp;Function effectively as an individual, and as a member or a leader in diverse teams, and in multidisciplinary settings.",
+      "text": "PO9 – Individual and Team Work: Function effectively as an individual, and as a member or a leader in diverse teams, and in multidisciplinary settings."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO10 – Communication:&nbsp;Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.",
+      "text": "PO10 – Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO11 – Project Management and Finance:&nbsp;Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+      "text": "PO11 – Project Management and Finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments."
+    },
+    {
+      "type": "paragraph",
+      "html": "PO12 – Life-Long Learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in broadest context of technological change.",
+      "text": "PO12 – Life-Long Learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in broadest context of technological change."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>PROGRAM SPECIFIC OUTCOMES (PSOs)</strong>",
+      "text": "PROGRAM SPECIFIC OUTCOMES (PSOs)"
+    },
+    {
+      "type": "paragraph",
+      "html": "A graduate of the Computer Science and Engineering Program will demonstrate",
+      "text": "A graduate of the Computer Science and Engineering Program will demonstrate"
+    },
+    {
+      "type": "paragraph",
+      "html": "PSO1: Students will understand the concepts of programming and development of algorithms using Machine Learning, and Deep Learning.",
+      "text": "PSO1: Students will understand the concepts of programming and development of algorithms using Machine Learning, and Deep Learning."
+    },
+    {
+      "type": "paragraph",
+      "html": "PSO2: Students are able to design and develop computer programs in the areas related to Software Engineering, Cloud Computing ,Data Mining, Multimedia, Web Design, and Computer Networking.",
+      "text": "PSO2: Students are able to design and develop computer programs in the areas related to Software Engineering, Cloud Computing ,Data Mining, Multimedia, Web Design, and Computer Networking."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

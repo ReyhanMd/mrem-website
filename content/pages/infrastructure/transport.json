@@ -1,0 +1,85 @@
+{
+  "key": "infrastructure/transport",
+  "wpId": 702,
+  "kind": "page",
+  "title": "Transport",
+  "oldPath": "/infrastructure/transport/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/transport/",
+  "parentKey": "infrastructure",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    }
+  ],
+  "modified": "2026-07-16T12:26:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "College has its own fleet of buses plying from all the corners of the city. They are designed for comfortable travel. Apart from the college buses, a number of state transport buses operate till the college.",
+      "text": "College has its own fleet of buses plying from all the corners of the city. They are designed for comfortable travel. Apart from the college buses, a number of state transport buses operate till the college."
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-5.31.13-PM-e1687352853152-1024x578.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<b>Bus Route – RTC X ROADS</b> &nbsp; &nbsp;",
+            "text": "Bus Route – RTC X ROADS"
+          },
+          {
+            "html": "<b>Bus Route – ECIL Nagaram</b> &nbsp; &nbsp;",
+            "text": "Bus Route – ECIL Nagaram"
+          }
+        ],
+        [
+          {
+            "html": "<b>Bus Route – HAFEEZPET</b> &nbsp;",
+            "text": "Bus Route – HAFEEZPET"
+          },
+          {
+            "html": "<b>Bus Route – BACHUPALLY</b> &nbsp;",
+            "text": "Bus Route – BACHUPALLY"
+          }
+        ],
+        [
+          {
+            "html": "<b>Bus Route – ATTAPUR</b> &nbsp;",
+            "text": "Bus Route – ATTAPUR"
+          },
+          {
+            "html": "<b>Bus Route – SANGAREDDY</b>",
+            "text": "Bus Route – SANGAREDDY"
+          }
+        ],
+        [
+          {
+            "html": "<b>Bus Route – HAYATHNAGAR</b> <b>&nbsp;</b>",
+            "text": "Bus Route – HAYATHNAGAR"
+          },
+          {
+            "html": "&nbsp;",
+            "text": ""
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-5.31.13-PM-e1687352853152-1024x578.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

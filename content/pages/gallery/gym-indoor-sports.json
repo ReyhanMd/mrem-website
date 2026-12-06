@@ -1,0 +1,60 @@
+{
+  "key": "gallery/gym-indoor-sports",
+  "wpId": 232622,
+  "kind": "page",
+  "title": "Gym & Indoor Sports",
+  "oldPath": "/gallery/gym-indoor-sports/",
+  "sourceUrl": "https://mrem.ac.in/gallery/gym-indoor-sports/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:21:59",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "IGNITE 2025",
+      "text": "IGNITE 2025"
+    },
+    {
+      "type": "link",
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7945-1-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7939-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7945-4-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7937-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7936-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7935-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7932-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7929-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7926-3-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7923-3-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7921-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7920-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7918-3-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7915-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7912-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7950-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7943-2-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

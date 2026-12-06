@@ -1,0 +1,50 @@
+{
+  "key": "nirf/management",
+  "wpId": 232851,
+  "kind": "page",
+  "title": "Management",
+  "oldPath": "/nirf/management/",
+  "sourceUrl": "https://mrem.ac.in/nirf/management/",
+  "parentKey": "nirf",
+  "breadcrumbs": [
+    {
+      "key": "nirf",
+      "title": "NIRF"
+    }
+  ],
+  "modified": "2026-04-07T08:50:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/04/2.NIRF-MNG-24-25.pdf",
+      "label": "📥 NIRF-Management 2024-25",
+      "ext": "pdf"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/02/MALLA-REDDY-ENGINEERING-COLLEGE-AND-MANAGEMENT-SCIENCES20250127-1.pdf",
+      "label": "📥 NIRF-Management 2023-24",
+      "ext": "pdf"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/04/2.NIRF-MNG-24-25.pdf",
+      "label": "📥 NIRF-Management 2024-25",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2025/02/MALLA-REDDY-ENGINEERING-COLLEGE-AND-MANAGEMENT-SCIENCES20250127-1.pdf",
+      "label": "📥 NIRF-Management 2023-24",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

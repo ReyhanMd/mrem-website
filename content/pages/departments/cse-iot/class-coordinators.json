@@ -1,0 +1,39 @@
+{
+  "key": "departments/cse-iot/class-coordinators",
+  "wpId": 225573,
+  "kind": "page",
+  "title": "Class Coordinators",
+  "oldPath": "/departments/cse-iot/class-coordinators/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-iot/class-coordinators/",
+  "parentKey": "departments/cse-iot",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-iot",
+      "title": "Computer Science & Engineering (Internet of Things-IoT)"
+    }
+  ],
+  "modified": "2022-08-08T09:52:29",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Class Coordinators"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

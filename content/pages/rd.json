@@ -1,0 +1,30 @@
+{
+  "key": "rd",
+  "wpId": 231957,
+  "kind": "page",
+  "title": "R&D",
+  "oldPath": "/rd/",
+  "sourceUrl": "https://mrem.ac.in/rd/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-09-19T10:56:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "R&D"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

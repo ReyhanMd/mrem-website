@@ -1,0 +1,51 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/vision-mission",
+  "wpId": 225634,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/electrical-and-electronics-engineering/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/vision-mission/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-09-20T10:52:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The aspiration is to produce competent Electrical and Electronics Engineering Graduates capable of making valuable contributions in the field of Electrical and Electronics Engineering.",
+      "text": "The aspiration is to produce competent Electrical and Electronics Engineering Graduates capable of making valuable contributions in the field of Electrical and Electronics Engineering."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Student Support Systems: To equip students with advanced learning skills in Electrical and Electronics Engineering, while providing them with the necessary professional competencies to overcome future challenges.<br> Training the students as per the industry needs: &nbsp;To facilitate the students to acquire interdisciplinary skills in renewable energy, electric vehicles, and power electronics applications through practical knowledge and innovative techniques to meet evolving global challenges.<br> Educating the students, the needs of society: &nbsp;To develop professional ethics, self-confidence, and leadership qualities among students.",
+      "text": "Student Support Systems: To equip students with advanced learning skills in Electrical and Electronics Engineering, while providing them with the necessary professional competencies to overcome future challenges. Training the students as per the industry needs: To facilitate the students to acquire interdisciplinary skills in renewable energy, electric vehicles, and power electronics applications through practical knowledge and innovative techniques to meet evolving global challenges. Educating the students, the needs of society: To develop professional ethics, self-confidence, and leadership qualities among students."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

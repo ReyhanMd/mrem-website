@@ -1,0 +1,52 @@
+{
+  "key": "gallery/symphonia-2k24",
+  "wpId": 231756,
+  "kind": "page",
+  "title": "Symphonia 2k24",
+  "oldPath": "/gallery/symphonia-2k24/",
+  "sourceUrl": "https://mrem.ac.in/gallery/symphonia-2k24/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:14:04",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025 </strong><a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09414-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09441-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09552-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09582-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09620-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09152-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09158-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09161-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09166-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09185-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09228-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09261-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09387-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/DSC09413-1-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,42 @@
+{
+  "key": "departments/civil-engineering",
+  "wpId": 724,
+  "kind": "page",
+  "title": "CIVIL Engineering",
+  "oldPath": "/departments/civil-engineering/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/",
+  "parentKey": "departments",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    }
+  ],
+  "modified": "2022-10-17T13:01:48",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Established in the year 2008, the department has B.Tech degree in Civil Engineering with an intake of 60. The department has a history of producing eminent engineers who are competent and dedicated to the highest professional standards in civil engineering and technology.",
+      "text": "Established in the year 2008, the department has B.Tech degree in Civil Engineering with an intake of 60. The department has a history of producing eminent engineers who are competent and dedicated to the highest professional standards in civil engineering and technology."
+    },
+    {
+      "type": "paragraph",
+      "html": "Civil engineering is a professional engineering discipline concerned with the design, construction and maintenance of the physical and naturally built environment, such as roads, bridges, canals, dams, airports, sewerage systems, pipelines, structural components of buildings, and railways. Students of MREM Civil Department are encouraged to participate in a variety of technical and co-curricular activities. They are also encouraged to publish their work in reputed journals. Regular industrial visits, model making competitions and innovative mini projects are organised by the department to help students learn more practically and significantly contribute to society. We have sophisticated and necessary infrastructural facilities for providing high-quality education, and the department is completely well-structured to meet the industry’s immediate requirements. The department is also very active in organising workshops, short-term seminars, and is in the process of planning the technical festival. Structural Engineering, Transportation Engineering, Geo-technical Engineering, Environmental Engineering, Hydraulics, and Surveying are the areas of expertise in these labs.",
+      "text": "Civil engineering is a professional engineering discipline concerned with the design, construction and maintenance of the physical and naturally built environment, such as roads, bridges, canals, dams, airports, sewerage systems, pipelines, structural components of buildings, and railways. Students of MREM Civil Department are encouraged to participate in a variety of technical and co-curricular activities. They are also encouraged to publish their work in reputed journals. Regular industrial visits, model making competitions and innovative mini projects are organised by the department to help students learn more practically and significantly contribute to society. We have sophisticated and necessary infrastructural facilities for providing high-quality education, and the department is completely well-structured to meet the industry’s immediate requirements. The department is also very active in organising workshops, short-term seminars, and is in the process of planning the technical festival. Structural Engineering, Transportation Engineering, Geo-technical Engineering, Environmental Engineering, Hydraulics, and Surveying are the areas of expertise in these labs."
+    },
+    {
+      "type": "paragraph",
+      "html": "Students use this cutting-edge infrastructure to conduct research under the supervision of expert faculty.",
+      "text": "Students use this cutting-edge infrastructure to conduct research under the supervision of expert faculty."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

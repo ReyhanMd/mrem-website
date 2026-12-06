@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/eee-project-lab",
+  "wpId": 233037,
+  "kind": "page",
+  "title": "EEE Project Lab",
+  "oldPath": "/virtual-tour/eee-project-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/eee-project-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:01:25",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749229273635!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYm13QUFCVFg.!2m2!1d17.63290600996915!2d78.50596802874115!3f87.05!4f-17.730000000000004!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

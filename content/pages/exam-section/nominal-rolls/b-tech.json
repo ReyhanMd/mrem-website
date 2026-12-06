@@ -1,0 +1,72 @@
+{
+  "key": "exam-section/nominal-rolls/b-tech",
+  "wpId": 229100,
+  "kind": "page",
+  "title": "B.Tech",
+  "oldPath": "/exam-section/nominal-rolls/b-tech/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/nominal-rolls/b-tech/",
+  "parentKey": "exam-section/nominal-rolls",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    },
+    {
+      "key": "exam-section/nominal-rolls",
+      "title": "Nominal Rolls"
+    }
+  ],
+  "modified": "2024-01-29T07:56:20",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/nominals-1st-year.pdf\">B.Tech 1st Year Nominal Rolls</a>",
+      "text": "B.Tech 1st Year Nominal Rolls"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/nominals-2nd-year.pdf\">B.Tech 2nd Year Nominal Rolls</a>",
+      "text": "B.Tech 2nd Year Nominal Rolls"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/nominals-3rd-year-.pdf\">B.Tech 3rd Year Nominal Rolls</a>",
+      "text": "B.Tech 3rd Year Nominal Rolls"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/nominals-4th-year-.pdf\">B.Tech 4th Year Nominal Rolls</a>",
+      "text": "B.Tech 4th Year Nominal Rolls"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/nominals-1st-year.pdf",
+      "label": "B.Tech 1st Year Nominal Rolls",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/nominals-2nd-year.pdf",
+      "label": "B.Tech 2nd Year Nominal Rolls",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/nominals-3rd-year-.pdf",
+      "label": "B.Tech 3rd Year Nominal Rolls",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/nominals-4th-year-.pdf",
+      "label": "B.Tech 4th Year Nominal Rolls",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

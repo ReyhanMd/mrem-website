@@ -1,0 +1,452 @@
+{
+  "key": "placements-cell/companies-visited",
+  "wpId": 229325,
+  "kind": "page",
+  "title": "Companies Visited",
+  "oldPath": "/placements-cell/companies-visited/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/companies-visited/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:35:54",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>Year</strong>",
+            "text": "Year"
+          },
+          {
+            "html": "<strong>Company</strong>",
+            "text": "Company"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "2022-23",
+            "text": "2022-23"
+          },
+          {
+            "html": "IESoft",
+            "text": "IESoft"
+          },
+          {
+            "html": "TCS",
+            "text": "TCS"
+          },
+          {
+            "html": "SAK",
+            "text": "SAK"
+          },
+          {
+            "html": "V Board",
+            "text": "V Board"
+          },
+          {
+            "html": "24/7",
+            "text": "24/7"
+          },
+          {
+            "html": "Accenture",
+            "text": "Accenture"
+          },
+          {
+            "html": "Stagger",
+            "text": "Stagger"
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Eduzone",
+            "text": "Eduzone"
+          },
+          {
+            "html": "Wipro",
+            "text": "Wipro"
+          },
+          {
+            "html": "Tirumala",
+            "text": "Tirumala"
+          },
+          {
+            "html": "Xtream",
+            "text": "Xtream"
+          },
+          {
+            "html": "3i",
+            "text": "3i"
+          },
+          {
+            "html": "Deloitte",
+            "text": "Deloitte"
+          },
+          {
+            "html": "SRS",
+            "text": "SRS"
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Xplore",
+            "text": "Xplore"
+          },
+          {
+            "html": "Intellipat",
+            "text": "Intellipat"
+          },
+          {
+            "html": "Axis",
+            "text": "Axis"
+          },
+          {
+            "html": "Inmovider",
+            "text": "Inmovider"
+          },
+          {
+            "html": "NGA",
+            "text": "NGA"
+          },
+          {
+            "html": "MSR",
+            "text": "MSR"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "ABTechville",
+            "text": "ABTechville"
+          },
+          {
+            "html": "Tekhops",
+            "text": "Tekhops"
+          },
+          {
+            "html": "Intouch",
+            "text": "Intouch"
+          },
+          {
+            "html": "NextGen",
+            "text": "NextGen"
+          },
+          {
+            "html": "RaamGroup",
+            "text": "RaamGroup"
+          },
+          {
+            "html": "SLC",
+            "text": "SLC"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "2021-22",
+            "text": "2021-22"
+          },
+          {
+            "html": "Epit Labs",
+            "text": "Epit Labs"
+          },
+          {
+            "html": "TCS",
+            "text": "TCS"
+          },
+          {
+            "html": "SAK",
+            "text": "SAK"
+          },
+          {
+            "html": "V Board",
+            "text": "V Board"
+          },
+          {
+            "html": "24/7",
+            "text": "24/7"
+          },
+          {
+            "html": "Accenture",
+            "text": "Accenture"
+          },
+          {
+            "html": "SRS",
+            "text": "SRS"
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "SDK",
+            "text": "SDK"
+          },
+          {
+            "html": "Wipro",
+            "text": "Wipro"
+          },
+          {
+            "html": "Tirumala",
+            "text": "Tirumala"
+          },
+          {
+            "html": "Xtream",
+            "text": "Xtream"
+          },
+          {
+            "html": "3i",
+            "text": "3i"
+          },
+          {
+            "html": "Deloitte",
+            "text": "Deloitte"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "ABTechville",
+            "text": "ABTechville"
+          },
+          {
+            "html": "Intellipat",
+            "text": "Intellipat"
+          },
+          {
+            "html": "Axis",
+            "text": "Axis"
+          },
+          {
+            "html": "Inmovider",
+            "text": "Inmovider"
+          },
+          {
+            "html": "NGA",
+            "text": "NGA"
+          },
+          {
+            "html": "MSR",
+            "text": "MSR"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Tekhops",
+            "text": "Tekhops"
+          },
+          {
+            "html": "Intouch",
+            "text": "Intouch"
+          },
+          {
+            "html": "NextGen",
+            "text": "NextGen"
+          },
+          {
+            "html": "RaamGroup",
+            "text": "RaamGroup"
+          },
+          {
+            "html": "SLC",
+            "text": "SLC"
+          },
+          {
+            "html": "Stagger",
+            "text": "Stagger"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "2020-21",
+            "text": "2020-21"
+          },
+          {
+            "html": "TCS",
+            "text": "TCS"
+          },
+          {
+            "html": "SAK",
+            "text": "SAK"
+          },
+          {
+            "html": "V Board",
+            "text": "V Board"
+          },
+          {
+            "html": "24/7",
+            "text": "24/7"
+          },
+          {
+            "html": "Accenture",
+            "text": "Accenture"
+          },
+          {
+            "html": "Stagger",
+            "text": "Stagger"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Wipro",
+            "text": "Wipro"
+          },
+          {
+            "html": "Tirumala",
+            "text": "Tirumala"
+          },
+          {
+            "html": "Xtream",
+            "text": "Xtream"
+          },
+          {
+            "html": "3i",
+            "text": "3i"
+          },
+          {
+            "html": "Deloitte",
+            "text": "Deloitte"
+          },
+          {
+            "html": "SRS",
+            "text": "SRS"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Intellipat",
+            "text": "Intellipat"
+          },
+          {
+            "html": "Axis",
+            "text": "Axis"
+          },
+          {
+            "html": "Inmovider",
+            "text": "Inmovider"
+          },
+          {
+            "html": "NGA",
+            "text": "NGA"
+          },
+          {
+            "html": "MSR",
+            "text": "MSR"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ],
+        [
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "Tekhops",
+            "text": "Tekhops"
+          },
+          {
+            "html": "Intouch",
+            "text": "Intouch"
+          },
+          {
+            "html": "NextGen",
+            "text": "NextGen"
+          },
+          {
+            "html": "RaamGroup",
+            "text": "RaamGroup"
+          },
+          {
+            "html": "SLC",
+            "text": "SLC"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

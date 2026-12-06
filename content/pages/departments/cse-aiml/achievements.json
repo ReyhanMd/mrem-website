@@ -1,0 +1,53 @@
+{
+  "key": "departments/cse-aiml/achievements",
+  "wpId": 225505,
+  "kind": "page",
+  "title": "Achievements",
+  "oldPath": "/departments/cse-aiml/achievements/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/achievements/",
+  "parentKey": "departments/cse-aiml",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-aiml",
+      "title": "CSE – AI&ML"
+    }
+  ],
+  "modified": "2023-12-28T11:41:48",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<i></i>&nbsp;Students from Information Technology Participated in “ KILL CANCER” Speech Competition held on 25th September 2019 at MallaReddy Engineering College and Management Sciences.",
+          "text": "Students from Information Technology Participated in “ KILL CANCER” Speech Competition held on 25th September 2019 at MallaReddy Engineering College and Management Sciences."
+        },
+        {
+          "html": "<i></i>&nbsp;Students of AI &amp; MI Participated in Reliance Football Tournament on 25th October 2019 at CMR institute of Technology, Hyderabad.",
+          "text": "Students of AI & MI Participated in Reliance Football Tournament on 25th October 2019 at CMR institute of Technology, Hyderabad."
+        },
+        {
+          "html": "<i></i>&nbsp;Students of AI &amp; MI presented the project titled as “IVY” in “i-Tantra Tech Fest” conducted by Department of Information Technology, Mallareddy engineering college and Management Sciences.",
+          "text": "Students of AI & MI presented the project titled as “IVY” in “i-Tantra Tech Fest” conducted by Department of Information Technology, Mallareddy engineering college and Management Sciences."
+        },
+        {
+          "html": "<i></i>&nbsp;One of our Student Devraj Visesh from Information Technology has participated in various art activities",
+          "text": "One of our Student Devraj Visesh from Information Technology has participated in various art activities"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

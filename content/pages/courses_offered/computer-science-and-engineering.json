@@ -1,0 +1,41 @@
+{
+  "key": "courses_offered/computer-science-and-engineering",
+  "wpId": 342,
+  "kind": "course",
+  "title": "Computer Science and Engineering",
+  "oldPath": "/courses_offered/computer-science-and-engineering/",
+  "sourceUrl": "https://mrem.ac.in/courses_offered/computer-science-and-engineering/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-07-06T14:19:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Computer Science and Engineering"
+    },
+    {
+      "type": "paragraph",
+      "html": "by <a href=\"https://mrem.ac.in/author/admin/\">admin</a> | Jul 6, 2022",
+      "text": "by admin | Jul 6, 2022"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/07/cse.jpg",
+      "alt": ""
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2022/07/cse.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "key": "departments/humanities-sciences/course-outcomes-cos",
+  "wpId": 232184,
+  "kind": "page",
+  "title": "HS – Course Outcomes (COs)",
+  "oldPath": "/departments/humanities-sciences/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/humanities-sciences/course-outcomes-cos/",
+  "parentKey": "departments/humanities-sciences",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/humanities-sciences",
+      "title": "Humanities & Sciences"
+    }
+  ],
+  "modified": "2024-11-14T11:21:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "HS – Course Outcomes (COs)"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "key": "departments/master-of-business-administration-mba/about-department",
+  "wpId": 226048,
+  "kind": "page",
+  "title": "About Department",
+  "oldPath": "/departments/master-of-business-administration-mba/about-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/about-department/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2022-10-27T09:37:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "The&nbsp;Department of Master in Business Administration (MBA) was established in 2009 with an intake of 60 students and has increased to 180 from the academic year 2015-16. The department is in tune with the industry trends and the industry- academia interface is high, as students are exposed to field visits to industry, experts and academicians are invited to have talks and seminars with the students in order to gear them up to meet the expectations of the industry and make them employable. Master of Business Administration has the best faculty; each faculty has years of experience in teaching, training, consulting and research. The pedagogy used in imparting knowledge, exposes the budding managers to blossom.",
+      "text": "The Department of Master in Business Administration (MBA) was established in 2009 with an intake of 60 students and has increased to 180 from the academic year 2015-16. The department is in tune with the industry trends and the industry- academia interface is high, as students are exposed to field visits to industry, experts and academicians are invited to have talks and seminars with the students in order to gear them up to meet the expectations of the industry and make them employable. Master of Business Administration has the best faculty; each faculty has years of experience in teaching, training, consulting and research. The pedagogy used in imparting knowledge, exposes the budding managers to blossom."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

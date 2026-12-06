@@ -1,0 +1,63 @@
+{
+  "key": "placements/alumni",
+  "wpId": 226469,
+  "kind": "page",
+  "title": "Alumni",
+  "oldPath": "/placements/alumni/",
+  "sourceUrl": "https://mrem.ac.in/placements/alumni/",
+  "parentKey": "placements",
+  "breadcrumbs": [
+    {
+      "key": "placements",
+      "title": "PLACEMENT CELL"
+    }
+  ],
+  "modified": "2023-12-05T07:34:42",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/05/DocScanner-May-23-2023-4-09-PM.pdf\">Click to View – MREM Alumni Association Registration Certificate</a>",
+      "text": "Click to View – MREM Alumni Association Registration Certificate"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "CONTACT:"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Mr S Abhishek Yadav, Coordinator</em></strong>",
+      "text": "Mr S Abhishek Yadav, Coordinator"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Assistant Professor</em></strong>",
+      "text": "Assistant Professor"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>Department of IT</em></strong>",
+      "text": "Department of IT"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong><em>9912335277</em></strong>",
+      "text": "9912335277"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/05/DocScanner-May-23-2023-4-09-PM.pdf",
+      "label": "Click to View – MREM Alumni Association Registration Certificate",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,38 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/gob",
+  "wpId": 232066,
+  "kind": "page",
+  "title": "GOB",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/gob/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/gob/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-11-24T09:12:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/Governing-Body_page-0001-scaled.jpg",
+      "alt": "GOB"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/Governing-Body_page-0001-scaled.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

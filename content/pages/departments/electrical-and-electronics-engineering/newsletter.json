@@ -1,0 +1,42 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/newsletter",
+  "wpId": 229477,
+  "kind": "page",
+  "title": "Newsletter",
+  "oldPath": "/departments/electrical-and-electronics-engineering/newsletter/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/newsletter/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-01-31T13:48:43",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/EEE_newsletter1-6.pdf\">Advitha – 2023 – View/ Download</a>",
+      "text": "Advitha – 2023 – View/ Download"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/EEE_newsletter1-6.pdf",
+      "label": "Advitha – 2023 – View/ Download",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

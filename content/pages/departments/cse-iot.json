@@ -1,0 +1,42 @@
+{
+  "key": "departments/cse-iot",
+  "wpId": 754,
+  "kind": "page",
+  "title": "Computer Science & Engineering (Internet of Things-IoT)",
+  "oldPath": "/departments/cse-iot/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-iot/",
+  "parentKey": "departments",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    }
+  ],
+  "modified": "2022-10-10T10:42:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Internet of Things (IoT) is an interdisciplinary program which has its application enormously increased in the past few years, it has a vast scope of usage. IoT generally refers to a growing network of internet-connected devices that find various applications in engineering and sciences. When objects are interconnected across the world it allows people to be connected anytime. Connected things shall ease human life. As an example, from urban transport to medical devices, home electronics and appliances to cars, heart monitoring implants and many more.",
+      "text": "Internet of Things (IoT) is an interdisciplinary program which has its application enormously increased in the past few years, it has a vast scope of usage. IoT generally refers to a growing network of internet-connected devices that find various applications in engineering and sciences. When objects are interconnected across the world it allows people to be connected anytime. Connected things shall ease human life. As an example, from urban transport to medical devices, home electronics and appliances to cars, heart monitoring implants and many more."
+    },
+    {
+      "type": "paragraph",
+      "html": "Malla Reddy Engineering College &amp;amp; Management Sciences, Medchal is one of the Top Engineering College in Hyderabad that offers a four year under-graduate B.Tech course in Internet of Things (IoT) which aims to train students to be equipped with a solid theoretical foundation, systematic professional knowledge and strong practical skills in the IoT field. Because technology is dominating new trends, technical courses are gaining a lot of popularity. Communication is essential nowadays, Our systems communicate with one another via complex wireless networks that use the internet, which alters our daily activities. Smart devices such as watches, phones, cameras, home security systems, self-driving cars, and even home appliances are linked and can communicate with one another. This undergraduate programme in the ‘Internet of Things’ focuses on these devices and their language (IoT). Communication and connections are established in its operation without the assistance of humans via the Cloud network. This programme teaches students a wide range of data for a complete set of IoT skills.",
+      "text": "Malla Reddy Engineering College &amp; Management Sciences, Medchal is one of the Top Engineering College in Hyderabad that offers a four year under-graduate B.Tech course in Internet of Things (IoT) which aims to train students to be equipped with a solid theoretical foundation, systematic professional knowledge and strong practical skills in the IoT field. Because technology is dominating new trends, technical courses are gaining a lot of popularity. Communication is essential nowadays, Our systems communicate with one another via complex wireless networks that use the internet, which alters our daily activities. Smart devices such as watches, phones, cameras, home security systems, self-driving cars, and even home appliances are linked and can communicate with one another. This undergraduate programme in the ‘Internet of Things’ focuses on these devices and their language (IoT). Communication and connections are established in its operation without the assistance of humans via the Cloud network. This programme teaches students a wide range of data for a complete set of IoT skills."
+    },
+    {
+      "type": "paragraph",
+      "html": "Students can better understand the significance of technology in the future and prepare for it. This IoT earns a lot of attention and gradually renovates the current state of technology by reforming internet services. Graduates will be able to apply their knowledge in the real world to a wide range of IoT careers.",
+      "text": "Students can better understand the significance of technology in the future and prepare for it. This IoT earns a lot of attention and gradually renovates the current state of technology by reforming internet services. Graduates will be able to apply their knowledge in the real world to a wide range of IoT careers."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

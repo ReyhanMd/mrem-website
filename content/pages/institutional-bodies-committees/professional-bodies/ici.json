@@ -1,0 +1,38 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies/ici",
+  "wpId": 232770,
+  "kind": "page",
+  "title": "ICI",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/ici/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/ici/",
+  "parentKey": "institutional-bodies-committees/professional-bodies",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/professional-bodies",
+      "title": "Professional Bodies"
+    }
+  ],
+  "modified": "2024-11-26T09:00:09",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/ICI-Life-member_page-0001-scaled.jpg",
+      "alt": "ICI"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/ICI-Life-member_page-0001-scaled.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

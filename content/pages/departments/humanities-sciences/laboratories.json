@@ -1,0 +1,192 @@
+{
+  "key": "departments/humanities-sciences/laboratories",
+  "wpId": 226064,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/humanities-sciences/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/humanities-sciences/laboratories/",
+  "parentKey": "departments/humanities-sciences",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/humanities-sciences",
+      "title": "Humanities & Sciences"
+    }
+  ],
+  "modified": "2024-11-26T08:59:01",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No.</strong>",
+            "text": "S.No."
+          },
+          {
+            "html": "<strong>LAB CODE</strong>",
+            "text": "LAB CODE"
+          },
+          {
+            "html": "<strong>NAME OF THE LABORATORY</strong>",
+            "text": "NAME OF THE LABORATORY"
+          },
+          {
+            "html": "<strong>LAB. ROOM NO.</strong>",
+            "text": "LAB. ROOM NO."
+          },
+          {
+            "html": "<strong>LAB INCHARGE</strong>",
+            "text": "LAB INCHARGE"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "CH106BS",
+            "text": "CH106BS"
+          },
+          {
+            "html": "ENGINEERING CHEMISTRY LAB",
+            "text": "ENGINEERING CHEMISTRY LAB"
+          },
+          {
+            "html": "SRK 004",
+            "text": "SRK 004"
+          },
+          {
+            "html": "B.MADHAVI",
+            "text": "B.MADHAVI"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "AP105BS",
+            "text": "AP105BS"
+          },
+          {
+            "html": "APPLIED PHYSICS LAB",
+            "text": "APPLIED PHYSICS LAB"
+          },
+          {
+            "html": "APJ 113",
+            "text": "APJ 113"
+          },
+          {
+            "html": "CH.RAMAMURTHY",
+            "text": "CH.RAMAMURTHY"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "PH105BS",
+            "text": "PH105BS"
+          },
+          {
+            "html": "ENGINEERING PHYSICS LAB",
+            "text": "ENGINEERING PHYSICS LAB"
+          },
+          {
+            "html": "SRK 003",
+            "text": "SRK 003"
+          },
+          {
+            "html": "A.KAMALAKAR",
+            "text": "A.KAMALAKAR"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "EN107HS",
+            "text": "EN107HS"
+          },
+          {
+            "html": "ELCS LAB",
+            "text": "ELCS LAB"
+          },
+          {
+            "html": "SRK 114",
+            "text": "SRK 114"
+          },
+          {
+            "html": "SHAIK SHAHEEN",
+            "text": "SHAIK SHAHEEN"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "EN508HS",
+            "text": "EN508HS"
+          },
+          {
+            "html": "ACS LAB(DISCUSSION)",
+            "text": "ACS LAB(DISCUSSION)"
+          },
+          {
+            "html": "SRK 117",
+            "text": "SRK 117"
+          },
+          {
+            "html": "PRATHIMA MADHUKAR",
+            "text": "PRATHIMA MADHUKAR"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "EN508HS",
+            "text": "EN508HS"
+          },
+          {
+            "html": "ACS LAB",
+            "text": "ACS LAB"
+          },
+          {
+            "html": "APJ 117",
+            "text": "APJ 117"
+          },
+          {
+            "html": "P.CHANDRAKANTH",
+            "text": "P.CHANDRAKANTH"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

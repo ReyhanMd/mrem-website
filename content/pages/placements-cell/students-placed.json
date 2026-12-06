@@ -1,0 +1,47 @@
+{
+  "key": "placements-cell/students-placed",
+  "wpId": 226473,
+  "kind": "page",
+  "title": "Students Placed",
+  "oldPath": "/placements-cell/students-placed/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/students-placed/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:38:25",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>STUDENTS PLACED 2023</strong>",
+      "text": "STUDENTS PLACED 2023"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>STUDENTS PLACED 2022</strong>",
+      "text": "STUDENTS PLACED 2022"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>STUDENTS PLACED 2021</strong>",
+      "text": "STUDENTS PLACED 2021"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>STUDENTS PLACED 2020</strong>",
+      "text": "STUDENTS PLACED 2020"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

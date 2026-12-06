@@ -1,0 +1,42 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/department-newsletter-magazine",
+  "wpId": 229471,
+  "kind": "page",
+  "title": "Department Newsletter & Magazine",
+  "oldPath": "/departments/electrical-and-electronics-engineering/department-newsletter-magazine/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/department-newsletter-magazine/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-01-31T13:45:40",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/MAGAZINE.pdf\">Technical Magazine 2023 – View/ Download</a>",
+      "text": "Technical Magazine 2023 – View/ Download"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/MAGAZINE.pdf",
+      "label": "Technical Magazine 2023 – View/ Download",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

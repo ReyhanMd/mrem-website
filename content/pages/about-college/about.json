@@ -1,0 +1,32 @@
+{
+  "key": "about-college/about",
+  "wpId": 231866,
+  "kind": "page",
+  "title": "About",
+  "oldPath": "/about-college/about/",
+  "sourceUrl": "https://mrem.ac.in/about-college/about/",
+  "parentKey": "about-college",
+  "breadcrumbs": [
+    {
+      "key": "about-college",
+      "title": "ABOUT COLLEGE"
+    }
+  ],
+  "modified": "2024-08-02T13:26:30",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Malla Reddy Engineering College and Management Sciences (MREM) is sponsored by Vemula Raghava Reddy Lakshmamma Edcuational Society, which was established in 2008. The College is situated 25 Km away from Secunderabad Railway Station on Hyderabad – Nagpur National Highway (Medchal Road), Telangana, India. The college is located in 10 acres of serene environment which is lush green and free from pollution. Malla Reddy Engineering College and Management Sciences is high with the sole objective of providing high quality technical education and with a commitment to make the institute an ideal place for the engineering aspirants to adopt professional skills, best engineering techniques to shape their desired career goals.",
+      "text": "Malla Reddy Engineering College and Management Sciences (MREM) is sponsored by Vemula Raghava Reddy Lakshmamma Edcuational Society, which was established in 2008. The College is situated 25 Km away from Secunderabad Railway Station on Hyderabad – Nagpur National Highway (Medchal Road), Telangana, India. The college is located in 10 acres of serene environment which is lush green and free from pollution. Malla Reddy Engineering College and Management Sciences is high with the sole objective of providing high quality technical education and with a commitment to make the institute an ideal place for the engineering aspirants to adopt professional skills, best engineering techniques to shape their desired career goals."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

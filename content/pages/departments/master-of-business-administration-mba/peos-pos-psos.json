@@ -1,0 +1,163 @@
+{
+  "key": "departments/master-of-business-administration-mba/peos-pos-psos",
+  "wpId": 226130,
+  "kind": "page",
+  "title": "PEO’S, PO’S & PSO’S",
+  "oldPath": "/departments/master-of-business-administration-mba/peos-pos-psos/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/peos-pos-psos/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-09-20T11:26:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "PEOs (Program Educational Objectives): The MBA postgraduates of MREM Management Department, Hyderabad are expected to achieve the following Program Educational Objectives within five years of completion of the program.",
+      "text": "PEOs (Program Educational Objectives): The MBA postgraduates of MREM Management Department, Hyderabad are expected to achieve the following Program Educational Objectives within five years of completion of the program."
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "PEO I",
+            "text": "PEO I"
+          },
+          {
+            "html": "To Demonstrate the excellence in management education and enable growth of the students as Management Professionals.",
+            "text": "To Demonstrate the excellence in management education and enable growth of the students as Management Professionals."
+          }
+        ],
+        [
+          {
+            "html": "PEO II",
+            "text": "PEO II"
+          },
+          {
+            "html": "To develop and apply interactive abilities for achieving Organizational Goals and motivating multidimensional groups to attain them.",
+            "text": "To develop and apply interactive abilities for achieving Organizational Goals and motivating multidimensional groups to attain them."
+          }
+        ],
+        [
+          {
+            "html": "PEO III",
+            "text": "PEO III"
+          },
+          {
+            "html": "To Formulate and implement Multiple Business Dimensions Policies, Values and Decisions as a true global professional for the society with great ethics.",
+            "text": "To Formulate and implement Multiple Business Dimensions Policies, Values and Decisions as a true global professional for the society with great ethics."
+          }
+        ],
+        [
+          {
+            "html": "PEO IV",
+            "text": "PEO IV"
+          },
+          {
+            "html": "To Possess and encourage an aptitude for research, innovations and life long learning.",
+            "text": "To Possess and encourage an aptitude for research, innovations and life long learning."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "Program Outcomes (POs) : The Program Outcomes are derived from the Program Educational Objectives of MBA program and the Mission of the institution. The Program Outcomes are categorized on seven key competency/skills for a postgraduate of the management program should possess and demonstrate at the end of the two-year MBA<br> program at MREM of MBA Department.",
+      "text": "Program Outcomes (POs) : The Program Outcomes are derived from the Program Educational Objectives of MBA program and the Mission of the institution. The Program Outcomes are categorized on seven key competency/skills for a postgraduate of the management program should possess and demonstrate at the end of the two-year MBA program at MREM of MBA Department."
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "PO I",
+            "text": "PO I"
+          },
+          {
+            "html": "Management Knowledge:<br> Apply Managerial Knowledge in unaccustomed situations through conceptual understanding and business intelligence.",
+            "text": "Management Knowledge: Apply Managerial Knowledge in unaccustomed situations through conceptual understanding and business intelligence."
+          }
+        ],
+        [
+          {
+            "html": "PO II",
+            "text": "PO II"
+          },
+          {
+            "html": "Problem Solving:<br> Reconcile Innovative techniques for problem solving to manage contingent<br> events.",
+            "text": "Problem Solving: Reconcile Innovative techniques for problem solving to manage contingent events."
+          }
+        ],
+        [
+          {
+            "html": "PO III",
+            "text": "PO III"
+          },
+          {
+            "html": "Developed Leadership Qualities and Team work:<br> Ability to apply management principles with emotional intelligence,<br> perseverance and leadership qualities.",
+            "text": "Developed Leadership Qualities and Team work: Ability to apply management principles with emotional intelligence, perseverance and leadership qualities."
+          }
+        ],
+        [
+          {
+            "html": "PO IV",
+            "text": "PO IV"
+          },
+          {
+            "html": "Enhanced Communication:<br> Develop Effective Communication for competitive advantage.",
+            "text": "Enhanced Communication: Develop Effective Communication for competitive advantage."
+          }
+        ],
+        [
+          {
+            "html": "PO V",
+            "text": "PO V"
+          },
+          {
+            "html": "Moral Values and Ethics:<br> Being ethical is imperative, demonstrate ethical conduct through individualistic values in discharging social responsibilities of society.",
+            "text": "Moral Values and Ethics: Being ethical is imperative, demonstrate ethical conduct through individualistic values in discharging social responsibilities of society."
+          }
+        ],
+        [
+          {
+            "html": "PO VI",
+            "text": "PO VI"
+          },
+          {
+            "html": "Entrepreneurial Competency:<br> Ability to generate creative and innovative ideas for new venture creation and entrepreneurship.",
+            "text": "Entrepreneurial Competency: Ability to generate creative and innovative ideas for new venture creation and entrepreneurship."
+          }
+        ],
+        [
+          {
+            "html": "PO VII",
+            "text": "PO VII"
+          },
+          {
+            "html": "Life Long Learning:<br> Accomplish great levels of proficiency and self-realization through life-long<br> learning.",
+            "text": "Life Long Learning: Accomplish great levels of proficiency and self-realization through life-long learning."
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,51 @@
+{
+  "key": "gallery/ignite-24",
+  "wpId": 231758,
+  "kind": "page",
+  "title": "Ignite 24",
+  "oldPath": "/gallery/ignite-24/",
+  "sourceUrl": "https://mrem.ac.in/gallery/ignite-24/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:13:19",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025 </strong><a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01499-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01494-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01502-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01504-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01512-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01518-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01535-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01535-1-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01550-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01564-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01565-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01567-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/07/AND01568-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

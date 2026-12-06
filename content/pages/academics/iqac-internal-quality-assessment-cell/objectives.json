@@ -1,0 +1,59 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/objectives",
+  "wpId": 232532,
+  "kind": "page",
+  "title": "Objectives",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/objectives/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/objectives/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-11-23T18:49:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>OBJECTIVES:</strong>",
+      "text": "OBJECTIVES:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To develop metrics to assess the effectiveness of curricular, co-curricular and extra –curricular activities • To measure and document actual performance, determine deviations and provide feedback for improvement",
+      "text": "To develop metrics to assess the effectiveness of curricular, co-curricular and extra –curricular activities • To measure and document actual performance, determine deviations and provide feedback for improvement"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To establish quality circles in the various Departments of the C o l l e g e and guide their functioning",
+          "text": "To establish quality circles in the various Departments of the C o l l e g e and guide their functioning"
+        },
+        {
+          "html": "Benchmarking and preparation of comprehensive plan for further improvement",
+          "text": "Benchmarking and preparation of comprehensive plan for further improvement"
+        },
+        {
+          "html": "To promote a process of continuous improvement of the institute",
+          "text": "To promote a process of continuous improvement of the institute"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,110 @@
+{
+  "key": "departments/master-of-business-administration-mba/laboratories",
+  "wpId": 226132,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/master-of-business-administration-mba/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/laboratories/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2022-10-31T09:24:32",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>&nbsp;LABORATORY NAME</strong>",
+            "text": "LABORATORY NAME"
+          },
+          {
+            "html": "<strong>LAB IN-CHARGE&nbsp;</strong>",
+            "text": "LAB IN-CHARGE"
+          },
+          {
+            "html": "<strong>ROOM NO</strong>",
+            "text": "ROOM NO"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "&nbsp;1",
+            "text": "1"
+          },
+          {
+            "html": "Business Communication Lab",
+            "text": "Business Communication Lab"
+          },
+          {
+            "html": "Ms Y Swetha",
+            "text": "Ms Y Swetha"
+          },
+          {
+            "html": "APJ-106",
+            "text": "APJ-106"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Summer Internship Reports",
+            "text": "Summer Internship Reports"
+          },
+          {
+            "html": "Mrs.K Geetha Rani",
+            "text": "Mrs.K Geetha Rani"
+          },
+          {
+            "html": "APJ – 107",
+            "text": "APJ – 107"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Statistical Data Analytics Lab",
+            "text": "Statistical Data Analytics Lab"
+          },
+          {
+            "html": "Mrs T Shirisha",
+            "text": "Mrs T Shirisha"
+          },
+          {
+            "html": "APJ – 108",
+            "text": "APJ – 108"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

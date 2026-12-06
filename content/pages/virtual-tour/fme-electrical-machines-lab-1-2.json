@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/fme-electrical-machines-lab-1-2",
+  "wpId": 233052,
+  "kind": "page",
+  "title": "FME Electrical Machines Lab 1 & 2",
+  "oldPath": "/virtual-tour/fme-electrical-machines-lab-1-2/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/fme-electrical-machines-lab-1-2/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:19:20",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749230282684!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYllNQUNoMUc.!2m2!1d17.63296761499731!2d78.50596438764794!3f18.34!4f-3.530000000000001!5f0.42518105702959824"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

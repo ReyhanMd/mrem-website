@@ -1,0 +1,8130 @@
+{
+  "note": "Draft. Paths without trailing slash; Next.js normalises trailing slashes before matching. /wp-content/uploads/* is NOT redirected: documents are re-hosted at the identical path (see docs/REDIRECTS.md).",
+  "redirects": [
+    {
+      "source": "/gallery/republic-day-2026",
+      "destination": "/campus/gallery/republic-day-2026",
+      "permanent": true,
+      "wpId": 233215
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233215"
+        }
+      ],
+      "destination": "/campus/gallery/republic-day-2026",
+      "permanent": true,
+      "wpId": 233215
+    },
+    {
+      "source": "/infrastructure/library/ndli-club",
+      "destination": "/campus/library/ndli-club",
+      "permanent": true,
+      "wpId": 233168
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233168"
+        }
+      ],
+      "destination": "/campus/library/ndli-club",
+      "permanent": true,
+      "wpId": 233168
+    },
+    {
+      "source": "/virtual-tour/canteen",
+      "destination": "/campus/virtual-tour/canteen",
+      "permanent": true,
+      "wpId": 233072
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233072"
+        }
+      ],
+      "destination": "/campus/virtual-tour/canteen",
+      "permanent": true,
+      "wpId": 233072
+    },
+    {
+      "source": "/virtual-tour/training-and-placement",
+      "destination": "/campus/virtual-tour/training-and-placement",
+      "permanent": true,
+      "wpId": 233070
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233070"
+        }
+      ],
+      "destination": "/campus/virtual-tour/training-and-placement",
+      "permanent": true,
+      "wpId": 233070
+    },
+    {
+      "source": "/virtual-tour/seminar-hall-2",
+      "destination": "/campus/virtual-tour/seminar-hall-2",
+      "permanent": true,
+      "wpId": 233068
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233068"
+        }
+      ],
+      "destination": "/campus/virtual-tour/seminar-hall-2",
+      "permanent": true,
+      "wpId": 233068
+    },
+    {
+      "source": "/virtual-tour/seminar-hall-1",
+      "destination": "/campus/virtual-tour/seminar-hall-1",
+      "permanent": true,
+      "wpId": 233066
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233066"
+        }
+      ],
+      "destination": "/campus/virtual-tour/seminar-hall-1",
+      "permanent": true,
+      "wpId": 233066
+    },
+    {
+      "source": "/virtual-tour/class-room",
+      "destination": "/campus/virtual-tour/class-room",
+      "permanent": true,
+      "wpId": 233064
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233064"
+        }
+      ],
+      "destination": "/campus/virtual-tour/class-room",
+      "permanent": true,
+      "wpId": 233064
+    },
+    {
+      "source": "/virtual-tour/hall-2",
+      "destination": "/campus/virtual-tour/hall-2",
+      "permanent": true,
+      "wpId": 233061
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233061"
+        }
+      ],
+      "destination": "/campus/virtual-tour/hall-2",
+      "permanent": true,
+      "wpId": 233061
+    },
+    {
+      "source": "/virtual-tour/hall-1",
+      "destination": "/campus/virtual-tour/hall-1",
+      "permanent": true,
+      "wpId": 233059
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233059"
+        }
+      ],
+      "destination": "/campus/virtual-tour/hall-1",
+      "permanent": true,
+      "wpId": 233059
+    },
+    {
+      "source": "/virtual-tour/central-library",
+      "destination": "/campus/virtual-tour/central-library",
+      "permanent": true,
+      "wpId": 233057
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233057"
+        }
+      ],
+      "destination": "/campus/virtual-tour/central-library",
+      "permanent": true,
+      "wpId": 233057
+    },
+    {
+      "source": "/virtual-tour/fme-electrical-machines-lab-1-2",
+      "destination": "/campus/virtual-tour/fme-electrical-machines-lab-1-2",
+      "permanent": true,
+      "wpId": 233052
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233052"
+        }
+      ],
+      "destination": "/campus/virtual-tour/fme-electrical-machines-lab-1-2",
+      "permanent": true,
+      "wpId": 233052
+    },
+    {
+      "source": "/virtual-tour/fme-eee-lab",
+      "destination": "/campus/virtual-tour/fme-eee-lab",
+      "permanent": true,
+      "wpId": 233050
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233050"
+        }
+      ],
+      "destination": "/campus/virtual-tour/fme-eee-lab",
+      "permanent": true,
+      "wpId": 233050
+    },
+    {
+      "source": "/virtual-tour/fme-chemistry-lab",
+      "destination": "/campus/virtual-tour/fme-chemistry-lab",
+      "permanent": true,
+      "wpId": 233048
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233048"
+        }
+      ],
+      "destination": "/campus/virtual-tour/fme-chemistry-lab",
+      "permanent": true,
+      "wpId": 233048
+    },
+    {
+      "source": "/virtual-tour/mechanical-ews",
+      "destination": "/campus/virtual-tour/mechanical-ews",
+      "permanent": true,
+      "wpId": 233044
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233044"
+        }
+      ],
+      "destination": "/campus/virtual-tour/mechanical-ews",
+      "permanent": true,
+      "wpId": 233044
+    },
+    {
+      "source": "/virtual-tour/mechanical-lab",
+      "destination": "/campus/virtual-tour/mechanical-lab",
+      "permanent": true,
+      "wpId": 233042
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233042"
+        }
+      ],
+      "destination": "/campus/virtual-tour/mechanical-lab",
+      "permanent": true,
+      "wpId": 233042
+    },
+    {
+      "source": "/virtual-tour/eee-project-lab",
+      "destination": "/campus/virtual-tour/eee-project-lab",
+      "permanent": true,
+      "wpId": 233037
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233037"
+        }
+      ],
+      "destination": "/campus/virtual-tour/eee-project-lab",
+      "permanent": true,
+      "wpId": 233037
+    },
+    {
+      "source": "/virtual-tour/eee-control-systems-lab",
+      "destination": "/campus/virtual-tour/eee-control-systems-lab",
+      "permanent": true,
+      "wpId": 233031
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233031"
+        }
+      ],
+      "destination": "/campus/virtual-tour/eee-control-systems-lab",
+      "permanent": true,
+      "wpId": 233031
+    },
+    {
+      "source": "/virtual-tour/eee-elements-lab",
+      "destination": "/campus/virtual-tour/eee-elements-lab",
+      "permanent": true,
+      "wpId": 233029
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233029"
+        }
+      ],
+      "destination": "/campus/virtual-tour/eee-elements-lab",
+      "permanent": true,
+      "wpId": 233029
+    },
+    {
+      "source": "/virtual-tour/ece-analog-circuit-lab",
+      "destination": "/campus/virtual-tour/ece-analog-circuit-lab",
+      "permanent": true,
+      "wpId": 233024
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233024"
+        }
+      ],
+      "destination": "/campus/virtual-tour/ece-analog-circuit-lab",
+      "permanent": true,
+      "wpId": 233024
+    },
+    {
+      "source": "/virtual-tour/ece-ic-applications-lab",
+      "destination": "/campus/virtual-tour/ece-ic-applications-lab",
+      "permanent": true,
+      "wpId": 233022
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233022"
+        }
+      ],
+      "destination": "/campus/virtual-tour/ece-ic-applications-lab",
+      "permanent": true,
+      "wpId": 233022
+    },
+    {
+      "source": "/virtual-tour/ece-project-lab",
+      "destination": "/campus/virtual-tour/ece-project-lab",
+      "permanent": true,
+      "wpId": 233020
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233020"
+        }
+      ],
+      "destination": "/campus/virtual-tour/ece-project-lab",
+      "permanent": true,
+      "wpId": 233020
+    },
+    {
+      "source": "/virtual-tour/it-lab2",
+      "destination": "/campus/virtual-tour/it-lab2",
+      "permanent": true,
+      "wpId": 233014
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233014"
+        }
+      ],
+      "destination": "/campus/virtual-tour/it-lab2",
+      "permanent": true,
+      "wpId": 233014
+    },
+    {
+      "source": "/virtual-tour/it-lab-1",
+      "destination": "/campus/virtual-tour/it-lab-1",
+      "permanent": true,
+      "wpId": 233012
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233012"
+        }
+      ],
+      "destination": "/campus/virtual-tour/it-lab-1",
+      "permanent": true,
+      "wpId": 233012
+    },
+    {
+      "source": "/virtual-tour/cse-lab4",
+      "destination": "/campus/virtual-tour/cse-lab4",
+      "permanent": true,
+      "wpId": 233004
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233004"
+        }
+      ],
+      "destination": "/campus/virtual-tour/cse-lab4",
+      "permanent": true,
+      "wpId": 233004
+    },
+    {
+      "source": "/virtual-tour/cse-lab3",
+      "destination": "/campus/virtual-tour/cse-lab3",
+      "permanent": true,
+      "wpId": 233002
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233002"
+        }
+      ],
+      "destination": "/campus/virtual-tour/cse-lab3",
+      "permanent": true,
+      "wpId": 233002
+    },
+    {
+      "source": "/virtual-tour/cse-lab2",
+      "destination": "/campus/virtual-tour/cse-lab2",
+      "permanent": true,
+      "wpId": 233000
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "233000"
+        }
+      ],
+      "destination": "/campus/virtual-tour/cse-lab2",
+      "permanent": true,
+      "wpId": 233000
+    },
+    {
+      "source": "/virtual-tour/cse-department",
+      "destination": "/campus/virtual-tour/cse-department",
+      "permanent": true,
+      "wpId": 232994
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232994"
+        }
+      ],
+      "destination": "/campus/virtual-tour/cse-department",
+      "permanent": true,
+      "wpId": 232994
+    },
+    {
+      "source": "/virtual-tour",
+      "destination": "/campus/virtual-tour",
+      "permanent": true,
+      "wpId": 232968
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232968"
+        }
+      ],
+      "destination": "/campus/virtual-tour",
+      "permanent": true,
+      "wpId": 232968
+    },
+    {
+      "source": "/admissions/admission-process",
+      "destination": "/admissions/eapcet-cut-ranks",
+      "permanent": true,
+      "wpId": 232943
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232943"
+        }
+      ],
+      "destination": "/admissions/eapcet-cut-ranks",
+      "permanent": true,
+      "wpId": 232943
+    },
+    {
+      "source": "/mous",
+      "destination": "/research/mous",
+      "permanent": true,
+      "wpId": 232886
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232886"
+        }
+      ],
+      "destination": "/research/mous",
+      "permanent": true,
+      "wpId": 232886
+    },
+    {
+      "source": "/nirf/overall",
+      "destination": "/trust/nirf/overall",
+      "permanent": true,
+      "wpId": 232853
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232853"
+        }
+      ],
+      "destination": "/trust/nirf/overall",
+      "permanent": true,
+      "wpId": 232853
+    },
+    {
+      "source": "/nirf/management",
+      "destination": "/trust/nirf/management",
+      "permanent": true,
+      "wpId": 232851
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232851"
+        }
+      ],
+      "destination": "/trust/nirf/management",
+      "permanent": true,
+      "wpId": 232851
+    },
+    {
+      "source": "/nirf/engineering",
+      "destination": "/trust/nirf/engineering",
+      "permanent": true,
+      "wpId": 232849
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232849"
+        }
+      ],
+      "destination": "/trust/nirf/engineering",
+      "permanent": true,
+      "wpId": 232849
+    },
+    {
+      "source": "/nirf",
+      "destination": "/trust/nirf",
+      "permanent": true,
+      "wpId": 232840
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232840"
+        }
+      ],
+      "destination": "/trust/nirf",
+      "permanent": true,
+      "wpId": 232840
+    },
+    {
+      "source": "/naac/naac-accredited-certificate",
+      "destination": "/trust/naac/naac-accredited-certificate",
+      "permanent": true,
+      "wpId": 232837
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232837"
+        }
+      ],
+      "destination": "/trust/naac/naac-accredited-certificate",
+      "permanent": true,
+      "wpId": 232837
+    },
+    {
+      "source": "/infrastructure/library/opac",
+      "destination": "/campus/library/opac",
+      "permanent": true,
+      "wpId": 232788
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232788"
+        }
+      ],
+      "destination": "/campus/library/opac",
+      "permanent": true,
+      "wpId": 232788
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/ici",
+      "destination": "/research/professional-bodies/ici",
+      "permanent": true,
+      "wpId": 232770
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232770"
+        }
+      ],
+      "destination": "/research/professional-bodies/ici",
+      "permanent": true,
+      "wpId": 232770
+    },
+    {
+      "source": "/gallery/freshers-day-2024",
+      "destination": "/campus/gallery/freshers-day-2024",
+      "permanent": true,
+      "wpId": 232735
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232735"
+        }
+      ],
+      "destination": "/campus/gallery/freshers-day-2024",
+      "permanent": true,
+      "wpId": 232735
+    },
+    {
+      "source": "/gallery/yoga-day-2024",
+      "destination": "/campus/gallery/yoga-day-2024",
+      "permanent": true,
+      "wpId": 232715
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232715"
+        }
+      ],
+      "destination": "/campus/gallery/yoga-day-2024",
+      "permanent": true,
+      "wpId": 232715
+    },
+    {
+      "source": "/gallery/gym-indoor-sports",
+      "destination": "/campus/gallery/gym-indoor-sports",
+      "permanent": true,
+      "wpId": 232622
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232622"
+        }
+      ],
+      "destination": "/campus/gallery/gym-indoor-sports",
+      "permanent": true,
+      "wpId": 232622
+    },
+    {
+      "source": "/gallery/alumni-meet-2024",
+      "destination": "/campus/gallery/alumni-meet-2024",
+      "permanent": true,
+      "wpId": 232602
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232602"
+        }
+      ],
+      "destination": "/campus/gallery/alumni-meet-2024",
+      "permanent": true,
+      "wpId": 232602
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/iete",
+      "destination": "/research/professional-bodies/iete",
+      "permanent": true,
+      "wpId": 232574
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232574"
+        }
+      ],
+      "destination": "/research/professional-bodies/iete",
+      "permanent": true,
+      "wpId": 232574
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/iqac-coordinator",
+      "destination": "/trust/iqac/iqac-coordinator",
+      "permanent": true,
+      "wpId": 232542
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232542"
+        }
+      ],
+      "destination": "/trust/iqac/iqac-coordinator",
+      "permanent": true,
+      "wpId": 232542
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/meeting-index",
+      "destination": "/trust/iqac/meeting-index",
+      "permanent": true,
+      "wpId": 232540
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232540"
+        }
+      ],
+      "destination": "/trust/iqac/meeting-index",
+      "permanent": true,
+      "wpId": 232540
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/iqac-manual",
+      "destination": "/trust/iqac/iqac-manual",
+      "permanent": true,
+      "wpId": 232538
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232538"
+        }
+      ],
+      "destination": "/trust/iqac/iqac-manual",
+      "permanent": true,
+      "wpId": 232538
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/functions",
+      "destination": "/trust/iqac/functions",
+      "permanent": true,
+      "wpId": 232536
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232536"
+        }
+      ],
+      "destination": "/trust/iqac/functions",
+      "permanent": true,
+      "wpId": 232536
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/quality-policy",
+      "destination": "/trust/iqac/quality-policy",
+      "permanent": true,
+      "wpId": 232534
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232534"
+        }
+      ],
+      "destination": "/trust/iqac/quality-policy",
+      "permanent": true,
+      "wpId": 232534
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/objectives",
+      "destination": "/trust/iqac/objectives",
+      "permanent": true,
+      "wpId": 232532
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232532"
+        }
+      ],
+      "destination": "/trust/iqac/objectives",
+      "permanent": true,
+      "wpId": 232532
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/mission",
+      "destination": "/trust/iqac/mission",
+      "permanent": true,
+      "wpId": 232529
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232529"
+        }
+      ],
+      "destination": "/trust/iqac/mission",
+      "permanent": true,
+      "wpId": 232529
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/vision",
+      "destination": "/trust/iqac/vision",
+      "permanent": true,
+      "wpId": 232526
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232526"
+        }
+      ],
+      "destination": "/trust/iqac/vision",
+      "permanent": true,
+      "wpId": 232526
+    },
+    {
+      "source": "/incubation-center/cell-co-ordinator",
+      "destination": "/research/incubation/cell-co-ordinator",
+      "permanent": true,
+      "wpId": 232515
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232515"
+        }
+      ],
+      "destination": "/research/incubation/cell-co-ordinator",
+      "permanent": true,
+      "wpId": 232515
+    },
+    {
+      "source": "/incubation-center/cell-activities",
+      "destination": "/research/incubation/cell-activities",
+      "permanent": true,
+      "wpId": 232513
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232513"
+        }
+      ],
+      "destination": "/research/incubation/cell-activities",
+      "permanent": true,
+      "wpId": 232513
+    },
+    {
+      "source": "/incubation-center/progress-chart",
+      "destination": "/research/incubation/progress-chart",
+      "permanent": true,
+      "wpId": 232511
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232511"
+        }
+      ],
+      "destination": "/research/incubation/progress-chart",
+      "permanent": true,
+      "wpId": 232511
+    },
+    {
+      "source": "/incubation-center/screening-procedure",
+      "destination": "/research/incubation/screening-procedure",
+      "permanent": true,
+      "wpId": 232509
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232509"
+        }
+      ],
+      "destination": "/research/incubation/screening-procedure",
+      "permanent": true,
+      "wpId": 232509
+    },
+    {
+      "source": "/incubation-center/key-activities",
+      "destination": "/research/incubation/key-activities",
+      "permanent": true,
+      "wpId": 232507
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232507"
+        }
+      ],
+      "destination": "/research/incubation/key-activities",
+      "permanent": true,
+      "wpId": 232507
+    },
+    {
+      "source": "/research-development-cell/policy",
+      "destination": "/research/rd-cell/policy",
+      "permanent": true,
+      "wpId": 232475
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232475"
+        }
+      ],
+      "destination": "/research/rd-cell/policy",
+      "permanent": true,
+      "wpId": 232475
+    },
+    {
+      "source": "/naac/appeal/criteria-6",
+      "destination": "/trust/naac/appeal/criteria-6",
+      "permanent": true,
+      "wpId": 232273
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232273"
+        }
+      ],
+      "destination": "/trust/naac/appeal/criteria-6",
+      "permanent": true,
+      "wpId": 232273
+    },
+    {
+      "source": "/naac/appeal/criteria-4",
+      "destination": "/trust/naac/appeal/criteria-4",
+      "permanent": true,
+      "wpId": 232270
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232270"
+        }
+      ],
+      "destination": "/trust/naac/appeal/criteria-4",
+      "permanent": true,
+      "wpId": 232270
+    },
+    {
+      "source": "/naac/appeal/criteria-2",
+      "destination": "/trust/naac/appeal/criteria-2",
+      "permanent": true,
+      "wpId": 232268
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232268"
+        }
+      ],
+      "destination": "/trust/naac/appeal/criteria-2",
+      "permanent": true,
+      "wpId": 232268
+    },
+    {
+      "source": "/naac/appeal/criteria-1",
+      "destination": "/trust/naac/appeal/criteria-1",
+      "permanent": true,
+      "wpId": 232266
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232266"
+        }
+      ],
+      "destination": "/trust/naac/appeal/criteria-1",
+      "permanent": true,
+      "wpId": 232266
+    },
+    {
+      "source": "/naac/appeal",
+      "destination": "/trust/naac/appeal",
+      "permanent": true,
+      "wpId": 232263
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232263"
+        }
+      ],
+      "destination": "/trust/naac/appeal",
+      "permanent": true,
+      "wpId": 232263
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/course-outcomes-cos",
+      "destination": "/programmes/mba/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232186
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232186"
+        }
+      ],
+      "destination": "/programmes/mba/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232186
+    },
+    {
+      "source": "/departments/humanities-sciences/course-outcomes-cos",
+      "destination": "/programmes/humanities-and-sciences/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232184
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232184"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232184
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/course-outcomes-cos",
+      "destination": "/programmes/eee/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232182
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232182"
+        }
+      ],
+      "destination": "/programmes/eee/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232182
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/course-outcomes-cos",
+      "destination": "/programmes/ece/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232180
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232180"
+        }
+      ],
+      "destination": "/programmes/ece/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232180
+    },
+    {
+      "source": "/departments/mechanical-engineering/course-outcomes-cos",
+      "destination": "/programmes/mechanical/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232178
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232178"
+        }
+      ],
+      "destination": "/programmes/mechanical/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232178
+    },
+    {
+      "source": "/departments/civil-engineering/course-outcomes-cos",
+      "destination": "/programmes/civil/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232175
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232175"
+        }
+      ],
+      "destination": "/programmes/civil/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232175
+    },
+    {
+      "source": "/departments/information-technology/course-outcomes-cos",
+      "destination": "/programmes/it/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232172
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232172"
+        }
+      ],
+      "destination": "/programmes/it/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232172
+    },
+    {
+      "source": "/departments/cse-data-science/course-outcomes-cos",
+      "destination": "/programmes/cse-data-science/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232168
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232168"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232168
+    },
+    {
+      "source": "/departments/cse-cyber-security/course-outcomes-cos",
+      "destination": "/programmes/cse-cyber-security/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232166
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232166"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232166
+    },
+    {
+      "source": "/departments/cse-aiml/course-outcomes-cos",
+      "destination": "/programmes/cse-aiml/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232164
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232164"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232164
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/course-outcomes-cos",
+      "destination": "/programmes/cse/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232161
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232161"
+        }
+      ],
+      "destination": "/programmes/cse/course-outcomes-cos",
+      "permanent": true,
+      "wpId": 232161
+    },
+    {
+      "source": "/yoga-center",
+      "destination": "/campus/yoga-centre",
+      "permanent": true,
+      "wpId": 232133
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232133"
+        }
+      ],
+      "destination": "/campus/yoga-centre",
+      "permanent": true,
+      "wpId": 232133
+    },
+    {
+      "source": "/facilities/gym",
+      "destination": "/campus/gym",
+      "permanent": true,
+      "wpId": 232131
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232131"
+        }
+      ],
+      "destination": "/campus/gym",
+      "permanent": true,
+      "wpId": 232131
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/gob",
+      "destination": "/about/committees/gob",
+      "permanent": true,
+      "wpId": 232066
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232066"
+        }
+      ],
+      "destination": "/about/committees/gob",
+      "permanent": true,
+      "wpId": 232066
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/bos",
+      "destination": "/about/committees/bos",
+      "permanent": true,
+      "wpId": 232064
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232064"
+        }
+      ],
+      "destination": "/about/committees/bos",
+      "permanent": true,
+      "wpId": 232064
+    },
+    {
+      "source": "/placements-cell",
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 232032
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232032"
+        }
+      ],
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 232032
+    },
+    {
+      "source": "/exam-section/exam-fee",
+      "destination": "/students/exams/exam-fee",
+      "permanent": true,
+      "wpId": 232021
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232021"
+        }
+      ],
+      "destination": "/students/exams/exam-fee",
+      "permanent": true,
+      "wpId": 232021
+    },
+    {
+      "source": "/rd/committee",
+      "destination": "/research/rd/committee",
+      "permanent": true,
+      "wpId": 232004
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "232004"
+        }
+      ],
+      "destination": "/research/rd/committee",
+      "permanent": true,
+      "wpId": 232004
+    },
+    {
+      "source": "/rd/publications",
+      "destination": "/research/rd/publications",
+      "permanent": true,
+      "wpId": 231999
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231999"
+        }
+      ],
+      "destination": "/research/rd/publications",
+      "permanent": true,
+      "wpId": 231999
+    },
+    {
+      "source": "/research-development-cell/committee",
+      "destination": "/research/rd-cell/committee",
+      "permanent": true,
+      "wpId": 231997
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231997"
+        }
+      ],
+      "destination": "/research/rd-cell/committee",
+      "permanent": true,
+      "wpId": 231997
+    },
+    {
+      "source": "/rd/mission",
+      "destination": "/research/rd/mission",
+      "permanent": true,
+      "wpId": 231995
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231995"
+        }
+      ],
+      "destination": "/research/rd/mission",
+      "permanent": true,
+      "wpId": 231995
+    },
+    {
+      "source": "/rd/vision",
+      "destination": "/research/rd/vision",
+      "permanent": true,
+      "wpId": 231993
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231993"
+        }
+      ],
+      "destination": "/research/rd/vision",
+      "permanent": true,
+      "wpId": 231993
+    },
+    {
+      "source": "/rd/objective",
+      "destination": "/research/rd/objective",
+      "permanent": true,
+      "wpId": 231991
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231991"
+        }
+      ],
+      "destination": "/research/rd/objective",
+      "permanent": true,
+      "wpId": 231991
+    },
+    {
+      "source": "/rd/intro",
+      "destination": "/research/rd/intro",
+      "permanent": true,
+      "wpId": 231989
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231989"
+        }
+      ],
+      "destination": "/research/rd/intro",
+      "permanent": true,
+      "wpId": 231989
+    },
+    {
+      "source": "/incubation-center/commitee",
+      "destination": "/research/incubation/commitee",
+      "permanent": true,
+      "wpId": 231987
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231987"
+        }
+      ],
+      "destination": "/research/incubation/commitee",
+      "permanent": true,
+      "wpId": 231987
+    },
+    {
+      "source": "/incubation-center/startups",
+      "destination": "/research/incubation/startups",
+      "permanent": true,
+      "wpId": 231985
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231985"
+        }
+      ],
+      "destination": "/research/incubation/startups",
+      "permanent": true,
+      "wpId": 231985
+    },
+    {
+      "source": "/incubation-center/policies",
+      "destination": "/research/incubation/policies",
+      "permanent": true,
+      "wpId": 231983
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231983"
+        }
+      ],
+      "destination": "/research/incubation/policies",
+      "permanent": true,
+      "wpId": 231983
+    },
+    {
+      "source": "/incubation-center/objectives",
+      "destination": "/research/incubation/objectives",
+      "permanent": true,
+      "wpId": 231980
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231980"
+        }
+      ],
+      "destination": "/research/incubation/objectives",
+      "permanent": true,
+      "wpId": 231980
+    },
+    {
+      "source": "/incubation-center/mission",
+      "destination": "/research/incubation/mission",
+      "permanent": true,
+      "wpId": 231978
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231978"
+        }
+      ],
+      "destination": "/research/incubation/mission",
+      "permanent": true,
+      "wpId": 231978
+    },
+    {
+      "source": "/incubation-center/vision",
+      "destination": "/research/incubation/vision",
+      "permanent": true,
+      "wpId": 231976
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231976"
+        }
+      ],
+      "destination": "/research/incubation/vision",
+      "permanent": true,
+      "wpId": 231976
+    },
+    {
+      "source": "/incubation-center/introduction",
+      "destination": "/research/incubation/introduction",
+      "permanent": true,
+      "wpId": 231974
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231974"
+        }
+      ],
+      "destination": "/research/incubation/introduction",
+      "permanent": true,
+      "wpId": 231974
+    },
+    {
+      "source": "/incubation-center",
+      "destination": "/research/incubation",
+      "permanent": true,
+      "wpId": 231972
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231972"
+        }
+      ],
+      "destination": "/research/incubation",
+      "permanent": true,
+      "wpId": 231972
+    },
+    {
+      "source": "/rd",
+      "destination": "/research/rd",
+      "permanent": true,
+      "wpId": 231957
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231957"
+        }
+      ],
+      "destination": "/research/rd",
+      "permanent": true,
+      "wpId": 231957
+    },
+    {
+      "source": "/sports",
+      "destination": "/campus/sports",
+      "permanent": true,
+      "wpId": 231950
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231950"
+        }
+      ],
+      "destination": "/campus/sports",
+      "permanent": true,
+      "wpId": 231950
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/curriculum-planning",
+      "destination": "/programmes/mba/curriculum-planning",
+      "permanent": true,
+      "wpId": 231933
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231933"
+        }
+      ],
+      "destination": "/programmes/mba/curriculum-planning",
+      "permanent": true,
+      "wpId": 231933
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/curriculum-planning",
+      "destination": "/programmes/eee/curriculum-planning",
+      "permanent": true,
+      "wpId": 231929
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231929"
+        }
+      ],
+      "destination": "/programmes/eee/curriculum-planning",
+      "permanent": true,
+      "wpId": 231929
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/curriculum-planning",
+      "destination": "/programmes/ece/curriculum-planning",
+      "permanent": true,
+      "wpId": 231925
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231925"
+        }
+      ],
+      "destination": "/programmes/ece/curriculum-planning",
+      "permanent": true,
+      "wpId": 231925
+    },
+    {
+      "source": "/departments/mechanical-engineering/curriculum-planning",
+      "destination": "/programmes/mechanical/curriculum-planning",
+      "permanent": true,
+      "wpId": 231921
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231921"
+        }
+      ],
+      "destination": "/programmes/mechanical/curriculum-planning",
+      "permanent": true,
+      "wpId": 231921
+    },
+    {
+      "source": "/departments/civil-engineering/curriculum-planning",
+      "destination": "/programmes/civil/curriculum-planning",
+      "permanent": true,
+      "wpId": 231917
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231917"
+        }
+      ],
+      "destination": "/programmes/civil/curriculum-planning",
+      "permanent": true,
+      "wpId": 231917
+    },
+    {
+      "source": "/departments/information-technology/curriculum-planning",
+      "destination": "/programmes/it/curriculum-planning",
+      "permanent": true,
+      "wpId": 231913
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231913"
+        }
+      ],
+      "destination": "/programmes/it/curriculum-planning",
+      "permanent": true,
+      "wpId": 231913
+    },
+    {
+      "source": "/departments/cse-data-science/curriculum-planning",
+      "destination": "/programmes/cse-data-science/curriculum-planning",
+      "permanent": true,
+      "wpId": 231909
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231909"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/curriculum-planning",
+      "permanent": true,
+      "wpId": 231909
+    },
+    {
+      "source": "/departments/cse-aiml/curriculum-planning",
+      "destination": "/programmes/cse-aiml/curriculum-planning",
+      "permanent": true,
+      "wpId": 231905
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231905"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/curriculum-planning",
+      "permanent": true,
+      "wpId": 231905
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/curriculum-planning",
+      "destination": "/programmes/cse/curriculum-planning",
+      "permanent": true,
+      "wpId": 231902
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231902"
+        }
+      ],
+      "destination": "/programmes/cse/curriculum-planning",
+      "permanent": true,
+      "wpId": 231902
+    },
+    {
+      "source": "/about-college/about",
+      "destination": "/about",
+      "permanent": true,
+      "wpId": 231866
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231866"
+        }
+      ],
+      "destination": "/about",
+      "permanent": true,
+      "wpId": 231866
+    },
+    {
+      "source": "/terms-and-conditions-of-online-fee",
+      "destination": "/trust/online-fee-terms",
+      "permanent": true,
+      "wpId": 231807
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231807"
+        }
+      ],
+      "destination": "/trust/online-fee-terms",
+      "permanent": true,
+      "wpId": 231807
+    },
+    {
+      "source": "/mandatory-disclosure",
+      "destination": "/trust/mandatory-disclosure",
+      "permanent": true,
+      "wpId": 231803
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231803"
+        }
+      ],
+      "destination": "/trust/mandatory-disclosure",
+      "permanent": true,
+      "wpId": 231803
+    },
+    {
+      "source": "/gallery/blood-dotation-camp-by-rotary-club",
+      "destination": "/campus/gallery/blood-dotation-camp-by-rotary-club",
+      "permanent": true,
+      "wpId": 231762
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231762"
+        }
+      ],
+      "destination": "/campus/gallery/blood-dotation-camp-by-rotary-club",
+      "permanent": true,
+      "wpId": 231762
+    },
+    {
+      "source": "/gallery/international-womens-day-2024",
+      "destination": "/campus/gallery/international-womens-day-2024",
+      "permanent": true,
+      "wpId": 231760
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231760"
+        }
+      ],
+      "destination": "/campus/gallery/international-womens-day-2024",
+      "permanent": true,
+      "wpId": 231760
+    },
+    {
+      "source": "/gallery/ignite-24",
+      "destination": "/campus/gallery/ignite-24",
+      "permanent": true,
+      "wpId": 231758
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231758"
+        }
+      ],
+      "destination": "/campus/gallery/ignite-24",
+      "permanent": true,
+      "wpId": 231758
+    },
+    {
+      "source": "/gallery/symphonia-2k24",
+      "destination": "/campus/gallery/symphonia-2k24",
+      "permanent": true,
+      "wpId": 231756
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231756"
+        }
+      ],
+      "destination": "/campus/gallery/symphonia-2k24",
+      "permanent": true,
+      "wpId": 231756
+    },
+    {
+      "source": "/dvv-clarification/extended-profile/criteria-3",
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-3",
+      "permanent": true,
+      "wpId": 231076
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231076"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-3",
+      "permanent": true,
+      "wpId": 231076
+    },
+    {
+      "source": "/dvv-clarification/extended-profile/criteria-2",
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-2",
+      "permanent": true,
+      "wpId": 231074
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231074"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-2",
+      "permanent": true,
+      "wpId": 231074
+    },
+    {
+      "source": "/dvv-clarification/extended-profile/criteria-1",
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-1",
+      "permanent": true,
+      "wpId": 231070
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "231070"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/extended-profile/criteria-1",
+      "permanent": true,
+      "wpId": 231070
+    },
+    {
+      "source": "/dvv-clarification/extended-profile",
+      "destination": "/trust/naac/dvv-clarification/extended-profile",
+      "permanent": true,
+      "wpId": 230693
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230693"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/extended-profile",
+      "permanent": true,
+      "wpId": 230693
+    },
+    {
+      "source": "/dvv-clarification/criteria-7",
+      "destination": "/trust/naac/dvv-clarification/criteria-7",
+      "permanent": true,
+      "wpId": 230424
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230424"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-7",
+      "permanent": true,
+      "wpId": 230424
+    },
+    {
+      "source": "/dvv-clarification/criteria-6",
+      "destination": "/trust/naac/dvv-clarification/criteria-6",
+      "permanent": true,
+      "wpId": 230422
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230422"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-6",
+      "permanent": true,
+      "wpId": 230422
+    },
+    {
+      "source": "/dvv-clarification/criteria-5",
+      "destination": "/trust/naac/dvv-clarification/criteria-5",
+      "permanent": true,
+      "wpId": 230420
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230420"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-5",
+      "permanent": true,
+      "wpId": 230420
+    },
+    {
+      "source": "/dvv-clarification/criteria-4",
+      "destination": "/trust/naac/dvv-clarification/criteria-4",
+      "permanent": true,
+      "wpId": 230418
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230418"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-4",
+      "permanent": true,
+      "wpId": 230418
+    },
+    {
+      "source": "/dvv-clarification/criteria-3",
+      "destination": "/trust/naac/dvv-clarification/criteria-3",
+      "permanent": true,
+      "wpId": 230416
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230416"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-3",
+      "permanent": true,
+      "wpId": 230416
+    },
+    {
+      "source": "/dvv-clarification/criteria-2",
+      "destination": "/trust/naac/dvv-clarification/criteria-2",
+      "permanent": true,
+      "wpId": 230414
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230414"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-2",
+      "permanent": true,
+      "wpId": 230414
+    },
+    {
+      "source": "/dvv-clarification/criteria-1",
+      "destination": "/trust/naac/dvv-clarification/criteria-1",
+      "permanent": true,
+      "wpId": 230404
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "230404"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification/criteria-1",
+      "permanent": true,
+      "wpId": 230404
+    },
+    {
+      "source": "/criteria-7",
+      "destination": "/trust/naac/ssr/criteria-7",
+      "permanent": true,
+      "wpId": 229746
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229746"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-7",
+      "permanent": true,
+      "wpId": 229746
+    },
+    {
+      "source": "/criteria-6",
+      "destination": "/trust/naac/ssr/criteria-6",
+      "permanent": true,
+      "wpId": 229744
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229744"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-6",
+      "permanent": true,
+      "wpId": 229744
+    },
+    {
+      "source": "/criteria-5",
+      "destination": "/trust/naac/ssr/criteria-5",
+      "permanent": true,
+      "wpId": 229742
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229742"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-5",
+      "permanent": true,
+      "wpId": 229742
+    },
+    {
+      "source": "/criteria-4",
+      "destination": "/trust/naac/ssr/criteria-4",
+      "permanent": true,
+      "wpId": 229740
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229740"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-4",
+      "permanent": true,
+      "wpId": 229740
+    },
+    {
+      "source": "/criteria-3",
+      "destination": "/trust/naac/ssr/criteria-3",
+      "permanent": true,
+      "wpId": 229738
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229738"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-3",
+      "permanent": true,
+      "wpId": 229738
+    },
+    {
+      "source": "/criteria-2",
+      "destination": "/trust/naac/ssr/criteria-2",
+      "permanent": true,
+      "wpId": 229736
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229736"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-2",
+      "permanent": true,
+      "wpId": 229736
+    },
+    {
+      "source": "/criteria-1-7/criteria-1",
+      "destination": "/trust/naac/ssr/criteria-1",
+      "permanent": true,
+      "wpId": 229734
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229734"
+        }
+      ],
+      "destination": "/trust/naac/ssr/criteria-1",
+      "permanent": true,
+      "wpId": 229734
+    },
+    {
+      "source": "/stake-holders-feedback-forms",
+      "destination": "/students/feedback/stakeholders",
+      "permanent": true,
+      "wpId": 229709
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229709"
+        }
+      ],
+      "destination": "/students/feedback/stakeholders",
+      "permanent": true,
+      "wpId": 229709
+    },
+    {
+      "source": "/capacty-building-and-skills-enhancement",
+      "destination": "/trust/naac/ssr/capacity-building-and-skills-enhancement",
+      "permanent": true,
+      "wpId": 229706
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229706"
+        }
+      ],
+      "destination": "/trust/naac/ssr/capacity-building-and-skills-enhancement",
+      "permanent": true,
+      "wpId": 229706
+    },
+    {
+      "source": "/annual-report-for-the-celebration-events",
+      "destination": "/campus/events/annual-report-for-the-celebration-events",
+      "permanent": true,
+      "wpId": 229704
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229704"
+        }
+      ],
+      "destination": "/campus/events/annual-report-for-the-celebration-events",
+      "permanent": true,
+      "wpId": 229704
+    },
+    {
+      "source": "/environmental-promotional-activities-beyond-the-campus",
+      "destination": "/trust/naac/ssr/environmental-promotional-activities-beyond-the-campus",
+      "permanent": true,
+      "wpId": 229702
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229702"
+        }
+      ],
+      "destination": "/trust/naac/ssr/environmental-promotional-activities-beyond-the-campus",
+      "permanent": true,
+      "wpId": 229702
+    },
+    {
+      "source": "/disabled-friendly-campus",
+      "destination": "/campus/accessibility",
+      "permanent": true,
+      "wpId": 229699
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229699"
+        }
+      ],
+      "destination": "/campus/accessibility",
+      "permanent": true,
+      "wpId": 229699
+    },
+    {
+      "source": "/code-of-conduct",
+      "destination": "/students/code-of-conduct",
+      "permanent": true,
+      "wpId": 229697
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229697"
+        }
+      ],
+      "destination": "/students/code-of-conduct",
+      "permanent": true,
+      "wpId": 229697
+    },
+    {
+      "source": "/institutional-distinctiveness",
+      "destination": "/trust/naac/ssr/institutional-distinctiveness",
+      "permanent": true,
+      "wpId": 229694
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229694"
+        }
+      ],
+      "destination": "/trust/naac/ssr/institutional-distinctiveness",
+      "permanent": true,
+      "wpId": 229694
+    },
+    {
+      "source": "/best-practices",
+      "destination": "/trust/naac/ssr/best-practices",
+      "permanent": true,
+      "wpId": 229691
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229691"
+        }
+      ],
+      "destination": "/trust/naac/ssr/best-practices",
+      "permanent": true,
+      "wpId": 229691
+    },
+    {
+      "source": "/dvv-clarification",
+      "destination": "/trust/naac/dvv-clarification",
+      "permanent": true,
+      "wpId": 229689
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229689"
+        }
+      ],
+      "destination": "/trust/naac/dvv-clarification",
+      "permanent": true,
+      "wpId": 229689
+    },
+    {
+      "source": "/criteria-1-7",
+      "destination": "/trust/naac/ssr",
+      "permanent": true,
+      "wpId": 229687
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229687"
+        }
+      ],
+      "destination": "/trust/naac/ssr",
+      "permanent": true,
+      "wpId": 229687
+    },
+    {
+      "source": "/extended-profile",
+      "destination": "/trust/naac/ssr/extended-profile",
+      "permanent": true,
+      "wpId": 229685
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229685"
+        }
+      ],
+      "destination": "/trust/naac/ssr/extended-profile",
+      "permanent": true,
+      "wpId": 229685
+    },
+    {
+      "source": "/naac/naac",
+      "destination": "/trust/naac",
+      "permanent": true,
+      "wpId": 229683
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229683"
+        }
+      ],
+      "destination": "/trust/naac",
+      "permanent": true,
+      "wpId": 229683
+    },
+    {
+      "source": "/naac",
+      "destination": "/trust/naac",
+      "permanent": true,
+      "wpId": 229681
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229681"
+        }
+      ],
+      "destination": "/trust/naac",
+      "permanent": true,
+      "wpId": 229681
+    },
+    {
+      "source": "/nba",
+      "destination": "/trust/nba",
+      "permanent": true,
+      "wpId": 229677
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229677"
+        }
+      ],
+      "destination": "/trust/nba",
+      "permanent": true,
+      "wpId": 229677
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/newsletter",
+      "destination": "/programmes/eee/newsletter",
+      "permanent": true,
+      "wpId": 229477
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229477"
+        }
+      ],
+      "destination": "/programmes/eee/newsletter",
+      "permanent": true,
+      "wpId": 229477
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/department-newsletter-magazine",
+      "destination": "/programmes/eee/department-newsletter-magazine",
+      "permanent": true,
+      "wpId": 229471
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229471"
+        }
+      ],
+      "destination": "/programmes/eee/department-newsletter-magazine",
+      "permanent": true,
+      "wpId": 229471
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/events-fests",
+      "destination": "/programmes/eee/events-fests",
+      "permanent": true,
+      "wpId": 229461
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229461"
+        }
+      ],
+      "destination": "/programmes/eee/events-fests",
+      "permanent": true,
+      "wpId": 229461
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/product-development",
+      "destination": "/programmes/eee/product-development",
+      "permanent": true,
+      "wpId": 229458
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229458"
+        }
+      ],
+      "destination": "/programmes/eee/product-development",
+      "permanent": true,
+      "wpId": 229458
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/research-and-consultancy-mous",
+      "destination": "/programmes/eee/research-and-consultancy-mous",
+      "permanent": true,
+      "wpId": 229453
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229453"
+        }
+      ],
+      "destination": "/programmes/eee/research-and-consultancy-mous",
+      "permanent": true,
+      "wpId": 229453
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/workshops",
+      "destination": "/programmes/eee/workshops",
+      "permanent": true,
+      "wpId": 229451
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229451"
+        }
+      ],
+      "destination": "/programmes/eee/workshops",
+      "permanent": true,
+      "wpId": 229451
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/swyam-and-moocs",
+      "destination": "/programmes/eee/swyam-and-moocs",
+      "permanent": true,
+      "wpId": 229448
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229448"
+        }
+      ],
+      "destination": "/programmes/eee/swyam-and-moocs",
+      "permanent": true,
+      "wpId": 229448
+    },
+    {
+      "source": "/syllabi/mba",
+      "destination": "/students/syllabus/mba",
+      "permanent": true,
+      "wpId": 229398
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229398"
+        }
+      ],
+      "destination": "/students/syllabus/mba",
+      "permanent": true,
+      "wpId": 229398
+    },
+    {
+      "source": "/placements-cell/companies-visited",
+      "destination": "/placements/companies-visited",
+      "permanent": true,
+      "wpId": 229325
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229325"
+        }
+      ],
+      "destination": "/placements/companies-visited",
+      "permanent": true,
+      "wpId": 229325
+    },
+    {
+      "source": "/placements-cell/collaborations-mous",
+      "destination": "/placements/collaborations-mous",
+      "permanent": true,
+      "wpId": 229322
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229322"
+        }
+      ],
+      "destination": "/placements/collaborations-mous",
+      "permanent": true,
+      "wpId": 229322
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/csi-chapter",
+      "destination": "/research/professional-bodies/csi-chapter",
+      "permanent": true,
+      "wpId": 229280
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229280"
+        }
+      ],
+      "destination": "/research/professional-bodies/csi-chapter",
+      "permanent": true,
+      "wpId": 229280
+    },
+    {
+      "source": "/infrastructure/library/gallery",
+      "destination": "/campus/library/gallery",
+      "permanent": true,
+      "wpId": 229252
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229252"
+        }
+      ],
+      "destination": "/campus/library/gallery",
+      "permanent": true,
+      "wpId": 229252
+    },
+    {
+      "source": "/exam-section/exams-and-results-committee",
+      "destination": "/students/exams/exams-and-results-committee",
+      "permanent": true,
+      "wpId": 229202
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229202"
+        }
+      ],
+      "destination": "/students/exams/exams-and-results-committee",
+      "permanent": true,
+      "wpId": 229202
+    },
+    {
+      "source": "/placements-cell/career-guidance-training-placement-committee",
+      "destination": "/placements/career-guidance-training-placement-committee",
+      "permanent": true,
+      "wpId": 229197
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229197"
+        }
+      ],
+      "destination": "/placements/career-guidance-training-placement-committee",
+      "permanent": true,
+      "wpId": 229197
+    },
+    {
+      "source": "/infrastructure/library/library-committee",
+      "destination": "/campus/library/library-committee",
+      "permanent": true,
+      "wpId": 229191
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229191"
+        }
+      ],
+      "destination": "/campus/library/library-committee",
+      "permanent": true,
+      "wpId": 229191
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/sports-committee",
+      "destination": "/about/committees/sports-committee",
+      "permanent": true,
+      "wpId": 229181
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229181"
+        }
+      ],
+      "destination": "/about/committees/sports-committee",
+      "permanent": true,
+      "wpId": 229181
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee",
+      "destination": "/about/committees/cultural-and-technical-events-committee",
+      "permanent": true,
+      "wpId": 229177
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229177"
+        }
+      ],
+      "destination": "/about/committees/cultural-and-technical-events-committee",
+      "permanent": true,
+      "wpId": 229177
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/task",
+      "destination": "/research/professional-bodies/task",
+      "permanent": true,
+      "wpId": 229172
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229172"
+        }
+      ],
+      "destination": "/research/professional-bodies/task",
+      "permanent": true,
+      "wpId": 229172
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/scst-committee",
+      "destination": "/about/committees/scst-committee",
+      "permanent": true,
+      "wpId": 229169
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229169"
+        }
+      ],
+      "destination": "/about/committees/scst-committee",
+      "permanent": true,
+      "wpId": 229169
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/transport-committee",
+      "destination": "/about/committees/transport-committee",
+      "permanent": true,
+      "wpId": 229164
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229164"
+        }
+      ],
+      "destination": "/about/committees/transport-committee",
+      "permanent": true,
+      "wpId": 229164
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee",
+      "destination": "/about/committees/news-letter-and-magazine-committee",
+      "permanent": true,
+      "wpId": 229158
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229158"
+        }
+      ],
+      "destination": "/about/committees/news-letter-and-magazine-committee",
+      "permanent": true,
+      "wpId": 229158
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/canteen-advisory-committee",
+      "destination": "/about/committees/canteen-advisory-committee",
+      "permanent": true,
+      "wpId": 229154
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229154"
+        }
+      ],
+      "destination": "/about/committees/canteen-advisory-committee",
+      "permanent": true,
+      "wpId": 229154
+    },
+    {
+      "source": "/placements-cell/entrepreneur-development-cell",
+      "destination": "/placements/entrepreneur-development-cell",
+      "permanent": true,
+      "wpId": 229146
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229146"
+        }
+      ],
+      "destination": "/placements/entrepreneur-development-cell",
+      "permanent": true,
+      "wpId": 229146
+    },
+    {
+      "source": "/exam-section/coe",
+      "destination": "/students/exams/coe",
+      "permanent": true,
+      "wpId": 229136
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229136"
+        }
+      ],
+      "destination": "/students/exams/coe",
+      "permanent": true,
+      "wpId": 229136
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell/members",
+      "destination": "/trust/iqac/members",
+      "permanent": true,
+      "wpId": 229131
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229131"
+        }
+      ],
+      "destination": "/trust/iqac/members",
+      "permanent": true,
+      "wpId": 229131
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/nptel",
+      "destination": "/research/professional-bodies/nptel",
+      "permanent": true,
+      "wpId": 229124
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229124"
+        }
+      ],
+      "destination": "/research/professional-bodies/nptel",
+      "permanent": true,
+      "wpId": 229124
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/hma",
+      "destination": "/research/professional-bodies/hma",
+      "permanent": true,
+      "wpId": 229122
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229122"
+        }
+      ],
+      "destination": "/research/professional-bodies/hma",
+      "permanent": true,
+      "wpId": 229122
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/ieee",
+      "destination": "/research/professional-bodies/ieee",
+      "permanent": true,
+      "wpId": 229119
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229119"
+        }
+      ],
+      "destination": "/research/professional-bodies/ieee",
+      "permanent": true,
+      "wpId": 229119
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies/iste",
+      "destination": "/research/professional-bodies/iste",
+      "permanent": true,
+      "wpId": 229117
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229117"
+        }
+      ],
+      "destination": "/research/professional-bodies/iste",
+      "permanent": true,
+      "wpId": 229117
+    },
+    {
+      "source": "/exam-section/nominal-rolls/mba",
+      "destination": "/students/exams/nominal-rolls/mba",
+      "permanent": true,
+      "wpId": 229102
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229102"
+        }
+      ],
+      "destination": "/students/exams/nominal-rolls/mba",
+      "permanent": true,
+      "wpId": 229102
+    },
+    {
+      "source": "/exam-section/nominal-rolls/b-tech",
+      "destination": "/students/exams/nominal-rolls/b-tech",
+      "permanent": true,
+      "wpId": 229100
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229100"
+        }
+      ],
+      "destination": "/students/exams/nominal-rolls/b-tech",
+      "permanent": true,
+      "wpId": 229100
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/grievance-redressal-committee",
+      "destination": "/about/committees/grievance-redressal-committee",
+      "permanent": true,
+      "wpId": 229095
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229095"
+        }
+      ],
+      "destination": "/about/committees/grievance-redressal-committee",
+      "permanent": true,
+      "wpId": 229095
+    },
+    {
+      "source": "/departments/mechanical-engineering/innovations-in-teaching",
+      "destination": "/programmes/mechanical/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229047
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229047"
+        }
+      ],
+      "destination": "/programmes/mechanical/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229047
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/innovations-in-teaching",
+      "destination": "/programmes/mba/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229044
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229044"
+        }
+      ],
+      "destination": "/programmes/mba/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229044
+    },
+    {
+      "source": "/departments/information-technology/innovations-in-teaching",
+      "destination": "/programmes/it/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229041
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229041"
+        }
+      ],
+      "destination": "/programmes/it/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229041
+    },
+    {
+      "source": "/departments/humanities-sciences/innovations-in-teaching",
+      "destination": "/programmes/humanities-and-sciences/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229038
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229038"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229038
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/innovations-in-teaching",
+      "destination": "/programmes/ece/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229035
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229035"
+        }
+      ],
+      "destination": "/programmes/ece/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229035
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/innovations-in-teaching",
+      "destination": "/programmes/eee/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229032
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229032"
+        }
+      ],
+      "destination": "/programmes/eee/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229032
+    },
+    {
+      "source": "/departments/cse-data-science/innovations-in-teaching",
+      "destination": "/programmes/cse-data-science/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229029
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229029"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229029
+    },
+    {
+      "source": "/departments/cse-cyber-security/innovations-in-teaching",
+      "destination": "/programmes/cse-cyber-security/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229026
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229026"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229026
+    },
+    {
+      "source": "/departments/cse-aiml/innovations-in-teaching",
+      "destination": "/programmes/cse-aiml/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229023
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229023"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229023
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/innovations-in-teaching",
+      "destination": "/programmes/cse/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229020
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229020"
+        }
+      ],
+      "destination": "/programmes/cse/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229020
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/innovations-in-teaching-2",
+      "destination": "/programmes/cse/innovations-in-teaching-2",
+      "permanent": true,
+      "wpId": 229017
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229017"
+        }
+      ],
+      "destination": "/programmes/cse/innovations-in-teaching-2",
+      "permanent": true,
+      "wpId": 229017
+    },
+    {
+      "source": "/departments/civil-engineering/innovations-in-teaching",
+      "destination": "/programmes/civil/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229014
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229014"
+        }
+      ],
+      "destination": "/programmes/civil/innovations-in-teaching",
+      "permanent": true,
+      "wpId": 229014
+    },
+    {
+      "source": "/exam-section/nominal-rolls",
+      "destination": "/students/exams/nominal-rolls",
+      "permanent": true,
+      "wpId": 229010
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "229010"
+        }
+      ],
+      "destination": "/students/exams/nominal-rolls",
+      "permanent": true,
+      "wpId": 229010
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/all-committees",
+      "destination": "/about/committees",
+      "permanent": true,
+      "wpId": 228946
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228946"
+        }
+      ],
+      "destination": "/about/committees",
+      "permanent": true,
+      "wpId": 228946
+    },
+    {
+      "source": "/gallery/techsphere-2k23",
+      "destination": "/campus/gallery/techsphere-2k23",
+      "permanent": true,
+      "wpId": 228829
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228829"
+        }
+      ],
+      "destination": "/campus/gallery/techsphere-2k23",
+      "permanent": true,
+      "wpId": 228829
+    },
+    {
+      "source": "/gallery/task-ama-2023",
+      "destination": "/campus/gallery/task-ama-2023",
+      "permanent": true,
+      "wpId": 228819
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228819"
+        }
+      ],
+      "destination": "/campus/gallery/task-ama-2023",
+      "permanent": true,
+      "wpId": 228819
+    },
+    {
+      "source": "/science-day-2023",
+      "destination": "/campus/events/science-day-2023",
+      "permanent": true,
+      "wpId": 228808
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228808"
+        }
+      ],
+      "destination": "/campus/events/science-day-2023",
+      "permanent": true,
+      "wpId": 228808
+    },
+    {
+      "source": "/gallery/medical-cell",
+      "destination": "/campus/gallery/medical-cell",
+      "permanent": true,
+      "wpId": 228796
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228796"
+        }
+      ],
+      "destination": "/campus/gallery/medical-cell",
+      "permanent": true,
+      "wpId": 228796
+    },
+    {
+      "source": "/gallery/iqac",
+      "destination": "/campus/gallery/iqac",
+      "permanent": true,
+      "wpId": 228779
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228779"
+        }
+      ],
+      "destination": "/campus/gallery/iqac",
+      "permanent": true,
+      "wpId": 228779
+    },
+    {
+      "source": "/gallery/independence-day-2023",
+      "destination": "/campus/gallery/independence-day-2023",
+      "permanent": true,
+      "wpId": 228714
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228714"
+        }
+      ],
+      "destination": "/campus/gallery/independence-day-2023",
+      "permanent": true,
+      "wpId": 228714
+    },
+    {
+      "source": "/arena-2k23",
+      "destination": "/campus/events/arena-2k23",
+      "permanent": true,
+      "wpId": 228700
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228700"
+        }
+      ],
+      "destination": "/campus/events/arena-2k23",
+      "permanent": true,
+      "wpId": 228700
+    },
+    {
+      "source": "/gallery/womens-day-2023",
+      "destination": "/campus/gallery/womens-day-2023",
+      "permanent": true,
+      "wpId": 228669
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228669"
+        }
+      ],
+      "destination": "/campus/gallery/womens-day-2023",
+      "permanent": true,
+      "wpId": 228669
+    },
+    {
+      "source": "/gallery/graduation-day",
+      "destination": "/campus/gallery/graduation-day",
+      "permanent": true,
+      "wpId": 228553
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228553"
+        }
+      ],
+      "destination": "/campus/gallery/graduation-day",
+      "permanent": true,
+      "wpId": 228553
+    },
+    {
+      "source": "/facilities/ncc",
+      "destination": "/campus/ncc",
+      "permanent": true,
+      "wpId": 228517
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228517"
+        }
+      ],
+      "destination": "/campus/ncc",
+      "permanent": true,
+      "wpId": 228517
+    },
+    {
+      "source": "/facilities/nss",
+      "destination": "/campus/nss",
+      "permanent": true,
+      "wpId": 228516
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228516"
+        }
+      ],
+      "destination": "/campus/nss",
+      "permanent": true,
+      "wpId": 228516
+    },
+    {
+      "source": "/syllabi/mechanical-syllabus",
+      "destination": "/students/syllabus/mechanical-syllabus",
+      "permanent": true,
+      "wpId": 228461
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228461"
+        }
+      ],
+      "destination": "/students/syllabus/mechanical-syllabus",
+      "permanent": true,
+      "wpId": 228461
+    },
+    {
+      "source": "/syllabi/civil-syllabus",
+      "destination": "/students/syllabus/civil-syllabus",
+      "permanent": true,
+      "wpId": 228459
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228459"
+        }
+      ],
+      "destination": "/students/syllabus/civil-syllabus",
+      "permanent": true,
+      "wpId": 228459
+    },
+    {
+      "source": "/syllabi/eee-syllabus",
+      "destination": "/students/syllabus/eee-syllabus",
+      "permanent": true,
+      "wpId": 228457
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228457"
+        }
+      ],
+      "destination": "/students/syllabus/eee-syllabus",
+      "permanent": true,
+      "wpId": 228457
+    },
+    {
+      "source": "/syllabi/ece-syllabus",
+      "destination": "/students/syllabus/ece-syllabus",
+      "permanent": true,
+      "wpId": 228455
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228455"
+        }
+      ],
+      "destination": "/students/syllabus/ece-syllabus",
+      "permanent": true,
+      "wpId": 228455
+    },
+    {
+      "source": "/syllabi/it-syllabus",
+      "destination": "/students/syllabus/it-syllabus",
+      "permanent": true,
+      "wpId": 228453
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228453"
+        }
+      ],
+      "destination": "/students/syllabus/it-syllabus",
+      "permanent": true,
+      "wpId": 228453
+    },
+    {
+      "source": "/syllabi/cso-syllabus",
+      "destination": "/students/syllabus/cso-syllabus",
+      "permanent": true,
+      "wpId": 228447
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228447"
+        }
+      ],
+      "destination": "/students/syllabus/cso-syllabus",
+      "permanent": true,
+      "wpId": 228447
+    },
+    {
+      "source": "/syllabi/cse-cyber-security",
+      "destination": "/students/syllabus/cse-cyber-security",
+      "permanent": true,
+      "wpId": 228444
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228444"
+        }
+      ],
+      "destination": "/students/syllabus/cse-cyber-security",
+      "permanent": true,
+      "wpId": 228444
+    },
+    {
+      "source": "/syllabi/cse-ds",
+      "destination": "/students/syllabus/cse-ds",
+      "permanent": true,
+      "wpId": 228439
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228439"
+        }
+      ],
+      "destination": "/students/syllabus/cse-ds",
+      "permanent": true,
+      "wpId": 228439
+    },
+    {
+      "source": "/syllabi/cse-aiml",
+      "destination": "/students/syllabus/cse-aiml",
+      "permanent": true,
+      "wpId": 228436
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228436"
+        }
+      ],
+      "destination": "/students/syllabus/cse-aiml",
+      "permanent": true,
+      "wpId": 228436
+    },
+    {
+      "source": "/syllabi/cse",
+      "destination": "/students/syllabus/cse",
+      "permanent": true,
+      "wpId": 228428
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228428"
+        }
+      ],
+      "destination": "/students/syllabus/cse",
+      "permanent": true,
+      "wpId": 228428
+    },
+    {
+      "source": "/syllabi",
+      "destination": "/students/syllabus",
+      "permanent": true,
+      "wpId": 228429
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228429"
+        }
+      ],
+      "destination": "/students/syllabus",
+      "permanent": true,
+      "wpId": 228429
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228392"
+        }
+      ],
+      "destination": "/admissions",
+      "permanent": true,
+      "wpId": 228392
+    },
+    {
+      "source": "/institutional-bodies-committees",
+      "destination": "/research/professional-bodies",
+      "permanent": true,
+      "wpId": 228241
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228241"
+        }
+      ],
+      "destination": "/research/professional-bodies",
+      "permanent": true,
+      "wpId": 228241
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees",
+      "destination": "/about/committees",
+      "permanent": true,
+      "wpId": 228237
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228237"
+        }
+      ],
+      "destination": "/about/committees",
+      "permanent": true,
+      "wpId": 228237
+    },
+    {
+      "source": "/institutional-bodies-committees/professional-bodies",
+      "destination": "/research/professional-bodies",
+      "permanent": true,
+      "wpId": 228234
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228234"
+        }
+      ],
+      "destination": "/research/professional-bodies",
+      "permanent": true,
+      "wpId": 228234
+    },
+    {
+      "source": "/research-development-cell",
+      "destination": "/research/rd-cell",
+      "permanent": true,
+      "wpId": 228229
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228229"
+        }
+      ],
+      "destination": "/research/rd-cell",
+      "permanent": true,
+      "wpId": 228229
+    },
+    {
+      "source": "/placement-cell",
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 228197
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228197"
+        }
+      ],
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 228197
+    },
+    {
+      "source": "/alumni/alumni-registration-survey",
+      "destination": "/students/alumni/alumni-registration-survey",
+      "permanent": true,
+      "wpId": 228179
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228179"
+        }
+      ],
+      "destination": "/students/alumni/alumni-registration-survey",
+      "permanent": true,
+      "wpId": 228179
+    },
+    {
+      "source": "/alumni/alumni-minutes",
+      "destination": "/students/alumni/alumni-minutes",
+      "permanent": true,
+      "wpId": 228177
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228177"
+        }
+      ],
+      "destination": "/students/alumni/alumni-minutes",
+      "permanent": true,
+      "wpId": 228177
+    },
+    {
+      "source": "/alumni/alumni-activities",
+      "destination": "/students/alumni/alumni-activities",
+      "permanent": true,
+      "wpId": 228174
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228174"
+        }
+      ],
+      "destination": "/students/alumni/alumni-activities",
+      "permanent": true,
+      "wpId": 228174
+    },
+    {
+      "source": "/alumni/annual-alumni-meets",
+      "destination": "/students/alumni/annual-alumni-meets",
+      "permanent": true,
+      "wpId": 228172
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228172"
+        }
+      ],
+      "destination": "/students/alumni/annual-alumni-meets",
+      "permanent": true,
+      "wpId": 228172
+    },
+    {
+      "source": "/alumni/alumni-association-members",
+      "destination": "/students/alumni/alumni-association-members",
+      "permanent": true,
+      "wpId": 228170
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228170"
+        }
+      ],
+      "destination": "/students/alumni/alumni-association-members",
+      "permanent": true,
+      "wpId": 228170
+    },
+    {
+      "source": "/alumni/alumni-aims-and-objectives",
+      "destination": "/students/alumni/alumni-aims-and-objectives",
+      "permanent": true,
+      "wpId": 228167
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228167"
+        }
+      ],
+      "destination": "/students/alumni/alumni-aims-and-objectives",
+      "permanent": true,
+      "wpId": 228167
+    },
+    {
+      "source": "/placement-cell/student-trainings",
+      "destination": "/placements/training",
+      "permanent": true,
+      "wpId": 228158
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228158"
+        }
+      ],
+      "destination": "/placements/training",
+      "permanent": true,
+      "wpId": 228158
+    },
+    {
+      "source": "/alumni/about-alumni-association-2",
+      "destination": "/students/alumni/about-alumni-association-2",
+      "permanent": true,
+      "wpId": 228139
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228139"
+        }
+      ],
+      "destination": "/students/alumni/about-alumni-association-2",
+      "permanent": true,
+      "wpId": 228139
+    },
+    {
+      "source": "/alumni/about-alumni-association",
+      "destination": "/students/alumni/about-alumni-association",
+      "permanent": true,
+      "wpId": 228135
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228135"
+        }
+      ],
+      "destination": "/students/alumni/about-alumni-association",
+      "permanent": true,
+      "wpId": 228135
+    },
+    {
+      "source": "/exam-section/previous-question-papers",
+      "destination": "/students/exams/previous-question-papers",
+      "permanent": true,
+      "wpId": 228069
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228069"
+        }
+      ],
+      "destination": "/students/exams/previous-question-papers",
+      "permanent": true,
+      "wpId": 228069
+    },
+    {
+      "source": "/exam-section/consolidated-internal-marks",
+      "destination": "/students/exams/consolidated-internal-marks",
+      "permanent": true,
+      "wpId": 228067
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228067"
+        }
+      ],
+      "destination": "/students/exams/consolidated-internal-marks",
+      "permanent": true,
+      "wpId": 228067
+    },
+    {
+      "source": "/exam-section/exam-applications",
+      "destination": "/students/exams/exam-applications",
+      "permanent": true,
+      "wpId": 228064
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228064"
+        }
+      ],
+      "destination": "/students/exams/exam-applications",
+      "permanent": true,
+      "wpId": 228064
+    },
+    {
+      "source": "/exam-section/syllabus",
+      "destination": "/students/exams/syllabus",
+      "permanent": true,
+      "wpId": 228062
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228062"
+        }
+      ],
+      "destination": "/students/exams/syllabus",
+      "permanent": true,
+      "wpId": 228062
+    },
+    {
+      "source": "/exam-section/exam-results",
+      "destination": "/students/exams/exam-results",
+      "permanent": true,
+      "wpId": 228060
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228060"
+        }
+      ],
+      "destination": "/students/exams/exam-results",
+      "permanent": true,
+      "wpId": 228060
+    },
+    {
+      "source": "/exam-section/exam-schedules",
+      "destination": "/students/exams/exam-schedules",
+      "permanent": true,
+      "wpId": 228055
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228055"
+        }
+      ],
+      "destination": "/students/exams/exam-schedules",
+      "permanent": true,
+      "wpId": 228055
+    },
+    {
+      "source": "/exam-section/notifications",
+      "destination": "/students/exams/notifications",
+      "permanent": true,
+      "wpId": 228053
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228053"
+        }
+      ],
+      "destination": "/students/exams/notifications",
+      "permanent": true,
+      "wpId": 228053
+    },
+    {
+      "source": "/exam-section/academic-calendar",
+      "destination": "/students/exams/academic-calendar",
+      "permanent": true,
+      "wpId": 228049
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "228049"
+        }
+      ],
+      "destination": "/students/exams/academic-calendar",
+      "permanent": true,
+      "wpId": 228049
+    },
+    {
+      "source": "/quick-links/feedback-2",
+      "destination": "/students/feedback",
+      "permanent": true,
+      "wpId": 227923
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227923"
+        }
+      ],
+      "destination": "/students/feedback",
+      "permanent": true,
+      "wpId": 227923
+    },
+    {
+      "source": "/quick-links/service-rules",
+      "destination": "/trust/service-rules",
+      "permanent": true,
+      "wpId": 227898
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227898"
+        }
+      ],
+      "destination": "/trust/service-rules",
+      "permanent": true,
+      "wpId": 227898
+    },
+    {
+      "source": "/quick-links/aicte-approvals",
+      "destination": "/trust/aicte-approvals",
+      "permanent": true,
+      "wpId": 227891
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227891"
+        }
+      ],
+      "destination": "/trust/aicte-approvals",
+      "permanent": true,
+      "wpId": 227891
+    },
+    {
+      "source": "/quick-links/under-section-2f-12b-of-the-ugc-act-1956",
+      "destination": "/trust/ugc-2f-12b",
+      "permanent": true,
+      "wpId": 227888
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227888"
+        }
+      ],
+      "destination": "/trust/ugc-2f-12b",
+      "permanent": true,
+      "wpId": 227888
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/rti-committee",
+      "destination": "/about/committees/rti-committee",
+      "permanent": true,
+      "wpId": 227840
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227840"
+        }
+      ],
+      "destination": "/about/committees/rti-committee",
+      "permanent": true,
+      "wpId": 227840
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee",
+      "destination": "/about/committees/icc-internal-complaint-committee",
+      "permanent": true,
+      "wpId": 227834
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227834"
+        }
+      ],
+      "destination": "/about/committees/icc-internal-complaint-committee",
+      "permanent": true,
+      "wpId": 227834
+    },
+    {
+      "source": "/academics/iqac-internal-quality-assessment-cell",
+      "destination": "/trust/iqac",
+      "permanent": true,
+      "wpId": 227831
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227831"
+        }
+      ],
+      "destination": "/trust/iqac",
+      "permanent": true,
+      "wpId": 227831
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/academic-planning-committee",
+      "destination": "/about/committees/academic-planning-committee",
+      "permanent": true,
+      "wpId": 227810
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227810"
+        }
+      ],
+      "destination": "/about/committees/academic-planning-committee",
+      "permanent": true,
+      "wpId": 227810
+    },
+    {
+      "source": "/service-rules",
+      "destination": "/trust/service-rules",
+      "permanent": true,
+      "wpId": 227800
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227800"
+        }
+      ],
+      "destination": "/trust/service-rules",
+      "permanent": true,
+      "wpId": 227800
+    },
+    {
+      "source": "/audit-statement",
+      "destination": "/trust/audit-statements",
+      "permanent": true,
+      "wpId": 227797
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227797"
+        }
+      ],
+      "destination": "/trust/audit-statements",
+      "permanent": true,
+      "wpId": 227797
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/women-protection-cell",
+      "destination": "/about/committees/women-protection-cell",
+      "permanent": true,
+      "wpId": 227792
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227792"
+        }
+      ],
+      "destination": "/about/committees/women-protection-cell",
+      "permanent": true,
+      "wpId": 227792
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/finance-committee",
+      "destination": "/about/committees/finance-committee",
+      "permanent": true,
+      "wpId": 227788
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227788"
+        }
+      ],
+      "destination": "/about/committees/finance-committee",
+      "permanent": true,
+      "wpId": 227788
+    },
+    {
+      "source": "/departments/mechanical-engineering/faculty-profiles",
+      "destination": "/programmes/mechanical/faculty-profiles",
+      "permanent": true,
+      "wpId": 227417
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227417"
+        }
+      ],
+      "destination": "/programmes/mechanical/faculty-profiles",
+      "permanent": true,
+      "wpId": 227417
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/faculty-profiles",
+      "destination": "/programmes/mba/faculty-profiles",
+      "permanent": true,
+      "wpId": 227414
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227414"
+        }
+      ],
+      "destination": "/programmes/mba/faculty-profiles",
+      "permanent": true,
+      "wpId": 227414
+    },
+    {
+      "source": "/departments/information-technology/faculty-profiles",
+      "destination": "/programmes/it/faculty-profiles",
+      "permanent": true,
+      "wpId": 227411
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227411"
+        }
+      ],
+      "destination": "/programmes/it/faculty-profiles",
+      "permanent": true,
+      "wpId": 227411
+    },
+    {
+      "source": "/departments/humanities-sciences/faculty-profiles",
+      "destination": "/programmes/humanities-and-sciences/faculty-profiles",
+      "permanent": true,
+      "wpId": 227409
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227409"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/faculty-profiles",
+      "permanent": true,
+      "wpId": 227409
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/faculty-profiles",
+      "destination": "/programmes/ece/faculty-profiles",
+      "permanent": true,
+      "wpId": 227407
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227407"
+        }
+      ],
+      "destination": "/programmes/ece/faculty-profiles",
+      "permanent": true,
+      "wpId": 227407
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/faculty-profiles",
+      "destination": "/programmes/eee/faculty-profiles",
+      "permanent": true,
+      "wpId": 227405
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227405"
+        }
+      ],
+      "destination": "/programmes/eee/faculty-profiles",
+      "permanent": true,
+      "wpId": 227405
+    },
+    {
+      "source": "/departments/cse-data-science/faculty-profiles",
+      "destination": "/programmes/cse-data-science/faculty-profiles",
+      "permanent": true,
+      "wpId": 227403
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227403"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/faculty-profiles",
+      "permanent": true,
+      "wpId": 227403
+    },
+    {
+      "source": "/departments/cse-cyber-security/faculty-profiles",
+      "destination": "/programmes/cse-cyber-security/faculty-profiles",
+      "permanent": true,
+      "wpId": 227401
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227401"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/faculty-profiles",
+      "permanent": true,
+      "wpId": 227401
+    },
+    {
+      "source": "/departments/cse-aiml/faculty-profiles",
+      "destination": "/programmes/cse-aiml/faculty-profiles",
+      "permanent": true,
+      "wpId": 227399
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227399"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/faculty-profiles",
+      "permanent": true,
+      "wpId": 227399
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/faculty-profiles",
+      "destination": "/programmes/cse/faculty-profiles",
+      "permanent": true,
+      "wpId": 227397
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227397"
+        }
+      ],
+      "destination": "/programmes/cse/faculty-profiles",
+      "permanent": true,
+      "wpId": 227397
+    },
+    {
+      "source": "/departments/cse-iot/faculty-profiles",
+      "destination": "/programmes/cse-iot/faculty-profiles",
+      "permanent": true,
+      "wpId": 227395
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227395"
+        }
+      ],
+      "destination": "/programmes/cse-iot/faculty-profiles",
+      "permanent": true,
+      "wpId": 227395
+    },
+    {
+      "source": "/departments/civil-engineering/faculty-profiles",
+      "destination": "/programmes/civil/faculty-profiles",
+      "permanent": true,
+      "wpId": 227390
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227390"
+        }
+      ],
+      "destination": "/programmes/civil/faculty-profiles",
+      "permanent": true,
+      "wpId": 227390
+    },
+    {
+      "source": "/admissions2023",
+      "destination": "/admissions",
+      "permanent": true,
+      "wpId": 227189
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227189"
+        }
+      ],
+      "destination": "/admissions",
+      "permanent": true,
+      "wpId": 227189
+    },
+    {
+      "source": "/infrastructure/medical-centre",
+      "destination": "/campus/medical-centre",
+      "permanent": true,
+      "wpId": 227145
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227145"
+        }
+      ],
+      "destination": "/campus/medical-centre",
+      "permanent": true,
+      "wpId": 227145
+    },
+    {
+      "source": "/gallery/annual",
+      "destination": "/campus/gallery/annual",
+      "permanent": true,
+      "wpId": 227111
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227111"
+        }
+      ],
+      "destination": "/campus/gallery/annual",
+      "permanent": true,
+      "wpId": 227111
+    },
+    {
+      "source": "/alumni",
+      "destination": "/students/alumni",
+      "permanent": true,
+      "wpId": 227105
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "227105"
+        }
+      ],
+      "destination": "/students/alumni",
+      "permanent": true,
+      "wpId": 227105
+    },
+    {
+      "source": "/about-college/director-finance-accounts",
+      "destination": "/about/leadership/director-finance-and-accounts",
+      "permanent": true,
+      "wpId": 226979
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226979"
+        }
+      ],
+      "destination": "/about/leadership/director-finance-and-accounts",
+      "permanent": true,
+      "wpId": 226979
+    },
+    {
+      "source": "/about-college/director-training-and-placements",
+      "destination": "/about/leadership/director-training-and-placements",
+      "permanent": true,
+      "wpId": 226977
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226977"
+        }
+      ],
+      "destination": "/about/leadership/director-training-and-placements",
+      "permanent": true,
+      "wpId": 226977
+    },
+    {
+      "source": "/careers-mrem",
+      "destination": "/about/careers",
+      "permanent": true,
+      "wpId": 226662
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226662"
+        }
+      ],
+      "destination": "/about/careers",
+      "permanent": true,
+      "wpId": 226662
+    },
+    {
+      "source": "/downloads",
+      "destination": "/students/downloads",
+      "permanent": true,
+      "wpId": 226616
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226616"
+        }
+      ],
+      "destination": "/students/downloads",
+      "permanent": true,
+      "wpId": 226616
+    },
+    {
+      "source": "/placements",
+      "destination": "/placements/records",
+      "permanent": true,
+      "wpId": 226529
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226529"
+        }
+      ],
+      "destination": "/placements/records",
+      "permanent": true,
+      "wpId": 226529
+    },
+    {
+      "source": "/placements-cell/students-placed",
+      "destination": "/placements/students-placed",
+      "permanent": true,
+      "wpId": 226473
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226473"
+        }
+      ],
+      "destination": "/placements/students-placed",
+      "permanent": true,
+      "wpId": 226473
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/iiic",
+      "destination": "/about/committees/iiic",
+      "permanent": true,
+      "wpId": 226471
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226471"
+        }
+      ],
+      "destination": "/about/committees/iiic",
+      "permanent": true,
+      "wpId": 226471
+    },
+    {
+      "source": "/placements/alumni",
+      "destination": "/placements/records/alumni",
+      "permanent": true,
+      "wpId": 226469
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226469"
+        }
+      ],
+      "destination": "/placements/records/alumni",
+      "permanent": true,
+      "wpId": 226469
+    },
+    {
+      "source": "/placements-cell/career-guidance",
+      "destination": "/placements/career-guidance",
+      "permanent": true,
+      "wpId": 226467
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226467"
+        }
+      ],
+      "destination": "/placements/career-guidance",
+      "permanent": true,
+      "wpId": 226467
+    },
+    {
+      "source": "/placements-cell/assessments",
+      "destination": "/placements/assessments",
+      "permanent": true,
+      "wpId": 226465
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226465"
+        }
+      ],
+      "destination": "/placements/assessments",
+      "permanent": true,
+      "wpId": 226465
+    },
+    {
+      "source": "/placements-cell/student-training",
+      "destination": "/placements/student-training",
+      "permanent": true,
+      "wpId": 226463
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226463"
+        }
+      ],
+      "destination": "/placements/student-training",
+      "permanent": true,
+      "wpId": 226463
+    },
+    {
+      "source": "/placements-cell/placement-cell-intro",
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 226461
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226461"
+        }
+      ],
+      "destination": "/placements",
+      "permanent": true,
+      "wpId": 226461
+    },
+    {
+      "source": "/quick-links",
+      "destination": "/trust",
+      "permanent": true,
+      "wpId": 226221
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226221"
+        }
+      ],
+      "destination": "/trust",
+      "permanent": true,
+      "wpId": 226221
+    },
+    {
+      "source": "/quick-links/feedback",
+      "destination": "/students/feedback",
+      "permanent": true,
+      "wpId": 226211
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226211"
+        }
+      ],
+      "destination": "/students/feedback",
+      "permanent": true,
+      "wpId": 226211
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/achievements",
+      "destination": "/programmes/mba/achievements",
+      "permanent": true,
+      "wpId": 226136
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226136"
+        }
+      ],
+      "destination": "/programmes/mba/achievements",
+      "permanent": true,
+      "wpId": 226136
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/class-coordinators",
+      "destination": "/programmes/mba/class-coordinators",
+      "permanent": true,
+      "wpId": 226134
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226134"
+        }
+      ],
+      "destination": "/programmes/mba/class-coordinators",
+      "permanent": true,
+      "wpId": 226134
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/laboratories",
+      "destination": "/programmes/mba/laboratories",
+      "permanent": true,
+      "wpId": 226132
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226132"
+        }
+      ],
+      "destination": "/programmes/mba/laboratories",
+      "permanent": true,
+      "wpId": 226132
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/peos-pos-psos",
+      "destination": "/programmes/mba/peos-pos-psos",
+      "permanent": true,
+      "wpId": 226130
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226130"
+        }
+      ],
+      "destination": "/programmes/mba/peos-pos-psos",
+      "permanent": true,
+      "wpId": 226130
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/vision-mission",
+      "destination": "/programmes/mba/vision-mission",
+      "permanent": true,
+      "wpId": 226128
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226128"
+        }
+      ],
+      "destination": "/programmes/mba/vision-mission",
+      "permanent": true,
+      "wpId": 226128
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/head-of-the-department",
+      "destination": "/programmes/mba/head-of-the-department",
+      "permanent": true,
+      "wpId": 226126
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226126"
+        }
+      ],
+      "destination": "/programmes/mba/head-of-the-department",
+      "permanent": true,
+      "wpId": 226126
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba/about-department",
+      "destination": "/programmes/mba/about-department",
+      "permanent": true,
+      "wpId": 226048
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226048"
+        }
+      ],
+      "destination": "/programmes/mba/about-department",
+      "permanent": true,
+      "wpId": 226048
+    },
+    {
+      "source": "/departments/humanities-sciences/achievements",
+      "destination": "/programmes/humanities-and-sciences/achievements",
+      "permanent": true,
+      "wpId": 226068
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226068"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/achievements",
+      "permanent": true,
+      "wpId": 226068
+    },
+    {
+      "source": "/departments/humanities-sciences/class-coordinators",
+      "destination": "/programmes/humanities-and-sciences/class-coordinators",
+      "permanent": true,
+      "wpId": 226066
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226066"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/class-coordinators",
+      "permanent": true,
+      "wpId": 226066
+    },
+    {
+      "source": "/departments/humanities-sciences/laboratories",
+      "destination": "/programmes/humanities-and-sciences/laboratories",
+      "permanent": true,
+      "wpId": 226064
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226064"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/laboratories",
+      "permanent": true,
+      "wpId": 226064
+    },
+    {
+      "source": "/departments/humanities-sciences/peos-pos-psos",
+      "destination": "/programmes/humanities-and-sciences/peos-pos-psos",
+      "permanent": true,
+      "wpId": 226062
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226062"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/peos-pos-psos",
+      "permanent": true,
+      "wpId": 226062
+    },
+    {
+      "source": "/departments/humanities-sciences/vision-mission",
+      "destination": "/programmes/humanities-and-sciences/vision-mission",
+      "permanent": true,
+      "wpId": 226060
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226060"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/vision-mission",
+      "permanent": true,
+      "wpId": 226060
+    },
+    {
+      "source": "/departments/humanities-sciences/head-of-the-department",
+      "destination": "/programmes/humanities-and-sciences/head-of-the-department",
+      "permanent": true,
+      "wpId": 226058
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226058"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/head-of-the-department",
+      "permanent": true,
+      "wpId": 226058
+    },
+    {
+      "source": "/departments/humanities-sciences/about-department",
+      "destination": "/programmes/humanities-and-sciences/about-department",
+      "permanent": true,
+      "wpId": 226056
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "226056"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences/about-department",
+      "permanent": true,
+      "wpId": 226056
+    },
+    {
+      "source": "/departments/humanities-sciences",
+      "destination": "/programmes/humanities-and-sciences",
+      "permanent": true,
+      "wpId": 225959
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225959"
+        }
+      ],
+      "destination": "/programmes/humanities-and-sciences",
+      "permanent": true,
+      "wpId": 225959
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/trust/privacy",
+      "permanent": true,
+      "wpId": 225913
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225913"
+        }
+      ],
+      "destination": "/trust/privacy",
+      "permanent": true,
+      "wpId": 225913
+    },
+    {
+      "source": "/departments/mechanical-engineering/achievements",
+      "destination": "/programmes/mechanical/achievements",
+      "permanent": true,
+      "wpId": 225897
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225897"
+        }
+      ],
+      "destination": "/programmes/mechanical/achievements",
+      "permanent": true,
+      "wpId": 225897
+    },
+    {
+      "source": "/departments/mechanical-engineering/class-coordinators",
+      "destination": "/programmes/mechanical/class-coordinators",
+      "permanent": true,
+      "wpId": 225895
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225895"
+        }
+      ],
+      "destination": "/programmes/mechanical/class-coordinators",
+      "permanent": true,
+      "wpId": 225895
+    },
+    {
+      "source": "/departments/mechanical-engineering/laboratories",
+      "destination": "/programmes/mechanical/laboratories",
+      "permanent": true,
+      "wpId": 225893
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225893"
+        }
+      ],
+      "destination": "/programmes/mechanical/laboratories",
+      "permanent": true,
+      "wpId": 225893
+    },
+    {
+      "source": "/departments/mechanical-engineering/peos-pos-psos",
+      "destination": "/programmes/mechanical/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225891
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225891"
+        }
+      ],
+      "destination": "/programmes/mechanical/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225891
+    },
+    {
+      "source": "/departments/mechanical-engineering/vision-mission",
+      "destination": "/programmes/mechanical/vision-mission",
+      "permanent": true,
+      "wpId": 225889
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225889"
+        }
+      ],
+      "destination": "/programmes/mechanical/vision-mission",
+      "permanent": true,
+      "wpId": 225889
+    },
+    {
+      "source": "/departments/mechanical-engineering/head-of-the-department",
+      "destination": "/programmes/mechanical/head-of-the-department",
+      "permanent": true,
+      "wpId": 225887
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225887"
+        }
+      ],
+      "destination": "/programmes/mechanical/head-of-the-department",
+      "permanent": true,
+      "wpId": 225887
+    },
+    {
+      "source": "/departments/mechanical-engineering/about-department",
+      "destination": "/programmes/mechanical/about-department",
+      "permanent": true,
+      "wpId": 225885
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225885"
+        }
+      ],
+      "destination": "/programmes/mechanical/about-department",
+      "permanent": true,
+      "wpId": 225885
+    },
+    {
+      "source": "/departments/civil-engineering/achievements",
+      "destination": "/programmes/civil/achievements",
+      "permanent": true,
+      "wpId": 225663
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225663"
+        }
+      ],
+      "destination": "/programmes/civil/achievements",
+      "permanent": true,
+      "wpId": 225663
+    },
+    {
+      "source": "/departments/civil-engineering/class-coordinators",
+      "destination": "/programmes/civil/class-coordinators",
+      "permanent": true,
+      "wpId": 225661
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225661"
+        }
+      ],
+      "destination": "/programmes/civil/class-coordinators",
+      "permanent": true,
+      "wpId": 225661
+    },
+    {
+      "source": "/departments/civil-engineering/laboratories",
+      "destination": "/programmes/civil/laboratories",
+      "permanent": true,
+      "wpId": 225659
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225659"
+        }
+      ],
+      "destination": "/programmes/civil/laboratories",
+      "permanent": true,
+      "wpId": 225659
+    },
+    {
+      "source": "/departments/civil-engineering/peos-pos-psos",
+      "destination": "/programmes/civil/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225657
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225657"
+        }
+      ],
+      "destination": "/programmes/civil/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225657
+    },
+    {
+      "source": "/departments/civil-engineering/vision-mission",
+      "destination": "/programmes/civil/vision-mission",
+      "permanent": true,
+      "wpId": 225655
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225655"
+        }
+      ],
+      "destination": "/programmes/civil/vision-mission",
+      "permanent": true,
+      "wpId": 225655
+    },
+    {
+      "source": "/departments/civil-engineering/head-of-the-department",
+      "destination": "/programmes/civil/head-of-the-department",
+      "permanent": true,
+      "wpId": 225653
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225653"
+        }
+      ],
+      "destination": "/programmes/civil/head-of-the-department",
+      "permanent": true,
+      "wpId": 225653
+    },
+    {
+      "source": "/departments/civil-engineering/about-department",
+      "destination": "/programmes/civil/about-department",
+      "permanent": true,
+      "wpId": 225651
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225651"
+        }
+      ],
+      "destination": "/programmes/civil/about-department",
+      "permanent": true,
+      "wpId": 225651
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/achievements",
+      "destination": "/programmes/eee/achievements",
+      "permanent": true,
+      "wpId": 225642
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225642"
+        }
+      ],
+      "destination": "/programmes/eee/achievements",
+      "permanent": true,
+      "wpId": 225642
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/class-coordinators",
+      "destination": "/programmes/eee/class-coordinators",
+      "permanent": true,
+      "wpId": 225640
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225640"
+        }
+      ],
+      "destination": "/programmes/eee/class-coordinators",
+      "permanent": true,
+      "wpId": 225640
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/laboratories",
+      "destination": "/programmes/eee/laboratories",
+      "permanent": true,
+      "wpId": 225638
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225638"
+        }
+      ],
+      "destination": "/programmes/eee/laboratories",
+      "permanent": true,
+      "wpId": 225638
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/peos-pos-psos",
+      "destination": "/programmes/eee/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225636
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225636"
+        }
+      ],
+      "destination": "/programmes/eee/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225636
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/vision-mission",
+      "destination": "/programmes/eee/vision-mission",
+      "permanent": true,
+      "wpId": 225634
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225634"
+        }
+      ],
+      "destination": "/programmes/eee/vision-mission",
+      "permanent": true,
+      "wpId": 225634
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/head-of-the-department",
+      "destination": "/programmes/eee/head-of-the-department",
+      "permanent": true,
+      "wpId": 225632
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225632"
+        }
+      ],
+      "destination": "/programmes/eee/head-of-the-department",
+      "permanent": true,
+      "wpId": 225632
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering/about-department",
+      "destination": "/programmes/eee/about-department",
+      "permanent": true,
+      "wpId": 225630
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225630"
+        }
+      ],
+      "destination": "/programmes/eee/about-department",
+      "permanent": true,
+      "wpId": 225630
+    },
+    {
+      "source": "/departments/information-technology/achievements",
+      "destination": "/programmes/it/achievements",
+      "permanent": true,
+      "wpId": 225621
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225621"
+        }
+      ],
+      "destination": "/programmes/it/achievements",
+      "permanent": true,
+      "wpId": 225621
+    },
+    {
+      "source": "/departments/information-technology/class-coordinators",
+      "destination": "/programmes/it/class-coordinators",
+      "permanent": true,
+      "wpId": 225619
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225619"
+        }
+      ],
+      "destination": "/programmes/it/class-coordinators",
+      "permanent": true,
+      "wpId": 225619
+    },
+    {
+      "source": "/departments/information-technology/laboratories",
+      "destination": "/programmes/it/laboratories",
+      "permanent": true,
+      "wpId": 225617
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225617"
+        }
+      ],
+      "destination": "/programmes/it/laboratories",
+      "permanent": true,
+      "wpId": 225617
+    },
+    {
+      "source": "/departments/information-technology/peos-pos-psos",
+      "destination": "/programmes/it/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225615
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225615"
+        }
+      ],
+      "destination": "/programmes/it/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225615
+    },
+    {
+      "source": "/departments/information-technology/vision-mission",
+      "destination": "/programmes/it/vision-mission",
+      "permanent": true,
+      "wpId": 225613
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225613"
+        }
+      ],
+      "destination": "/programmes/it/vision-mission",
+      "permanent": true,
+      "wpId": 225613
+    },
+    {
+      "source": "/departments/information-technology/head-of-the-department",
+      "destination": "/programmes/it/head-of-the-department",
+      "permanent": true,
+      "wpId": 225611
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225611"
+        }
+      ],
+      "destination": "/programmes/it/head-of-the-department",
+      "permanent": true,
+      "wpId": 225611
+    },
+    {
+      "source": "/departments/information-technology/about-department",
+      "destination": "/programmes/it/about-department",
+      "permanent": true,
+      "wpId": 225609
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225609"
+        }
+      ],
+      "destination": "/programmes/it/about-department",
+      "permanent": true,
+      "wpId": 225609
+    },
+    {
+      "source": "/departments/information-technology",
+      "destination": "/programmes/it",
+      "permanent": true,
+      "wpId": 225606
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225606"
+        }
+      ],
+      "destination": "/programmes/it",
+      "permanent": true,
+      "wpId": 225606
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/achievements",
+      "destination": "/programmes/ece/achievements",
+      "permanent": true,
+      "wpId": 225597
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225597"
+        }
+      ],
+      "destination": "/programmes/ece/achievements",
+      "permanent": true,
+      "wpId": 225597
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/class-coordinators",
+      "destination": "/programmes/ece/class-coordinators",
+      "permanent": true,
+      "wpId": 225595
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225595"
+        }
+      ],
+      "destination": "/programmes/ece/class-coordinators",
+      "permanent": true,
+      "wpId": 225595
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/laboratories",
+      "destination": "/programmes/ece/laboratories",
+      "permanent": true,
+      "wpId": 225593
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225593"
+        }
+      ],
+      "destination": "/programmes/ece/laboratories",
+      "permanent": true,
+      "wpId": 225593
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/peos-pos-psos",
+      "destination": "/programmes/ece/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225591
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225591"
+        }
+      ],
+      "destination": "/programmes/ece/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225591
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/vision-mission",
+      "destination": "/programmes/ece/vision-mission",
+      "permanent": true,
+      "wpId": 225589
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225589"
+        }
+      ],
+      "destination": "/programmes/ece/vision-mission",
+      "permanent": true,
+      "wpId": 225589
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/head-of-the-department",
+      "destination": "/programmes/ece/head-of-the-department",
+      "permanent": true,
+      "wpId": 225586
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225586"
+        }
+      ],
+      "destination": "/programmes/ece/head-of-the-department",
+      "permanent": true,
+      "wpId": 225586
+    },
+    {
+      "source": "/departments/electronics-communications-engineering/about-department",
+      "destination": "/programmes/ece/about-department",
+      "permanent": true,
+      "wpId": 225584
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225584"
+        }
+      ],
+      "destination": "/programmes/ece/about-department",
+      "permanent": true,
+      "wpId": 225584
+    },
+    {
+      "source": "/departments/cse-iot/achievements",
+      "destination": "/programmes/cse-iot/achievements",
+      "permanent": true,
+      "wpId": 225575
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225575"
+        }
+      ],
+      "destination": "/programmes/cse-iot/achievements",
+      "permanent": true,
+      "wpId": 225575
+    },
+    {
+      "source": "/departments/cse-iot/class-coordinators",
+      "destination": "/programmes/cse-iot/class-coordinators",
+      "permanent": true,
+      "wpId": 225573
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225573"
+        }
+      ],
+      "destination": "/programmes/cse-iot/class-coordinators",
+      "permanent": true,
+      "wpId": 225573
+    },
+    {
+      "source": "/departments/cse-iot/laboratories",
+      "destination": "/programmes/cse-iot/laboratories",
+      "permanent": true,
+      "wpId": 225571
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225571"
+        }
+      ],
+      "destination": "/programmes/cse-iot/laboratories",
+      "permanent": true,
+      "wpId": 225571
+    },
+    {
+      "source": "/departments/cse-iot/peos-pos-psos",
+      "destination": "/programmes/cse-iot/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225569
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225569"
+        }
+      ],
+      "destination": "/programmes/cse-iot/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225569
+    },
+    {
+      "source": "/departments/cse-iot/vision-mission",
+      "destination": "/programmes/cse-iot/vision-mission",
+      "permanent": true,
+      "wpId": 225567
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225567"
+        }
+      ],
+      "destination": "/programmes/cse-iot/vision-mission",
+      "permanent": true,
+      "wpId": 225567
+    },
+    {
+      "source": "/departments/cse-iot/head-of-the-department",
+      "destination": "/programmes/cse-iot/head-of-the-department",
+      "permanent": true,
+      "wpId": 225565
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225565"
+        }
+      ],
+      "destination": "/programmes/cse-iot/head-of-the-department",
+      "permanent": true,
+      "wpId": 225565
+    },
+    {
+      "source": "/departments/cse-iot/about-department",
+      "destination": "/programmes/cse-iot/about-department",
+      "permanent": true,
+      "wpId": 225563
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225563"
+        }
+      ],
+      "destination": "/programmes/cse-iot/about-department",
+      "permanent": true,
+      "wpId": 225563
+    },
+    {
+      "source": "/departments/cse-cyber-security/achievements",
+      "destination": "/programmes/cse-cyber-security/achievements",
+      "permanent": true,
+      "wpId": 225554
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225554"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/achievements",
+      "permanent": true,
+      "wpId": 225554
+    },
+    {
+      "source": "/departments/cse-cyber-security/class-coordinators",
+      "destination": "/programmes/cse-cyber-security/class-coordinators",
+      "permanent": true,
+      "wpId": 225552
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225552"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/class-coordinators",
+      "permanent": true,
+      "wpId": 225552
+    },
+    {
+      "source": "/departments/cse-cyber-security/laboratories",
+      "destination": "/programmes/cse-cyber-security/laboratories",
+      "permanent": true,
+      "wpId": 225550
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225550"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/laboratories",
+      "permanent": true,
+      "wpId": 225550
+    },
+    {
+      "source": "/departments/cse-cyber-security/peos-pos-psos",
+      "destination": "/programmes/cse-cyber-security/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225548
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225548"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225548
+    },
+    {
+      "source": "/departments/cse-cyber-security/vision-mission",
+      "destination": "/programmes/cse-cyber-security/vision-mission",
+      "permanent": true,
+      "wpId": 225546
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225546"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/vision-mission",
+      "permanent": true,
+      "wpId": 225546
+    },
+    {
+      "source": "/departments/cse-cyber-security/head-of-the-department",
+      "destination": "/programmes/cse-cyber-security/head-of-the-department",
+      "permanent": true,
+      "wpId": 225544
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225544"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/head-of-the-department",
+      "permanent": true,
+      "wpId": 225544
+    },
+    {
+      "source": "/departments/cse-cyber-security/about-department",
+      "destination": "/programmes/cse-cyber-security/about-department",
+      "permanent": true,
+      "wpId": 225542
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225542"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security/about-department",
+      "permanent": true,
+      "wpId": 225542
+    },
+    {
+      "source": "/departments/cse-data-science/achievements",
+      "destination": "/programmes/cse-data-science/achievements",
+      "permanent": true,
+      "wpId": 225535
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225535"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/achievements",
+      "permanent": true,
+      "wpId": 225535
+    },
+    {
+      "source": "/departments/cse-data-science/class-coordinators",
+      "destination": "/programmes/cse-data-science/class-coordinators",
+      "permanent": true,
+      "wpId": 225533
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225533"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/class-coordinators",
+      "permanent": true,
+      "wpId": 225533
+    },
+    {
+      "source": "/departments/cse-data-science/laboratories",
+      "destination": "/programmes/cse-data-science/laboratories",
+      "permanent": true,
+      "wpId": 225531
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225531"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/laboratories",
+      "permanent": true,
+      "wpId": 225531
+    },
+    {
+      "source": "/departments/cse-data-science/peos-pos-psos",
+      "destination": "/programmes/cse-data-science/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225529
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225529"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225529
+    },
+    {
+      "source": "/departments/cse-data-science/vision-mission",
+      "destination": "/programmes/cse-data-science/vision-mission",
+      "permanent": true,
+      "wpId": 225527
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225527"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/vision-mission",
+      "permanent": true,
+      "wpId": 225527
+    },
+    {
+      "source": "/departments/cse-data-science/head-of-the-department",
+      "destination": "/programmes/cse-data-science/head-of-the-department",
+      "permanent": true,
+      "wpId": 225524
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225524"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/head-of-the-department",
+      "permanent": true,
+      "wpId": 225524
+    },
+    {
+      "source": "/departments/cse-data-science/about-department",
+      "destination": "/programmes/cse-data-science/about-department",
+      "permanent": true,
+      "wpId": 225512
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225512"
+        }
+      ],
+      "destination": "/programmes/cse-data-science/about-department",
+      "permanent": true,
+      "wpId": 225512
+    },
+    {
+      "source": "/departments/cse-aiml/achievements",
+      "destination": "/programmes/cse-aiml/achievements",
+      "permanent": true,
+      "wpId": 225505
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225505"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/achievements",
+      "permanent": true,
+      "wpId": 225505
+    },
+    {
+      "source": "/departments/cse-aiml/class-coordinators",
+      "destination": "/programmes/cse-aiml/class-coordinators",
+      "permanent": true,
+      "wpId": 225503
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225503"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/class-coordinators",
+      "permanent": true,
+      "wpId": 225503
+    },
+    {
+      "source": "/departments/cse-aiml/laboratories",
+      "destination": "/programmes/cse-aiml/laboratories",
+      "permanent": true,
+      "wpId": 225501
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225501"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/laboratories",
+      "permanent": true,
+      "wpId": 225501
+    },
+    {
+      "source": "/departments/cse-aiml/peos-pos-psos",
+      "destination": "/programmes/cse-aiml/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225499
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225499"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225499
+    },
+    {
+      "source": "/departments/cse-aiml/vision-mission",
+      "destination": "/programmes/cse-aiml/vision-mission",
+      "permanent": true,
+      "wpId": 225497
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225497"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/vision-mission",
+      "permanent": true,
+      "wpId": 225497
+    },
+    {
+      "source": "/departments/cse-aiml/head-of-the-department",
+      "destination": "/programmes/cse-aiml/head-of-the-department",
+      "permanent": true,
+      "wpId": 225494
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225494"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/head-of-the-department",
+      "permanent": true,
+      "wpId": 225494
+    },
+    {
+      "source": "/departments/cse-aiml/about-department",
+      "destination": "/programmes/cse-aiml/about-department",
+      "permanent": true,
+      "wpId": 225476
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225476"
+        }
+      ],
+      "destination": "/programmes/cse-aiml/about-department",
+      "permanent": true,
+      "wpId": 225476
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/class-coordinators",
+      "destination": "/programmes/cse/class-coordinators",
+      "permanent": true,
+      "wpId": 225472
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225472"
+        }
+      ],
+      "destination": "/programmes/cse/class-coordinators",
+      "permanent": true,
+      "wpId": 225472
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/laboratories",
+      "destination": "/programmes/cse/laboratories",
+      "permanent": true,
+      "wpId": 225470
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225470"
+        }
+      ],
+      "destination": "/programmes/cse/laboratories",
+      "permanent": true,
+      "wpId": 225470
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/achievements",
+      "destination": "/programmes/cse/achievements",
+      "permanent": true,
+      "wpId": 225466
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225466"
+        }
+      ],
+      "destination": "/programmes/cse/achievements",
+      "permanent": true,
+      "wpId": 225466
+    },
+    {
+      "source": "/gallery",
+      "destination": "/campus/gallery",
+      "permanent": true,
+      "wpId": 225392
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225392"
+        }
+      ],
+      "destination": "/campus/gallery",
+      "permanent": true,
+      "wpId": 225392
+    },
+    {
+      "source": "/infrastructure/library/delnet",
+      "destination": "/campus/library/delnet",
+      "permanent": true,
+      "wpId": 225389
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225389"
+        }
+      ],
+      "destination": "/campus/library/delnet",
+      "permanent": true,
+      "wpId": 225389
+    },
+    {
+      "source": "/infrastructure/library/rules",
+      "destination": "/campus/library/rules",
+      "permanent": true,
+      "wpId": 225387
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225387"
+        }
+      ],
+      "destination": "/campus/library/rules",
+      "permanent": true,
+      "wpId": 225387
+    },
+    {
+      "source": "/infrastructure/library/e-resources",
+      "destination": "/campus/library/e-resources",
+      "permanent": true,
+      "wpId": 225384
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225384"
+        }
+      ],
+      "destination": "/campus/library/e-resources",
+      "permanent": true,
+      "wpId": 225384
+    },
+    {
+      "source": "/infrastructure/library/collection",
+      "destination": "/campus/library/collection",
+      "permanent": true,
+      "wpId": 225382
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225382"
+        }
+      ],
+      "destination": "/campus/library/collection",
+      "permanent": true,
+      "wpId": 225382
+    },
+    {
+      "source": "/infrastructure/library/staff",
+      "destination": "/campus/library/staff",
+      "permanent": true,
+      "wpId": 225380
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225380"
+        }
+      ],
+      "destination": "/campus/library/staff",
+      "permanent": true,
+      "wpId": 225380
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/peos-pos-psos",
+      "destination": "/programmes/cse/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225325
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225325"
+        }
+      ],
+      "destination": "/programmes/cse/peos-pos-psos",
+      "permanent": true,
+      "wpId": 225325
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/vision-mission",
+      "destination": "/programmes/cse/vision-mission",
+      "permanent": true,
+      "wpId": 225323
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225323"
+        }
+      ],
+      "destination": "/programmes/cse/vision-mission",
+      "permanent": true,
+      "wpId": 225323
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/head-of-the-department",
+      "destination": "/programmes/cse/head-of-the-department",
+      "permanent": true,
+      "wpId": 225320
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225320"
+        }
+      ],
+      "destination": "/programmes/cse/head-of-the-department",
+      "permanent": true,
+      "wpId": 225320
+    },
+    {
+      "source": "/departments/computer-science-and-engineering/about-department",
+      "destination": "/programmes/cse/about-department",
+      "permanent": true,
+      "wpId": 225318
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "225318"
+        }
+      ],
+      "destination": "/programmes/cse/about-department",
+      "permanent": true,
+      "wpId": 225318
+    },
+    {
+      "source": "/departments/master-of-business-administration-mba",
+      "destination": "/programmes/mba",
+      "permanent": true,
+      "wpId": 757
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "757"
+        }
+      ],
+      "destination": "/programmes/mba",
+      "permanent": true,
+      "wpId": 757
+    },
+    {
+      "source": "/departments/cse-iot",
+      "destination": "/programmes/cse-iot",
+      "permanent": true,
+      "wpId": 754
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "754"
+        }
+      ],
+      "destination": "/programmes/cse-iot",
+      "permanent": true,
+      "wpId": 754
+    },
+    {
+      "source": "/departments/cse-data-science",
+      "destination": "/programmes/cse-data-science",
+      "permanent": true,
+      "wpId": 752
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "752"
+        }
+      ],
+      "destination": "/programmes/cse-data-science",
+      "permanent": true,
+      "wpId": 752
+    },
+    {
+      "source": "/departments/cse-cyber-security",
+      "destination": "/programmes/cse-cyber-security",
+      "permanent": true,
+      "wpId": 750
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "750"
+        }
+      ],
+      "destination": "/programmes/cse-cyber-security",
+      "permanent": true,
+      "wpId": 750
+    },
+    {
+      "source": "/departments/cse-aiml",
+      "destination": "/programmes/cse-aiml",
+      "permanent": true,
+      "wpId": 748
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "748"
+        }
+      ],
+      "destination": "/programmes/cse-aiml",
+      "permanent": true,
+      "wpId": 748
+    },
+    {
+      "source": "/departments/computer-science-and-engineering",
+      "destination": "/programmes/cse",
+      "permanent": true,
+      "wpId": 746
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "746"
+        }
+      ],
+      "destination": "/programmes/cse",
+      "permanent": true,
+      "wpId": 746
+    },
+    {
+      "source": "/departments/electronics-communications-engineering",
+      "destination": "/programmes/ece",
+      "permanent": true,
+      "wpId": 744
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "744"
+        }
+      ],
+      "destination": "/programmes/ece",
+      "permanent": true,
+      "wpId": 744
+    },
+    {
+      "source": "/departments/mechanical-engineering",
+      "destination": "/programmes/mechanical",
+      "permanent": true,
+      "wpId": 742
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "742"
+        }
+      ],
+      "destination": "/programmes/mechanical",
+      "permanent": true,
+      "wpId": 742
+    },
+    {
+      "source": "/departments/electrical-and-electronics-engineering",
+      "destination": "/programmes/eee",
+      "permanent": true,
+      "wpId": 740
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "740"
+        }
+      ],
+      "destination": "/programmes/eee",
+      "permanent": true,
+      "wpId": 740
+    },
+    {
+      "source": "/departments/civil-engineering",
+      "destination": "/programmes/civil",
+      "permanent": true,
+      "wpId": 724
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "724"
+        }
+      ],
+      "destination": "/programmes/civil",
+      "permanent": true,
+      "wpId": 724
+    },
+    {
+      "source": "/infrastructure/wifi-enabled-campus",
+      "destination": "/campus/wifi",
+      "permanent": true,
+      "wpId": 704
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "704"
+        }
+      ],
+      "destination": "/campus/wifi",
+      "permanent": true,
+      "wpId": 704
+    },
+    {
+      "source": "/infrastructure/transport",
+      "destination": "/campus/transport",
+      "permanent": true,
+      "wpId": 702
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "702"
+        }
+      ],
+      "destination": "/campus/transport",
+      "permanent": true,
+      "wpId": 702
+    },
+    {
+      "source": "/infrastructure/admin-office",
+      "destination": "/campus/hostels",
+      "permanent": true,
+      "wpId": 700
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "700"
+        }
+      ],
+      "destination": "/campus/hostels",
+      "permanent": true,
+      "wpId": 700
+    },
+    {
+      "source": "/infrastructure/seminar-halls",
+      "destination": "/campus/seminar-halls",
+      "permanent": true,
+      "wpId": 698
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "698"
+        }
+      ],
+      "destination": "/campus/seminar-halls",
+      "permanent": true,
+      "wpId": 698
+    },
+    {
+      "source": "/infrastructure/library",
+      "destination": "/campus/library",
+      "permanent": true,
+      "wpId": 696
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "696"
+        }
+      ],
+      "destination": "/campus/library",
+      "permanent": true,
+      "wpId": 696
+    },
+    {
+      "source": "/institutional-bodies-committees/institutional-committees/anti-ragging",
+      "destination": "/about/committees/anti-ragging",
+      "permanent": true,
+      "wpId": 678
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "678"
+        }
+      ],
+      "destination": "/about/committees/anti-ragging",
+      "permanent": true,
+      "wpId": 678
+    },
+    {
+      "source": "/academics/academic-calendar",
+      "destination": "/students/exams/academic-calendar",
+      "permanent": true,
+      "wpId": 676
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "676"
+        }
+      ],
+      "destination": "/students/exams/academic-calendar",
+      "permanent": true,
+      "wpId": 676
+    },
+    {
+      "source": "/academics/syllabi",
+      "destination": "/students/syllabus",
+      "permanent": true,
+      "wpId": 674
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "674"
+        }
+      ],
+      "destination": "/students/syllabus",
+      "permanent": true,
+      "wpId": 674
+    },
+    {
+      "source": "/exam-section/academic-regulations",
+      "destination": "/students/exams/academic-regulations",
+      "permanent": true,
+      "wpId": 672
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "672"
+        }
+      ],
+      "destination": "/students/exams/academic-regulations",
+      "permanent": true,
+      "wpId": 672
+    },
+    {
+      "source": "/academics/affiliations",
+      "destination": "/about/approvals",
+      "permanent": true,
+      "wpId": 670
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "670"
+        }
+      ],
+      "destination": "/about/approvals",
+      "permanent": true,
+      "wpId": 670
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "668"
+        }
+      ],
+      "destination": "/admissions/fee-structure",
+      "permanent": true,
+      "wpId": 668
+    },
+    {
+      "source": "/admissions/admissions",
+      "destination": "/admissions",
+      "permanent": true,
+      "wpId": 666
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "666"
+        }
+      ],
+      "destination": "/admissions",
+      "permanent": true,
+      "wpId": 666
+    },
+    {
+      "source": "/admissions/courses-offered",
+      "destination": "/programmes",
+      "permanent": true,
+      "wpId": 664
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "664"
+        }
+      ],
+      "destination": "/programmes",
+      "permanent": true,
+      "wpId": 664
+    },
+    {
+      "source": "/about-college/about-governing-body",
+      "destination": "/about/governing-body",
+      "permanent": true,
+      "wpId": 502
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "502"
+        }
+      ],
+      "destination": "/about/governing-body",
+      "permanent": true,
+      "wpId": 502
+    },
+    {
+      "source": "/about-college/about-principal",
+      "destination": "/about/leadership/principal",
+      "permanent": true,
+      "wpId": 500
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "500"
+        }
+      ],
+      "destination": "/about/leadership/principal",
+      "permanent": true,
+      "wpId": 500
+    },
+    {
+      "source": "/about-college/about-secretary",
+      "destination": "/about/leadership/secretary",
+      "permanent": true,
+      "wpId": 498
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "498"
+        }
+      ],
+      "destination": "/about/leadership/secretary",
+      "permanent": true,
+      "wpId": 498
+    },
+    {
+      "source": "/about-college/about-chairman",
+      "destination": "/about/leadership/chairman",
+      "permanent": true,
+      "wpId": 496
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "496"
+        }
+      ],
+      "destination": "/about/leadership/chairman",
+      "permanent": true,
+      "wpId": 496
+    },
+    {
+      "source": "/about-college/vision-mission",
+      "destination": "/about/vision-and-mission",
+      "permanent": true,
+      "wpId": 412
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "412"
+        }
+      ],
+      "destination": "/about/vision-and-mission",
+      "permanent": true,
+      "wpId": 412
+    },
+    {
+      "source": "/contact",
+      "destination": "/about/contact",
+      "permanent": true,
+      "wpId": 213
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "213"
+        }
+      ],
+      "destination": "/about/contact",
+      "permanent": true,
+      "wpId": 213
+    },
+    {
+      "source": "/exam-section",
+      "destination": "/students/exams",
+      "permanent": true,
+      "wpId": 210
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "210"
+        }
+      ],
+      "destination": "/students/exams",
+      "permanent": true,
+      "wpId": 210
+    },
+    {
+      "source": "/facilities",
+      "destination": "/campus",
+      "permanent": true,
+      "wpId": 207
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "207"
+        }
+      ],
+      "destination": "/campus",
+      "permanent": true,
+      "wpId": 207
+    },
+    {
+      "source": "/departments",
+      "destination": "/programmes",
+      "permanent": true,
+      "wpId": 204
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "204"
+        }
+      ],
+      "destination": "/programmes",
+      "permanent": true,
+      "wpId": 204
+    },
+    {
+      "source": "/infrastructure",
+      "destination": "/campus",
+      "permanent": true,
+      "wpId": 198
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "198"
+        }
+      ],
+      "destination": "/campus",
+      "permanent": true,
+      "wpId": 198
+    },
+    {
+      "source": "/academics",
+      "destination": "/students",
+      "permanent": true,
+      "wpId": 195
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "195"
+        }
+      ],
+      "destination": "/students",
+      "permanent": true,
+      "wpId": 195
+    },
+    {
+      "source": "/about-college",
+      "destination": "/about",
+      "permanent": true,
+      "wpId": 192
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "192"
+        }
+      ],
+      "destination": "/about",
+      "permanent": true,
+      "wpId": 192
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "11"
+        }
+      ],
+      "destination": "/",
+      "permanent": true,
+      "wpId": 11
+    },
+    {
+      "source": "/orientation-day-2022-2-2",
+      "destination": "/campus/events/orientation-day-2022-2-2",
+      "permanent": true,
+      "wpId": 227059
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "227059"
+        }
+      ],
+      "destination": "/campus/events/orientation-day-2022-2-2",
+      "permanent": true,
+      "wpId": 227059
+    },
+    {
+      "source": "/orientation-day-2022-2",
+      "destination": "/campus/events/orientation-day-2022-2",
+      "permanent": true,
+      "wpId": 227056
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "227056"
+        }
+      ],
+      "destination": "/campus/events/orientation-day-2022-2",
+      "permanent": true,
+      "wpId": 227056
+    },
+    {
+      "source": "/orientation-day-2022",
+      "destination": "/campus/events/orientation-day-2022",
+      "permanent": true,
+      "wpId": 226659
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226659"
+        }
+      ],
+      "destination": "/campus/events/orientation-day-2022",
+      "permanent": true,
+      "wpId": 226659
+    },
+    {
+      "source": "/one-week-fdp-on-ipr-and-patent-filing",
+      "destination": "/campus/events/one-week-fdp-on-ipr-and-patent-filing",
+      "permanent": true,
+      "wpId": 226086
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226086"
+        }
+      ],
+      "destination": "/campus/events/one-week-fdp-on-ipr-and-patent-filing",
+      "permanent": true,
+      "wpId": 226086
+    },
+    {
+      "source": "/farewell-signature-day",
+      "destination": "/campus/events/farewell-signature-day",
+      "permanent": true,
+      "wpId": 417
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "417"
+        }
+      ],
+      "destination": "/campus/events/farewell-signature-day",
+      "permanent": true,
+      "wpId": 417
+    },
+    {
+      "source": "/ecstasy-2k22",
+      "destination": "/campus/events/ecstasy-2k22",
+      "permanent": true,
+      "wpId": 408
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "408"
+        }
+      ],
+      "destination": "/campus/events/ecstasy-2k22",
+      "permanent": true,
+      "wpId": 408
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226973
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226973"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226973
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226971
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226971"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226971
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226969
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226969"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226969
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226967
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226967"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226967
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226965
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226965"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226965
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226962
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226962"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226962
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226960
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226960"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226960
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226958
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226958"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226958
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226956
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226956"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226956
+    },
+    {
+      "source": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226954
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226954"
+        }
+      ],
+      "destination": "/placements/records/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+      "permanent": true,
+      "wpId": 226954
+    },
+    {
+      "source": "/placements/punith",
+      "destination": "/placements/records/punith",
+      "permanent": true,
+      "wpId": 226276
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "226276"
+        }
+      ],
+      "destination": "/placements/records/punith",
+      "permanent": true,
+      "wpId": 226276
+    },
+    {
+      "source": "/courses_offered/computer-science-and-engineeringiot",
+      "destination": "/programmes/cse-iot",
+      "permanent": true,
+      "wpId": 384
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "384"
+        }
+      ],
+      "destination": "/programmes/cse-iot",
+      "permanent": true,
+      "wpId": 384
+    },
+    {
+      "source": "/courses_offered/computer-science-engineeringdata-science",
+      "destination": "/programmes/cse-data-science",
+      "permanent": true,
+      "wpId": 360
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "360"
+        }
+      ],
+      "destination": "/programmes/cse-data-science",
+      "permanent": true,
+      "wpId": 360
+    },
+    {
+      "source": "/courses_offered/computer-science-and-engineering",
+      "destination": "/programmes/cse",
+      "permanent": true,
+      "wpId": 342
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "342"
+        }
+      ],
+      "destination": "/programmes/cse",
+      "permanent": true,
+      "wpId": 342
+    }
+  ],
+  "collisions": {
+    "/placements": [
+      "/placements-cell/",
+      "/placement-cell/",
+      "/placements-cell/placement-cell-intro/"
+    ],
+    "/about": [
+      "/about-college/about/",
+      "/about-college/"
+    ],
+    "/trust/naac": [
+      "/naac/naac/",
+      "/naac/"
+    ],
+    "/about/committees": [
+      "/institutional-bodies-committees/institutional-committees/all-committees/",
+      "/institutional-bodies-committees/institutional-committees/"
+    ],
+    "/students/syllabus": [
+      "/syllabi/",
+      "/academics/syllabi/"
+    ],
+    "/admissions": [
+      "/admissions/",
+      "/admissions2023/",
+      "/admissions/admissions/"
+    ],
+    "/research/professional-bodies": [
+      "/institutional-bodies-committees/",
+      "/institutional-bodies-committees/professional-bodies/"
+    ],
+    "/students/exams/academic-calendar": [
+      "/exam-section/academic-calendar/",
+      "/academics/academic-calendar/"
+    ],
+    "/students/feedback": [
+      "/quick-links/feedback-2/",
+      "/quick-links/feedback/"
+    ],
+    "/trust/service-rules": [
+      "/quick-links/service-rules/",
+      "/service-rules/"
+    ],
+    "/programmes/cse-iot": [
+      "/departments/cse-iot/",
+      "/courses_offered/computer-science-and-engineeringiot/"
+    ],
+    "/programmes/cse-data-science": [
+      "/departments/cse-data-science/",
+      "/courses_offered/computer-science-engineeringdata-science/"
+    ],
+    "/programmes/cse": [
+      "/departments/computer-science-and-engineering/",
+      "/courses_offered/computer-science-and-engineering/"
+    ],
+    "/programmes": [
+      "/admissions/courses-offered/",
+      "/departments/"
+    ],
+    "/campus": [
+      "/facilities/",
+      "/infrastructure/"
+    ]
+  },
+  "unmapped": [],
+  "dropped": [
+    "/divi-login-designer/"
+  ]
+}

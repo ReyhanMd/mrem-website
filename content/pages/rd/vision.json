@@ -1,0 +1,46 @@
+{
+  "key": "rd/vision",
+  "wpId": 231993,
+  "kind": "page",
+  "title": "Vision",
+  "oldPath": "/rd/vision/",
+  "sourceUrl": "https://mrem.ac.in/rd/vision/",
+  "parentKey": "rd",
+  "breadcrumbs": [
+    {
+      "key": "rd",
+      "title": "R&D"
+    }
+  ],
+  "modified": "2024-11-24T06:03:26",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To develop into a reputed Institution at National and International level in Engineering. Technology and Management by generation and dissemination of knowledge through intellectual, cultural and ethical efforts with human values.",
+          "text": "To develop into a reputed Institution at National and International level in Engineering. Technology and Management by generation and dissemination of knowledge through intellectual, cultural and ethical efforts with human values."
+        },
+        {
+          "html": "To foster Scientific temper in promoting the world class professional and technical expertise.",
+          "text": "To foster Scientific temper in promoting the world class professional and technical expertise."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

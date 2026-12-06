@@ -1,0 +1,53 @@
+{
+  "key": "departments/electronics-communications-engineering/head-of-the-department",
+  "wpId": 225586,
+  "kind": "page",
+  "title": "Head of the department",
+  "oldPath": "/departments/electronics-communications-engineering/head-of-the-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/head-of-the-department/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2023-11-06T13:30:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-18.43.10-300x280.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Dr. K V Ganesh"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "M.Tech., Ph.D"
+    },
+    {
+      "type": "paragraph",
+      "html": "Dr. K V Ganesh is working as Associate Professor and Head of the&nbsp; department of ECE, Malla Reddy Engineering College and Management Sciences, Hyderabad. He has done his Ph.D from GITAM Deemed to be University Visakapatnam. He has Published 2 SCIE papers, 8 Scopus and 15 UGC &amp; Others. He has published 5 patents. His area of Interest is VLSI Design, Radar Signal Processing and Embedded Systems.",
+      "text": "Dr. K V Ganesh is working as Associate Professor and Head of the department of ECE, Malla Reddy Engineering College and Management Sciences, Hyderabad. He has done his Ph.D from GITAM Deemed to be University Visakapatnam. He has Published 2 SCIE papers, 8 Scopus and 15 UGC & Others. He has published 5 patents. His area of Interest is VLSI Design, Radar Signal Processing and Embedded Systems."
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-18.43.10-300x280.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

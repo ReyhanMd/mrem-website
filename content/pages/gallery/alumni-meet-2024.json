@@ -1,0 +1,52 @@
+{
+  "key": "gallery/alumni-meet-2024",
+  "wpId": 232602,
+  "kind": "page",
+  "title": "Alumni Meet 2024",
+  "oldPath": "/gallery/alumni-meet-2024/",
+  "sourceUrl": "https://mrem.ac.in/gallery/alumni-meet-2024/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:22:32",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong>&nbsp;<a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0040.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0039.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0038.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0033.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0029.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0028.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0026.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0020-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0024.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0025.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0022-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0021-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0018-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0013-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

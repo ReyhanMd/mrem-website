@@ -1,0 +1,39 @@
+{
+  "key": "departments/master-of-business-administration-mba/innovations-in-teaching",
+  "wpId": 229044,
+  "kind": "page",
+  "title": "Innovations in Teaching",
+  "oldPath": "/departments/master-of-business-administration-mba/innovations-in-teaching/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/innovations-in-teaching/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-01-27T13:19:14",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Innovations in Teaching"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

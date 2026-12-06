@@ -1,0 +1,62 @@
+{
+  "key": "alumni/alumni-aims-and-objectives",
+  "wpId": 228167,
+  "kind": "page",
+  "title": "Alumni Aims and Objectives",
+  "oldPath": "/alumni/alumni-aims-and-objectives/",
+  "sourceUrl": "https://mrem.ac.in/alumni/alumni-aims-and-objectives/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2023-12-08T08:35:14",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Aims & objectives:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<strong>To conduct Meetings of Alumni Association regularly.</strong>",
+          "text": "To conduct Meetings of Alumni Association regularly."
+        },
+        {
+          "html": "<strong>To conduct awareness programs on Engineering Education in Rural places.</strong>",
+          "text": "To conduct awareness programs on Engineering Education in Rural places."
+        },
+        {
+          "html": "<strong>To raise funds from Alumni members.</strong>",
+          "text": "To raise funds from Alumni members."
+        },
+        {
+          "html": "<strong>To give guidance to the students who are going abroad for higher Education.</strong>",
+          "text": "To give guidance to the students who are going abroad for higher Education."
+        },
+        {
+          "html": "<strong>To organize seminars and Talks with Alumni.</strong>",
+          "text": "To organize seminars and Talks with Alumni."
+        },
+        {
+          "html": "<strong>To construct office and guest house for Association in Institute premises</strong>",
+          "text": "To construct office and guest house for Association in Institute premises"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

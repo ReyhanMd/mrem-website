@@ -1,0 +1,23 @@
+{
+  "name": "mrem-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "harvest:rest": "node scripts/harvest/rest.ts",
+    "harvest:pages": "node scripts/harvest/pages.ts",
+    "harvest:assets": "node scripts/harvest/assets.ts",
+    "harvest:redirects": "node scripts/harvest/redirects.ts",
+    "harvest:audit": "node scripts/harvest/audit.ts",
+    "harvest": "npm run harvest:rest && npm run harvest:pages && npm run harvest:assets && npm run harvest:redirects && npm run harvest:audit"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "cheerio": "^1.2.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  }
+}

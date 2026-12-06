@@ -1,0 +1,37 @@
+{
+  "key": "infrastructure/wifi-enabled-campus",
+  "wpId": 704,
+  "kind": "page",
+  "title": "WiFi Enabled Campus",
+  "oldPath": "/infrastructure/wifi-enabled-campus/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/wifi-enabled-campus/",
+  "parentKey": "infrastructure",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    }
+  ],
+  "modified": "2024-09-19T10:25:36",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "College is having a 500 Mbps Internet connection, locally networked and connected through the central server available for students for their project work and preparing seminar presentations.",
+      "text": "College is having a 500 Mbps Internet connection, locally networked and connected through the central server available for students for their project work and preparing seminar presentations."
+    },
+    {
+      "type": "paragraph",
+      "html": "It also access to e-books, study materials, previous question papers, teaching schedules, internal marks, attendance, daily circulars, etc. through the college Local Area Network. .",
+      "text": "It also access to e-books, study materials, previous question papers, teaching schedules, internal marks, attendance, daily circulars, etc. through the college Local Area Network. ."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

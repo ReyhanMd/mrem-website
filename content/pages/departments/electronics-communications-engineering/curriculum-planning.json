@@ -1,0 +1,41 @@
+{
+  "key": "departments/electronics-communications-engineering/curriculum-planning",
+  "wpId": 231925,
+  "kind": "page",
+  "title": "Curriculum Planning",
+  "oldPath": "/departments/electronics-communications-engineering/curriculum-planning/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/curriculum-planning/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2024-09-19T10:13:29",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Curriculum Planning"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

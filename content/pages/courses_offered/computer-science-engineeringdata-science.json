@@ -1,0 +1,41 @@
+{
+  "key": "courses_offered/computer-science-engineeringdata-science",
+  "wpId": 360,
+  "kind": "course",
+  "title": "Computer Science & Engineering(Data Science)",
+  "oldPath": "/courses_offered/computer-science-engineeringdata-science/",
+  "sourceUrl": "https://mrem.ac.in/courses_offered/computer-science-engineeringdata-science/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-07-06T14:30:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Computer Science & Engineering(Data Science)"
+    },
+    {
+      "type": "paragraph",
+      "html": "by <a href=\"https://mrem.ac.in/author/admin/\">admin</a> | Jul 6, 2022 | <a href=\"https://mrem.ac.in/courses_offered/computer-science-engineeringdata-science/#respond\">0 comments</a>",
+      "text": "by admin | Jul 6, 2022 | 0 comments"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/07/ds-1080x675.jpg",
+      "alt": ""
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2022/07/ds-1080x675.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

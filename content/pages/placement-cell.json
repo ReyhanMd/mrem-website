@@ -1,0 +1,30 @@
+{
+  "key": "placement-cell",
+  "wpId": 228197,
+  "kind": "page",
+  "title": "Placement Cell",
+  "oldPath": "/placement-cell/",
+  "sourceUrl": "https://mrem.ac.in/placement-cell/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2023-12-07T14:02:41",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Placement Cell"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

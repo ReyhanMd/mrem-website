@@ -1,0 +1,27 @@
+{
+  "key": "divi-login-designer",
+  "wpId": 30,
+  "kind": "page",
+  "title": "Divi Login Designer",
+  "oldPath": "/divi-login-designer/",
+  "sourceUrl": "https://mrem.ac.in/divi-login-designer/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-06-30T10:02:30",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "This page is used for Divi Login Designer extension. It will not be visible to your readers. Do not delete it.",
+      "text": "This page is used for Divi Login Designer extension. It will not be visible to your readers. Do not delete it."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,79 @@
+{
+  "key": "yoga-center",
+  "wpId": 232133,
+  "kind": "page",
+  "title": "Yoga Center",
+  "oldPath": "/yoga-center/",
+  "sourceUrl": "https://mrem.ac.in/yoga-center/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-11-24T09:06:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Yoga Center"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/647161361-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/647161361.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/940428606-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/940428606.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/968717624-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/968717624.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/1398883103-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/1398883103.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/1512026989-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/1512026989.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/1718471831-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/1718471831.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0019-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0019.jpg"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/647161361-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/940428606-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/968717624-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1398883103-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1512026989-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/1718471831-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0019-400x284.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

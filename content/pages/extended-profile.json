@@ -1,0 +1,30 @@
+{
+  "key": "extended-profile",
+  "wpId": 229685,
+  "kind": "page",
+  "title": "Extended Profile",
+  "oldPath": "/extended-profile/",
+  "sourceUrl": "https://mrem.ac.in/extended-profile/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-05-22T09:21:08",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Extended Profile"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

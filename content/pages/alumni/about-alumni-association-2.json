@@ -1,0 +1,52 @@
+{
+  "key": "alumni/about-alumni-association-2",
+  "wpId": 228139,
+  "kind": "page",
+  "title": "About Alumni Association",
+  "oldPath": "/alumni/about-alumni-association-2/",
+  "sourceUrl": "https://mrem.ac.in/alumni/about-alumni-association-2/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2023-12-06T10:17:59",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "MREM ALUMNI ASSOCIATION"
+    },
+    {
+      "type": "paragraph",
+      "html": "MREM Alumni Welfare Association is an association of graduates.",
+      "text": "MREM Alumni Welfare Association is an association of graduates."
+    },
+    {
+      "type": "paragraph",
+      "html": "We habitually organize social events, Get-Togethers &amp; Guest lectures, Invited Talks, Workshops, publish newsletters or magazines, and raise funds for the organization.",
+      "text": "We habitually organize social events, Get-Togethers & Guest lectures, Invited Talks, Workshops, publish newsletters or magazines, and raise funds for the organization."
+    },
+    {
+      "type": "paragraph",
+      "html": "Our association in particular provides services that help alumni maintain connections to the alma mater and fellow graduates.",
+      "text": "Our association in particular provides services that help alumni maintain connections to the alma mater and fellow graduates."
+    },
+    {
+      "type": "paragraph",
+      "html": "MREM Alumni Association provides a medium to form new friendships and business relationships with people of alike background.",
+      "text": "MREM Alumni Association provides a medium to form new friendships and business relationships with people of alike background."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

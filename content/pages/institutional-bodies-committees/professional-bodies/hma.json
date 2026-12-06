@@ -1,0 +1,56 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies/hma",
+  "wpId": 229122,
+  "kind": "page",
+  "title": "HMA",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/hma/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/hma/",
+  "parentKey": "institutional-bodies-committees/professional-bodies",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/professional-bodies",
+      "title": "Professional Bodies"
+    }
+  ],
+  "modified": "2024-01-30T10:26:56",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/HMA-Logo.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "The objective of Hyderabad Management Association (HMA) is achieving and enriching society through Professional Management",
+          "text": "The objective of Hyderabad Management Association (HMA) is achieving and enriching society through Professional Management"
+        },
+        {
+          "html": "Its main focus is to represent the interests of Management Professionals in the state of Telangana",
+          "text": "Its main focus is to represent the interests of Management Professionals in the state of Telangana"
+        },
+        {
+          "html": "Malla Reddy Engineering College and Management Sciences (MREM) has been in association with Hyderabad Management Association from 2023.",
+          "text": "Malla Reddy Engineering College and Management Sciences (MREM) has been in association with Hyderabad Management Association from 2023."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/HMA-Logo.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

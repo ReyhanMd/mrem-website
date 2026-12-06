@@ -1,0 +1,55 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/events-fests",
+  "wpId": 229461,
+  "kind": "page",
+  "title": "Events & Fests",
+  "oldPath": "/departments/electrical-and-electronics-engineering/events-fests/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/events-fests/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2025-03-05T16:02:00",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/E-Spark-2023-300x212.png",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/Techsphere-poster-300x201.png",
+      "alt": "",
+      "href": "https://mrem.ac.in/gallery/techsphere-2k23/"
+    },
+    {
+      "type": "paragraph",
+      "html": "Best events in Hyderabad <a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "Best events in Hyderabad https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/E-Spark-2023-300x212.png",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/Techsphere-poster-300x201.png"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

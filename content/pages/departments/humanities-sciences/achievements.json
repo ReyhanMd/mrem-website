@@ -1,0 +1,39 @@
+{
+  "key": "departments/humanities-sciences/achievements",
+  "wpId": 226068,
+  "kind": "page",
+  "title": "Achievements",
+  "oldPath": "/departments/humanities-sciences/achievements/",
+  "sourceUrl": "https://mrem.ac.in/departments/humanities-sciences/achievements/",
+  "parentKey": "departments/humanities-sciences",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/humanities-sciences",
+      "title": "Humanities & Sciences"
+    }
+  ],
+  "modified": "2022-10-12T11:49:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Achievements"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

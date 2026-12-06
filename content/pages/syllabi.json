@@ -1,0 +1,30 @@
+{
+  "key": "syllabi",
+  "wpId": 228429,
+  "kind": "page",
+  "title": "Syllabi",
+  "oldPath": "/syllabi/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-01-05T17:29:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Syllabi"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

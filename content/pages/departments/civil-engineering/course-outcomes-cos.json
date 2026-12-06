@@ -1,0 +1,62 @@
+{
+  "key": "departments/civil-engineering/course-outcomes-cos",
+  "wpId": 232175,
+  "kind": "page",
+  "title": "CE – Course Outcomes (COs)",
+  "oldPath": "/departments/civil-engineering/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/civil-engineering/course-outcomes-cos/",
+  "parentKey": "departments/civil-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/civil-engineering",
+      "title": "CIVIL Engineering"
+    }
+  ],
+  "modified": "2024-11-14T10:48:44",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R22-4.pdf\">R22</a>",
+      "text": "R22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R18-4.pdf\">R18</a>",
+      "text": "R18"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R16-2.pdf\">R16</a>",
+      "text": "R16"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R22-4.pdf",
+      "label": "R22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R18-4.pdf",
+      "label": "R18",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R16-2.pdf",
+      "label": "R16",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,37 @@
+{
+  "key": "gallery",
+  "wpId": 225392,
+  "kind": "page",
+  "title": "Gallery",
+  "oldPath": "/gallery/",
+  "sourceUrl": "https://mrem.ac.in/gallery/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2025-03-05T16:16:37",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Welcome To MREM Gallery</strong>",
+      "text": "Welcome To MREM Gallery"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025 </strong><a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

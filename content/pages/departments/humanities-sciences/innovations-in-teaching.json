@@ -1,0 +1,39 @@
+{
+  "key": "departments/humanities-sciences/innovations-in-teaching",
+  "wpId": 229038,
+  "kind": "page",
+  "title": "Innovations in Teaching",
+  "oldPath": "/departments/humanities-sciences/innovations-in-teaching/",
+  "sourceUrl": "https://mrem.ac.in/departments/humanities-sciences/innovations-in-teaching/",
+  "parentKey": "departments/humanities-sciences",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/humanities-sciences",
+      "title": "Humanities & Sciences"
+    }
+  ],
+  "modified": "2024-01-27T13:16:44",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Innovations in Teaching"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

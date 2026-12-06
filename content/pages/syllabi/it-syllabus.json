@@ -1,0 +1,58 @@
+{
+  "key": "syllabi/it-syllabus",
+  "wpId": 228453,
+  "kind": "page",
+  "title": "Information Technology Syllabus",
+  "oldPath": "/syllabi/it-syllabus/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/it-syllabus/",
+  "parentKey": "syllabi",
+  "breadcrumbs": [
+    {
+      "key": "syllabi",
+      "title": "Syllabi"
+    }
+  ],
+  "modified": "2024-01-05T17:11:53",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECHITSyllabus.pdf\"><strong>R-16 SYLLABUS</strong></a>",
+      "text": "R-16 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R18B.Tech_.IT-Syllabus.pdf\"><strong>R-18 SYLLABUS</strong></a>",
+      "text": "R-18 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.ITIandIIYearSyllabus3.pdf\"><strong>R-22 SYLLABUS</strong></a>",
+      "text": "R-22 SYLLABUS"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R16B.TECHITSyllabus.pdf",
+      "label": "R-16 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R18B.Tech_.IT-Syllabus.pdf",
+      "label": "R-18 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.ITIandIIYearSyllabus3.pdf",
+      "label": "R-22 SYLLABUS",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

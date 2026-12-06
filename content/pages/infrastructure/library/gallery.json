@@ -1,0 +1,109 @@
+{
+  "key": "infrastructure/library/gallery",
+  "wpId": 229252,
+  "kind": "page",
+  "title": "Gallery",
+  "oldPath": "/infrastructure/library/gallery/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/gallery/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2024-01-30T10:35:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Gallery"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.38.59_a744cd91-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.38.59_a744cd91.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.00_9809456f-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.00_9809456f.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_6c5e83c5-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_6c5e83c5.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_af3a2137-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_af3a2137.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_5192a107-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_5192a107.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_d06d01a7-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_d06d01a7.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.03_af14124e-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.03_af14124e.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.04_da58bb39-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.04_da58bb39.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_8e8f679b-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_8e8f679b.jpg"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_28b1672b-400x284.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_28b1672b.jpg"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.38.59_a744cd91-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.00_9809456f-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_6c5e83c5-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_af3a2137-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_5192a107-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_d06d01a7-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.03_af14124e-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.04_da58bb39-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_8e8f679b-400x284.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_28b1672b-400x284.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

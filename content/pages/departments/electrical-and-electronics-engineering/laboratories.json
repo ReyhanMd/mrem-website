@@ -1,0 +1,304 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/laboratories",
+  "wpId": 225638,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/electrical-and-electronics-engineering/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/laboratories/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-01-31T18:26:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ELECTRONICS & ELECTRICAL ENGINEERING"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>Sr.</strong><strong>No.</strong>",
+            "text": "Sr.No."
+          },
+          {
+            "html": "<strong>Name of the Lab</strong>",
+            "text": "Name of the Lab"
+          },
+          {
+            "html": "<strong>Equipment</strong> <strong>AVALABLE</strong>",
+            "text": "Equipment AVALABLE"
+          },
+          {
+            "html": "<strong>PHOTOS</strong>",
+            "text": "PHOTOS"
+          },
+          {
+            "html": "<strong>Manual<br> </strong>",
+            "text": "Manual"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1.",
+            "text": "1."
+          },
+          {
+            "html": "Basic Electrical Engineering Laboratory <strong>(SRK-003)</strong>",
+            "text": "Basic Electrical Engineering Laboratory (SRK-003)"
+          },
+          {
+            "html": "Regulated power supply Ammeters Voltmeters Function Generators Decade Resistance Box",
+            "text": "Regulated power supply Ammeters Voltmeters Function Generators Decade Resistance Box"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/BEE-LAB.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "2.",
+            "text": "2."
+          },
+          {
+            "html": "<strong>Electrical Machines Lab-I &amp; Electrical Machines-II</strong> <strong>(SRK-016)</strong>",
+            "text": "Electrical Machines Lab-I & Electrical Machines-II (SRK-016)"
+          },
+          {
+            "html": "Rectifier unit DC shunt motor with mechanical load DC compound motor with mechanical load DC shunt motor coupled to DC shunt generator DC shunt motor coupled to DC compound generator DC series motor coupled to DC series generator DC shunt motor coupled to DC series generator Ammeters Voltmeters Rheostats Tachometers",
+            "text": "Rectifier unit DC shunt motor with mechanical load DC compound motor with mechanical load DC shunt motor coupled to DC shunt generator DC shunt motor coupled to DC compound generator DC series motor coupled to DC series generator DC shunt motor coupled to DC series generator Ammeters Voltmeters Rheostats Tachometers"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "View",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "3.",
+            "text": "3."
+          },
+          {
+            "html": "<strong>Power System Lab</strong> <strong>(SRK-017)</strong>",
+            "text": "Power System Lab (SRK-017)"
+          },
+          {
+            "html": "Panel Board with meters 3 phase Auto transformer 3 winding Transformer 1 phase 0-260V transformer and IDMT relay Negative sequence relay Over voltage Relay,3-KVA Transformer Transmission line model with over current Relay",
+            "text": "Panel Board with meters 3 phase Auto transformer 3 winding Transformer 1 phase 0-260V transformer and IDMT relay Negative sequence relay Over voltage Relay,3-KVA Transformer Transmission line model with over current Relay"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/PS-LAB.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "4.",
+            "text": "4."
+          },
+          {
+            "html": "<strong>Electrical &amp; Electronics Design Lab</strong> <strong>(SRK-219)</strong>",
+            "text": "Electrical & Electronics Design Lab (SRK-219)"
+          },
+          {
+            "html": "Regulated power supply Analog to Digital converter kit Resistors Capacitors Inductors temperature sensors MCB kit Induction motor panel board",
+            "text": "Regulated power supply Analog to Digital converter kit Resistors Capacitors Inductors temperature sensors MCB kit Induction motor panel board"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/EED-lab-manual-LATEST-final-copy.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "5.",
+            "text": "5."
+          },
+          {
+            "html": "<strong>Measurements and Instrumentation Lab</strong> <strong>(SRK-216)</strong> <strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong>",
+            "text": "Measurements and Instrumentation Lab (SRK-216)"
+          },
+          {
+            "html": "Kelvin’s double bridge Dielectric oil testing kit Andersons bridge CT’s, LVDT kit Strain Gauge CRO",
+            "text": "Kelvin’s double bridge Dielectric oil testing kit Andersons bridge CT’s, LVDT kit Strain Gauge CRO"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/EMI-LAB-MANUAL-R22.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "6.",
+            "text": "6."
+          },
+          {
+            "html": "<strong>Control Systems Lab</strong> <strong>(SRK-218)</strong>",
+            "text": "Control Systems Lab (SRK-218)"
+          },
+          {
+            "html": "Time Response of Second order system Characteristics of synchros, Transfer Function of DC motor Kit DC servomotor Ac servomotor Magnetic Amplifier DC Generator Programmable Logic Controller Kelvin’s double bridge Dielectric oil testing kit Andersons bridge CT’s, LVDT kit Strain Gauge Transformers turns ratio kit",
+            "text": "Time Response of Second order system Characteristics of synchros, Transfer Function of DC motor Kit DC servomotor Ac servomotor Magnetic Amplifier DC Generator Programmable Logic Controller Kelvin’s double bridge Dielectric oil testing kit Andersons bridge CT’s, LVDT kit Strain Gauge Transformers turns ratio kit"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/CS-LAB_EE408PC_MREM_Medchal.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "<strong>7.</strong>",
+            "text": "7."
+          },
+          {
+            "html": "<strong>Electrical Circuits Lab</strong> <strong>(SRK-206)</strong>",
+            "text": "Electrical Circuits Lab (SRK-206)"
+          },
+          {
+            "html": "Regulated power supply Ammeters Voltmeters Function Generators Decade Resistance Box",
+            "text": "Regulated power supply Ammeters Voltmeters Function Generators Decade Resistance Box"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/1-2-ELECTRIC-CIRCUITS-ANALYSIS-LAB.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "8.",
+            "text": "8."
+          },
+          {
+            "html": "<strong>Power Electronics Lab</strong> <strong>(SRK-217)</strong>",
+            "text": "Power Electronics Lab (SRK-217)"
+          },
+          {
+            "html": "SCR IGBT&amp; MOSFET study kit Gate firing circuits for SCR Single phase AC voltage controller Single phase fully controlled bridge converter DC Jones chopper 1-φ Parallel inverter 1-φ Series inverter 1-φ Cyclo-converter 1-φ Half controlled converter CRO’s Regulated power supply Ammeters Voltmeters Multimeters Isolation Transformers center tapped transformers",
+            "text": "SCR IGBT& MOSFET study kit Gate firing circuits for SCR Single phase AC voltage controller Single phase fully controlled bridge converter DC Jones chopper 1-φ Parallel inverter 1-φ Series inverter 1-φ Cyclo-converter 1-φ Half controlled converter CRO’s Regulated power supply Ammeters Voltmeters Multimeters Isolation Transformers center tapped transformers"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/3-2-PE-LAB-MANUAL.pdf\">View</a>",
+            "text": "View"
+          }
+        ],
+        [
+          {
+            "html": "9.",
+            "text": "9."
+          },
+          {
+            "html": "<strong>&nbsp;&nbsp;</strong> <strong> Electrical Simulation tools and Power System Simulation Lab</strong> <strong>(SRK-222)</strong>",
+            "text": "Electrical Simulation tools and Power System Simulation Lab (SRK-222)"
+          },
+          {
+            "html": "1.Computers with Processor, 2.MATLAB &amp; SIMULINK open source software",
+            "text": "1.Computers with Processor, 2.MATLAB & SIMULINK open source software"
+          },
+          {
+            "html": "",
+            "text": ""
+          },
+          {
+            "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/EST-LAB-MANUAL-1-1.pdf\">View</a>",
+            "text": "View"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/BEE-LAB.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/PS-LAB.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/EED-lab-manual-LATEST-final-copy.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/EMI-LAB-MANUAL-R22.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/CS-LAB_EE408PC_MREM_Medchal.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/1-2-ELECTRIC-CIRCUITS-ANALYSIS-LAB.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/3-2-PE-LAB-MANUAL.pdf",
+      "label": "View",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/EST-LAB-MANUAL-1-1.pdf",
+      "label": "View",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

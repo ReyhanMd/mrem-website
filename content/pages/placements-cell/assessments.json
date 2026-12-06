@@ -1,0 +1,63 @@
+{
+  "key": "placements-cell/assessments",
+  "wpId": 226465,
+  "kind": "page",
+  "title": "Assessments",
+  "oldPath": "/placements-cell/assessments/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/assessments/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:42:18",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "As we understand that the assessments are a vital part in improving the students’ aptitude skills, we offer students an Interactive, learning-centric, user-friendly, robust test taking platform which gives immediate, insightful performance report with detailed explanation. We have experienced a huge improvement in the student’s aptitude skills after we exposed them to such Online Assessment System.",
+      "text": "As we understand that the assessments are a vital part in improving the students’ aptitude skills, we offer students an Interactive, learning-centric, user-friendly, robust test taking platform which gives immediate, insightful performance report with detailed explanation. We have experienced a huge improvement in the student’s aptitude skills after we exposed them to such Online Assessment System."
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "FEW ADVANTAGES OF ONLINE ASSESSMENT ARE"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<i></i>&nbsp;High quality tests are offered with varied difficulty levels",
+          "text": "High quality tests are offered with varied difficulty levels"
+        },
+        {
+          "html": "<i></i>&nbsp;Instant results for the students with in-depth analysis",
+          "text": "Instant results for the students with in-depth analysis"
+        },
+        {
+          "html": "<i></i>&nbsp;Explanatory answers are given for each question immediately after they finish the test",
+          "text": "Explanatory answers are given for each question immediately after they finish the test"
+        },
+        {
+          "html": "<i></i>&nbsp;Tailor made training programs can be designed according to the needs of the students based on the online performance reports generated after each test.",
+          "text": "Tailor made training programs can be designed according to the needs of the students based on the online performance reports generated after each test."
+        },
+        {
+          "html": "<i></i>&nbsp;Using mock electronic aptitude tests prepares students to get ready for any online test being conducted by any recruiting company. This gives ample exposure to students to face such kind of online tests.",
+          "text": "Using mock electronic aptitude tests prepares students to get ready for any online test being conducted by any recruiting company. This gives ample exposure to students to face such kind of online tests."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

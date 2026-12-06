@@ -1,0 +1,32 @@
+{
+  "key": "criteria-1-7",
+  "wpId": 229687,
+  "kind": "page",
+  "title": "Criteria 1-7",
+  "oldPath": "/criteria-1-7/",
+  "sourceUrl": "https://mrem.ac.in/criteria-1-7/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-05-22T09:21:34",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Criteria 1-7"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

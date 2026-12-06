@@ -1,0 +1,44 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/meeting-index",
+  "wpId": 232540,
+  "kind": "page",
+  "title": "Meeting Index",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/meeting-index/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/meeting-index/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-11-23T18:45:29",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0001-scaled.jpg",
+      "alt": "IQAC 1"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0002-scaled.jpg",
+      "alt": "IQAC 2"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0001-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0002-scaled.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

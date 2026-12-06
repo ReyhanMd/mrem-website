@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/class-room",
+  "wpId": 233064,
+  "kind": "page",
+  "title": "Class Room",
+  "oldPath": "/virtual-tour/class-room/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/class-room/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:33:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749231189237!6m8!1m7!1sCAoSHENJQUJJaEFEeWNLenpqYUNYV2ZEYjE4QUNWU0w.!2m2!1d17.6329215484018!2d78.50594028707526!3f165.13!4f-4.510000000000005!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

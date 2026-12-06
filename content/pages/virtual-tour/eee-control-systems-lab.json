@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/eee-control-systems-lab",
+  "wpId": 233031,
+  "kind": "page",
+  "title": "EEE Control Systems Lab",
+  "oldPath": "/virtual-tour/eee-control-systems-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/eee-control-systems-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:00:35",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749229210661!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYmwwQUNZc2o.!2m2!1d17.63288678749688!2d78.50597392384417!3f17.1!4f-1.9599999999999937!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

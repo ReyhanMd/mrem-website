@@ -1,0 +1,183 @@
+{
+  "key": "departments/cse-aiml/laboratories",
+  "wpId": 225501,
+  "kind": "page",
+  "title": "Laboratories",
+  "oldPath": "/departments/cse-aiml/laboratories/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/laboratories/",
+  "parentKey": "departments/cse-aiml",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-aiml",
+      "title": "CSE – AI&ML"
+    }
+  ],
+  "modified": "2022-08-16T09:55:55",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CSE (AIML)"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "NAME OF THE LAB",
+            "text": "NAME OF THE LAB"
+          },
+          {
+            "html": "Lab Configuration",
+            "text": "Lab Configuration"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "SRK 007 LAB",
+            "text": "SRK 007 LAB"
+          },
+          {
+            "html": "Total Number of Clients : 30 IBM Think Centre Configuration : Processor Pentium – IV @ 2.8 GHz, 256 MB RAM, 80 GB SATA Hard disk, CD ROM, 15” CRT Monitor, keyboard, Optical Mouse",
+            "text": "Total Number of Clients : 30 IBM Think Centre Configuration : Processor Pentium – IV @ 2.8 GHz, 256 MB RAM, 80 GB SATA Hard disk, CD ROM, 15” CRT Monitor, keyboard, Optical Mouse"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "SRK 007/A LAB",
+            "text": "SRK 007/A LAB"
+          },
+          {
+            "html": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor",
+            "text": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "SRK 008 LAB",
+            "text": "SRK 008 LAB"
+          },
+          {
+            "html": "Number of Clients: 30 Configuration:Lenovo 3156AS4: Intel Core i3 -2120 Processor,4GB DDR3 RAM,250 GB Hard disk, Intel HD Graphics,18’’ LED Monitor",
+            "text": "Number of Clients: 30 Configuration:Lenovo 3156AS4: Intel Core i3 -2120 Processor,4GB DDR3 RAM,250 GB Hard disk, Intel HD Graphics,18’’ LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "SRK 103 LAB",
+            "text": "SRK 103 LAB"
+          },
+          {
+            "html": "Number of Clients: 30 System Configuration: Lenovo 3156AS4: Intel Pentium 32 -2120 Processor, 2GB DDR3 RAM, 500 GB Hard disk, Intel HD Graphics,17’’ LED Monitor",
+            "text": "Number of Clients: 30 System Configuration: Lenovo 3156AS4: Intel Pentium 32 -2120 Processor, 2GB DDR3 RAM, 500 GB Hard disk, Intel HD Graphics,17’’ LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "SRK 115 LAB",
+            "text": "SRK 115 LAB"
+          },
+          {
+            "html": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM,",
+            "text": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM,"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "SRK 116 LAB",
+            "text": "SRK 116 LAB"
+          },
+          {
+            "html": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM, Dot Matrix Printer",
+            "text": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM, Dot Matrix Printer"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "SRK 224 LAB",
+            "text": "SRK 224 LAB"
+          },
+          {
+            "html": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor",
+            "text": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "SRK 107A LAB",
+            "text": "SRK 107A LAB"
+          },
+          {
+            "html": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor",
+            "text": "Number of Clients : 30 Lenovo Configuration : Intel Dual Core CPU, 2 GB DDR3 RAM, 320GB Hard disk, LG LED Monitor"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "APJ 119 LAB",
+            "text": "APJ 119 LAB"
+          },
+          {
+            "html": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM, Dot Matrix Printer",
+            "text": "Number of Clients : 30 System Configuration: Wipro Pentium-IV, 1.60Ghz Dual Core, 80GB HDD, 2GB RAM, Dot Matrix Printer"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

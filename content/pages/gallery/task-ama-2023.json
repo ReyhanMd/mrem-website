@@ -1,0 +1,43 @@
+{
+  "key": "gallery/task-ama-2023",
+  "wpId": 228819,
+  "kind": "page",
+  "title": "Task AMA 2023",
+  "oldPath": "/gallery/task-ama-2023/",
+  "sourceUrl": "https://mrem.ac.in/gallery/task-ama-2023/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:20:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong>&nbsp;<a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/20230125_101537AMByGPSMapCamera-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/20230125_104551amByGPSMapCamera-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1487-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1489-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1491-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

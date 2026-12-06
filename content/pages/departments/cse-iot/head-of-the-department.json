@@ -1,0 +1,53 @@
+{
+  "key": "departments/cse-iot/head-of-the-department",
+  "wpId": 225565,
+  "kind": "page",
+  "title": "Head of the department",
+  "oldPath": "/departments/cse-iot/head-of-the-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-iot/head-of-the-department/",
+  "parentKey": "departments/cse-iot",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-iot",
+      "title": "Computer Science & Engineering (Internet of Things-IoT)"
+    }
+  ],
+  "modified": "2024-01-30T09:14:57",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-10-at-22.48.45.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "BATHULU PAVITHRA"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>M.TECH</strong>",
+      "text": "M.TECH"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Assistant Professor</strong>",
+      "text": "Assistant Professor"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-10-at-22.48.45.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

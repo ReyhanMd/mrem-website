@@ -1,0 +1,38 @@
+{
+  "key": "research-development-cell/policy",
+  "wpId": 232475,
+  "kind": "page",
+  "title": "Policy",
+  "oldPath": "/research-development-cell/policy/",
+  "sourceUrl": "https://mrem.ac.in/research-development-cell/policy/",
+  "parentKey": "research-development-cell",
+  "breadcrumbs": [
+    {
+      "key": "research-development-cell",
+      "title": "Research & Development Cell"
+    }
+  ],
+  "modified": "2024-11-24T06:19:36",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/research-and-development_removed.pdf\">VIEW DOCUMENT</a>",
+      "text": "VIEW DOCUMENT"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/research-and-development_removed.pdf",
+      "label": "VIEW DOCUMENT",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

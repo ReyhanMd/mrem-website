@@ -1,0 +1,2558 @@
+[
+  {
+    "key": "",
+    "title": "HOME",
+    "path": "/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college",
+    "title": "ABOUT COLLEGE",
+    "path": "/about-college/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/about",
+    "title": "About",
+    "path": "/about-college/about/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/about-chairman",
+    "title": "Chairman",
+    "path": "/about-college/about-chairman/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/about-governing-body",
+    "title": "Governing Body",
+    "path": "/about-college/about-governing-body/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/about-principal",
+    "title": "Principal",
+    "path": "/about-college/about-principal/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/about-secretary",
+    "title": "Secretary",
+    "path": "/about-college/about-secretary/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/director-finance-accounts",
+    "title": "Director – Finance & Accounts",
+    "path": "/about-college/director-finance-accounts/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/director-training-and-placements",
+    "title": "Director-Training and Placements",
+    "path": "/about-college/director-training-and-placements/",
+    "kind": "page"
+  },
+  {
+    "key": "about-college/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/about-college/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "academics",
+    "title": "ACADEMICS",
+    "path": "/academics/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/academic-calendar",
+    "title": "Academic Calendar",
+    "path": "/academics/academic-calendar/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/affiliations",
+    "title": "Affiliations",
+    "path": "/academics/affiliations/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell",
+    "title": "IQAC – Internal Quality Assessment Cell",
+    "path": "/academics/iqac-internal-quality-assessment-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/functions",
+    "title": "Functions",
+    "path": "/academics/iqac-internal-quality-assessment-cell/functions/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/iqac-coordinator",
+    "title": "IQAC Coordinator",
+    "path": "/academics/iqac-internal-quality-assessment-cell/iqac-coordinator/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/iqac-manual",
+    "title": "IQAC Manual",
+    "path": "/academics/iqac-internal-quality-assessment-cell/iqac-manual/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/meeting-index",
+    "title": "Meeting Index",
+    "path": "/academics/iqac-internal-quality-assessment-cell/meeting-index/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/members",
+    "title": "Members",
+    "path": "/academics/iqac-internal-quality-assessment-cell/members/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/mission",
+    "title": "Mission",
+    "path": "/academics/iqac-internal-quality-assessment-cell/mission/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/objectives",
+    "title": "Objectives",
+    "path": "/academics/iqac-internal-quality-assessment-cell/objectives/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/quality-policy",
+    "title": "Quality Policy",
+    "path": "/academics/iqac-internal-quality-assessment-cell/quality-policy/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/iqac-internal-quality-assessment-cell/vision",
+    "title": "Vision",
+    "path": "/academics/iqac-internal-quality-assessment-cell/vision/",
+    "kind": "page"
+  },
+  {
+    "key": "academics/syllabi",
+    "title": "Syllabi",
+    "path": "/academics/syllabi/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions",
+    "title": "ADMISSIONS",
+    "path": "/admissions/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions/admission-process",
+    "title": "ADMISSION Process",
+    "path": "/admissions/admission-process/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions/admissions",
+    "title": "Admissions",
+    "path": "/admissions/admissions/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions/courses-offered",
+    "title": "Courses Offered",
+    "path": "/admissions/courses-offered/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions/fee-structure",
+    "title": "Fee Structure",
+    "path": "/admissions/fee-structure/",
+    "kind": "page"
+  },
+  {
+    "key": "admissions2023",
+    "title": "Admissions2023",
+    "path": "/admissions2023/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni",
+    "title": "Alumni",
+    "path": "/alumni/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/about-alumni-association",
+    "title": "About Alumni Association",
+    "path": "/alumni/about-alumni-association/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/about-alumni-association-2",
+    "title": "About Alumni Association",
+    "path": "/alumni/about-alumni-association-2/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/alumni-activities",
+    "title": "Alumni Activities",
+    "path": "/alumni/alumni-activities/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/alumni-aims-and-objectives",
+    "title": "Alumni Aims and Objectives",
+    "path": "/alumni/alumni-aims-and-objectives/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/alumni-association-members",
+    "title": "Alumni Association Members",
+    "path": "/alumni/alumni-association-members/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/alumni-minutes",
+    "title": "Alumni Minutes",
+    "path": "/alumni/alumni-minutes/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/alumni-registration-survey",
+    "title": "Alumni Registration Survey",
+    "path": "/alumni/alumni-registration-survey/",
+    "kind": "page"
+  },
+  {
+    "key": "alumni/annual-alumni-meets",
+    "title": "Annual Alumni Meets",
+    "path": "/alumni/annual-alumni-meets/",
+    "kind": "page"
+  },
+  {
+    "key": "annual-report-for-the-celebration-events",
+    "title": "Annual Report for the Celebration & Events",
+    "path": "/annual-report-for-the-celebration-events/",
+    "kind": "page"
+  },
+  {
+    "key": "arena-2k23",
+    "title": "Arena 2K23",
+    "path": "/arena-2k23/",
+    "kind": "page"
+  },
+  {
+    "key": "audit-statement",
+    "title": "IT Returns and Audit Reports",
+    "path": "/audit-statement/",
+    "kind": "page"
+  },
+  {
+    "key": "best-practices",
+    "title": "Best Practices",
+    "path": "/best-practices/",
+    "kind": "page"
+  },
+  {
+    "key": "capacty-building-and-skills-enhancement",
+    "title": "Capacty Building and Skills Enhancement",
+    "path": "/capacty-building-and-skills-enhancement/",
+    "kind": "page"
+  },
+  {
+    "key": "careers-mrem",
+    "title": "Careers @ MREM",
+    "path": "/careers-mrem/",
+    "kind": "page"
+  },
+  {
+    "key": "code-of-conduct",
+    "title": "Code of Conduct",
+    "path": "/code-of-conduct/",
+    "kind": "page"
+  },
+  {
+    "key": "contact",
+    "title": "CONTACT",
+    "path": "/contact/",
+    "kind": "page"
+  },
+  {
+    "key": "courses_offered/computer-science-and-engineering",
+    "title": "Computer Science and Engineering",
+    "path": "/courses_offered/computer-science-and-engineering/",
+    "kind": "course"
+  },
+  {
+    "key": "courses_offered/computer-science-and-engineeringiot",
+    "title": "Computer Science and Engineering(IoT)",
+    "path": "/courses_offered/computer-science-and-engineeringiot/",
+    "kind": "course"
+  },
+  {
+    "key": "courses_offered/computer-science-engineeringdata-science",
+    "title": "Computer Science & Engineering(Data Science)",
+    "path": "/courses_offered/computer-science-engineeringdata-science/",
+    "kind": "course"
+  },
+  {
+    "key": "criteria-1-7",
+    "title": "Criteria 1-7",
+    "path": "/criteria-1-7/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-1-7/criteria-1",
+    "title": "Criteria -1",
+    "path": "/criteria-1-7/criteria-1/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-2",
+    "title": "Criteria -2",
+    "path": "/criteria-2/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-3",
+    "title": "Criteria -3",
+    "path": "/criteria-3/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-4",
+    "title": "Criteria -4",
+    "path": "/criteria-4/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-5",
+    "title": "Criteria -5",
+    "path": "/criteria-5/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-6",
+    "title": "Criteria -6",
+    "path": "/criteria-6/",
+    "kind": "page"
+  },
+  {
+    "key": "criteria-7",
+    "title": "Criteria -7",
+    "path": "/criteria-7/",
+    "kind": "page"
+  },
+  {
+    "key": "departments",
+    "title": "DEPARTMENTS",
+    "path": "/departments/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering",
+    "title": "CIVIL Engineering",
+    "path": "/departments/civil-engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/about-department",
+    "title": "About Department",
+    "path": "/departments/civil-engineering/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/achievements",
+    "title": "Achievements",
+    "path": "/departments/civil-engineering/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/civil-engineering/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/course-outcomes-cos",
+    "title": "CE – Course Outcomes (COs)",
+    "path": "/departments/civil-engineering/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/civil-engineering/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/civil-engineering/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/civil-engineering/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/civil-engineering/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/civil-engineering/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/civil-engineering/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/civil-engineering/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/civil-engineering/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering",
+    "title": "Computer Science and Engineering",
+    "path": "/departments/computer-science-and-engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/about-department",
+    "title": "About Department",
+    "path": "/departments/computer-science-and-engineering/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/achievements",
+    "title": "Achievements",
+    "path": "/departments/computer-science-and-engineering/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/computer-science-and-engineering/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/course-outcomes-cos",
+    "title": "CSE – Course Outcomes (COs)",
+    "path": "/departments/computer-science-and-engineering/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/computer-science-and-engineering/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/computer-science-and-engineering/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/computer-science-and-engineering/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/computer-science-and-engineering/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/innovations-in-teaching-2",
+    "title": "Innovations in Teaching-CSE",
+    "path": "/departments/computer-science-and-engineering/innovations-in-teaching-2/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/computer-science-and-engineering/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/computer-science-and-engineering/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/computer-science-and-engineering/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/computer-science-and-engineering/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml",
+    "title": "CSE – AI&ML",
+    "path": "/departments/cse-aiml/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/about-department",
+    "title": "About Department",
+    "path": "/departments/cse-aiml/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/achievements",
+    "title": "Achievements",
+    "path": "/departments/cse-aiml/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/cse-aiml/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/course-outcomes-cos",
+    "title": "AIML – Course Outcomes (COs)",
+    "path": "/departments/cse-aiml/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/cse-aiml/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/cse-aiml/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/cse-aiml/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/cse-aiml/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/cse-aiml/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/cse-aiml/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-aiml/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/cse-aiml/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security",
+    "title": "CSE – Cyber Security",
+    "path": "/departments/cse-cyber-security/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/about-department",
+    "title": "About Department",
+    "path": "/departments/cse-cyber-security/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/achievements",
+    "title": "Achievements",
+    "path": "/departments/cse-cyber-security/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/cse-cyber-security/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/course-outcomes-cos",
+    "title": "Course Outcomes (COs)",
+    "path": "/departments/cse-cyber-security/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/cse-cyber-security/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/cse-cyber-security/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/cse-cyber-security/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/cse-cyber-security/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/cse-cyber-security/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-cyber-security/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/cse-cyber-security/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science",
+    "title": "CSE – Data Science",
+    "path": "/departments/cse-data-science/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/about-department",
+    "title": "About Department",
+    "path": "/departments/cse-data-science/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/achievements",
+    "title": "Achievements",
+    "path": "/departments/cse-data-science/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/cse-data-science/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/course-outcomes-cos",
+    "title": "DS – Course Outcomes (COs)",
+    "path": "/departments/cse-data-science/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/cse-data-science/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/cse-data-science/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/cse-data-science/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/cse-data-science/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/cse-data-science/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/cse-data-science/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-data-science/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/cse-data-science/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot",
+    "title": "Computer Science & Engineering (Internet of Things-IoT)",
+    "path": "/departments/cse-iot/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/about-department",
+    "title": "About Department",
+    "path": "/departments/cse-iot/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/achievements",
+    "title": "Achievements",
+    "path": "/departments/cse-iot/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/cse-iot/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/cse-iot/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/cse-iot/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/cse-iot/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/cse-iot/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/cse-iot/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/cse-iot/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering",
+    "title": "Electrical and Electronics Engineering",
+    "path": "/departments/electrical-and-electronics-engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/about-department",
+    "title": "About Department",
+    "path": "/departments/electrical-and-electronics-engineering/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/achievements",
+    "title": "Achievements",
+    "path": "/departments/electrical-and-electronics-engineering/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/electrical-and-electronics-engineering/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/course-outcomes-cos",
+    "title": "EEE – Course Outcomes (COs)",
+    "path": "/departments/electrical-and-electronics-engineering/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/electrical-and-electronics-engineering/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/department-newsletter-magazine",
+    "title": "Department Newsletter & Magazine",
+    "path": "/departments/electrical-and-electronics-engineering/department-newsletter-magazine/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/events-fests",
+    "title": "Events & Fests",
+    "path": "/departments/electrical-and-electronics-engineering/events-fests/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/electrical-and-electronics-engineering/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/electrical-and-electronics-engineering/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/electrical-and-electronics-engineering/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/electrical-and-electronics-engineering/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/newsletter",
+    "title": "Newsletter",
+    "path": "/departments/electrical-and-electronics-engineering/newsletter/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/electrical-and-electronics-engineering/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/product-development",
+    "title": "Product Development",
+    "path": "/departments/electrical-and-electronics-engineering/product-development/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/research-and-consultancy-mous",
+    "title": "MoU’s  & Research Publications",
+    "path": "/departments/electrical-and-electronics-engineering/research-and-consultancy-mous/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/swyam-and-moocs",
+    "title": "SWAYAM AND MOOCS",
+    "path": "/departments/electrical-and-electronics-engineering/swyam-and-moocs/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/electrical-and-electronics-engineering/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electrical-and-electronics-engineering/workshops",
+    "title": "Workshops",
+    "path": "/departments/electrical-and-electronics-engineering/workshops/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering",
+    "title": "Electronics & Communications Engineering",
+    "path": "/departments/electronics-communications-engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/about-department",
+    "title": "About Department",
+    "path": "/departments/electronics-communications-engineering/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/achievements",
+    "title": "Achievements",
+    "path": "/departments/electronics-communications-engineering/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/electronics-communications-engineering/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/course-outcomes-cos",
+    "title": "ECE – Course Outcomes (COs)",
+    "path": "/departments/electronics-communications-engineering/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/electronics-communications-engineering/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/electronics-communications-engineering/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/electronics-communications-engineering/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/electronics-communications-engineering/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/electronics-communications-engineering/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/electronics-communications-engineering/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/electronics-communications-engineering/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/electronics-communications-engineering/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences",
+    "title": "Humanities & Sciences",
+    "path": "/departments/humanities-sciences/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/about-department",
+    "title": "About Department",
+    "path": "/departments/humanities-sciences/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/achievements",
+    "title": "Achievements",
+    "path": "/departments/humanities-sciences/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/humanities-sciences/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/course-outcomes-cos",
+    "title": "HS – Course Outcomes (COs)",
+    "path": "/departments/humanities-sciences/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/humanities-sciences/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/head-of-the-department",
+    "title": "Head of the Department",
+    "path": "/departments/humanities-sciences/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/humanities-sciences/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/humanities-sciences/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/humanities-sciences/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/humanities-sciences/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/humanities-sciences/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology",
+    "title": "Information Technology",
+    "path": "/departments/information-technology/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/about-department",
+    "title": "About Department",
+    "path": "/departments/information-technology/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/achievements",
+    "title": "Achievements",
+    "path": "/departments/information-technology/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/information-technology/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/course-outcomes-cos",
+    "title": "IT – Course Outcomes (COs)",
+    "path": "/departments/information-technology/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/information-technology/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/information-technology/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/information-technology/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/information-technology/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/information-technology/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/peos-pos-psos",
+    "title": "PEOs, POs & PSOs",
+    "path": "/departments/information-technology/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/information-technology/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/information-technology/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba",
+    "title": "Master of Business Administration (MBA)",
+    "path": "/departments/master-of-business-administration-mba/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/about-department",
+    "title": "About Department",
+    "path": "/departments/master-of-business-administration-mba/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/achievements",
+    "title": "Achievements",
+    "path": "/departments/master-of-business-administration-mba/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/master-of-business-administration-mba/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/course-outcomes-cos",
+    "title": "MBA – Course Outcomes (COs)",
+    "path": "/departments/master-of-business-administration-mba/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/master-of-business-administration-mba/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/master-of-business-administration-mba/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/head-of-the-department",
+    "title": "Head of the Department",
+    "path": "/departments/master-of-business-administration-mba/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/master-of-business-administration-mba/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/master-of-business-administration-mba/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/peos-pos-psos",
+    "title": "PEO’S, PO’S & PSO’S",
+    "path": "/departments/master-of-business-administration-mba/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/master-of-business-administration-mba/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/master-of-business-administration-mba/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering",
+    "title": "Mechanical Engineering",
+    "path": "/departments/mechanical-engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/about-department",
+    "title": "About Department",
+    "path": "/departments/mechanical-engineering/about-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/achievements",
+    "title": "Achievements",
+    "path": "/departments/mechanical-engineering/achievements/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/class-coordinators",
+    "title": "Class Coordinators",
+    "path": "/departments/mechanical-engineering/class-coordinators/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/course-outcomes-cos",
+    "title": "ME – Course Outcomes (COs)",
+    "path": "/departments/mechanical-engineering/course-outcomes-cos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/curriculum-planning",
+    "title": "Curriculum Planning",
+    "path": "/departments/mechanical-engineering/curriculum-planning/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/faculty-profiles",
+    "title": "Faculty",
+    "path": "/departments/mechanical-engineering/faculty-profiles/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/head-of-the-department",
+    "title": "Head of the department",
+    "path": "/departments/mechanical-engineering/head-of-the-department/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/innovations-in-teaching",
+    "title": "Innovations in Teaching",
+    "path": "/departments/mechanical-engineering/innovations-in-teaching/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/laboratories",
+    "title": "Laboratories",
+    "path": "/departments/mechanical-engineering/laboratories/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/peos-pos-psos",
+    "title": "PEOs, POs& PSOs",
+    "path": "/departments/mechanical-engineering/peos-pos-psos/",
+    "kind": "page"
+  },
+  {
+    "key": "departments/mechanical-engineering/vision-mission",
+    "title": "Vision & Mission",
+    "path": "/departments/mechanical-engineering/vision-mission/",
+    "kind": "page"
+  },
+  {
+    "key": "disabled-friendly-campus",
+    "title": "Disabled friendly Campus",
+    "path": "/disabled-friendly-campus/",
+    "kind": "page"
+  },
+  {
+    "key": "divi-login-designer",
+    "title": "Divi Login Designer",
+    "path": "/divi-login-designer/",
+    "kind": "page"
+  },
+  {
+    "key": "downloads",
+    "title": "DOWNLOADS",
+    "path": "/downloads/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification",
+    "title": "DVV Clarification",
+    "path": "/dvv-clarification/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-1",
+    "title": "Criteria 1.",
+    "path": "/dvv-clarification/criteria-1/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-2",
+    "title": "Criteria-2.",
+    "path": "/dvv-clarification/criteria-2/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-3",
+    "title": "Criteria-3.",
+    "path": "/dvv-clarification/criteria-3/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-4",
+    "title": "Criteria-4.",
+    "path": "/dvv-clarification/criteria-4/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-5",
+    "title": "Criteria-5.",
+    "path": "/dvv-clarification/criteria-5/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-6",
+    "title": "Criteria-6.",
+    "path": "/dvv-clarification/criteria-6/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/criteria-7",
+    "title": "Criteria-7.",
+    "path": "/dvv-clarification/criteria-7/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/extended-profile",
+    "title": "Extended Profile.",
+    "path": "/dvv-clarification/extended-profile/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/extended-profile/criteria-1",
+    "title": "Criteria-1..",
+    "path": "/dvv-clarification/extended-profile/criteria-1/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/extended-profile/criteria-2",
+    "title": "Criteria-2..",
+    "path": "/dvv-clarification/extended-profile/criteria-2/",
+    "kind": "page"
+  },
+  {
+    "key": "dvv-clarification/extended-profile/criteria-3",
+    "title": "Criteria-3..",
+    "path": "/dvv-clarification/extended-profile/criteria-3/",
+    "kind": "page"
+  },
+  {
+    "key": "ecstasy-2k22",
+    "title": "ECSTASY-2K22",
+    "path": "/ecstasy-2k22/",
+    "kind": "post"
+  },
+  {
+    "key": "environmental-promotional-activities-beyond-the-campus",
+    "title": "Environmental promotional activities beyond the campus",
+    "path": "/environmental-promotional-activities-beyond-the-campus/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section",
+    "title": "EXAM SECTION",
+    "path": "/exam-section/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/academic-calendar",
+    "title": "Academic Calendar",
+    "path": "/exam-section/academic-calendar/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/academic-regulations",
+    "title": "Academic Regulations",
+    "path": "/exam-section/academic-regulations/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/coe",
+    "title": "Controller of Examinations",
+    "path": "/exam-section/coe/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/consolidated-internal-marks",
+    "title": "Consolidated Internal Marks",
+    "path": "/exam-section/consolidated-internal-marks/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/exam-applications",
+    "title": "Exam Applications",
+    "path": "/exam-section/exam-applications/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/exam-fee",
+    "title": "Exam Fee",
+    "path": "/exam-section/exam-fee/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/exam-results",
+    "title": "Exam Results",
+    "path": "/exam-section/exam-results/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/exam-schedules",
+    "title": "Exam Schedules",
+    "path": "/exam-section/exam-schedules/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/exams-and-results-committee",
+    "title": "Exams and Results Committee",
+    "path": "/exam-section/exams-and-results-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/nominal-rolls",
+    "title": "Nominal Rolls",
+    "path": "/exam-section/nominal-rolls/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/nominal-rolls/b-tech",
+    "title": "B.Tech",
+    "path": "/exam-section/nominal-rolls/b-tech/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/nominal-rolls/mba",
+    "title": "MBA",
+    "path": "/exam-section/nominal-rolls/mba/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/notifications",
+    "title": "Notifications",
+    "path": "/exam-section/notifications/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/previous-question-papers",
+    "title": "Previous Question Papers",
+    "path": "/exam-section/previous-question-papers/",
+    "kind": "page"
+  },
+  {
+    "key": "exam-section/syllabus",
+    "title": "Syllabus",
+    "path": "/exam-section/syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "extended-profile",
+    "title": "Extended Profile",
+    "path": "/extended-profile/",
+    "kind": "page"
+  },
+  {
+    "key": "facilities",
+    "title": "FACILITIES",
+    "path": "/facilities/",
+    "kind": "page"
+  },
+  {
+    "key": "facilities/gym",
+    "title": "Gym",
+    "path": "/facilities/gym/",
+    "kind": "page"
+  },
+  {
+    "key": "facilities/ncc",
+    "title": "NCC",
+    "path": "/facilities/ncc/",
+    "kind": "page"
+  },
+  {
+    "key": "facilities/nss",
+    "title": "NSS",
+    "path": "/facilities/nss/",
+    "kind": "page"
+  },
+  {
+    "key": "farewell-signature-day",
+    "title": "2 Day Workshop on Web Application Development for Entrepreneurship",
+    "path": "/farewell-signature-day/",
+    "kind": "post"
+  },
+  {
+    "key": "gallery",
+    "title": "Gallery",
+    "path": "/gallery/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/alumni-meet-2024",
+    "title": "Alumni Meet 2024",
+    "path": "/gallery/alumni-meet-2024/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/annual",
+    "title": "Annual Day",
+    "path": "/gallery/annual/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/blood-dotation-camp-by-rotary-club",
+    "title": "Blood Dotation Camp by Rotary Club",
+    "path": "/gallery/blood-dotation-camp-by-rotary-club/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/freshers-day-2024",
+    "title": "Freshers Day 2024",
+    "path": "/gallery/freshers-day-2024/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/graduation-day",
+    "title": "Graduation Day",
+    "path": "/gallery/graduation-day/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/gym-indoor-sports",
+    "title": "Gym & Indoor Sports",
+    "path": "/gallery/gym-indoor-sports/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/ignite-24",
+    "title": "Ignite 24",
+    "path": "/gallery/ignite-24/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/independence-day-2023",
+    "title": "Independence Day 2023",
+    "path": "/gallery/independence-day-2023/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/international-womens-day-2024",
+    "title": "International women’s Day 2024",
+    "path": "/gallery/international-womens-day-2024/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/iqac",
+    "title": "IQAC",
+    "path": "/gallery/iqac/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/medical-cell",
+    "title": "Medical Cell",
+    "path": "/gallery/medical-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/republic-day-2026",
+    "title": "Republic Day 2026",
+    "path": "/gallery/republic-day-2026/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/symphonia-2k24",
+    "title": "Symphonia 2k24",
+    "path": "/gallery/symphonia-2k24/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/task-ama-2023",
+    "title": "Task AMA 2023",
+    "path": "/gallery/task-ama-2023/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/techsphere-2k23",
+    "title": "Techsphere 2K23",
+    "path": "/gallery/techsphere-2k23/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/womens-day-2023",
+    "title": "Womens Day 2023",
+    "path": "/gallery/womens-day-2023/",
+    "kind": "page"
+  },
+  {
+    "key": "gallery/yoga-day-2024",
+    "title": "Yoga Day 2024",
+    "path": "/gallery/yoga-day-2024/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center",
+    "title": "Incubation Center",
+    "path": "/incubation-center/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/cell-activities",
+    "title": "Cell Activities",
+    "path": "/incubation-center/cell-activities/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/cell-co-ordinator",
+    "title": "Cell Co-ordinator",
+    "path": "/incubation-center/cell-co-ordinator/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/commitee",
+    "title": "Commitee",
+    "path": "/incubation-center/commitee/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/introduction",
+    "title": "Introduction",
+    "path": "/incubation-center/introduction/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/key-activities",
+    "title": "Key Activities",
+    "path": "/incubation-center/key-activities/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/mission",
+    "title": "Mission",
+    "path": "/incubation-center/mission/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/objectives",
+    "title": "Objectives",
+    "path": "/incubation-center/objectives/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/policies",
+    "title": "Policies",
+    "path": "/incubation-center/policies/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/progress-chart",
+    "title": "Progress Chart",
+    "path": "/incubation-center/progress-chart/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/screening-procedure",
+    "title": "Screening Procedure",
+    "path": "/incubation-center/screening-procedure/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/startups",
+    "title": "Startups",
+    "path": "/incubation-center/startups/",
+    "kind": "page"
+  },
+  {
+    "key": "incubation-center/vision",
+    "title": "Vision",
+    "path": "/incubation-center/vision/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure",
+    "title": "INFRASTRUCTURE",
+    "path": "/infrastructure/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/admin-office",
+    "title": "Hostels",
+    "path": "/infrastructure/admin-office/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library",
+    "title": "Library",
+    "path": "/infrastructure/library/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/collection",
+    "title": "Collection",
+    "path": "/infrastructure/library/collection/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/delnet",
+    "title": "Delnet",
+    "path": "/infrastructure/library/delnet/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/e-resources",
+    "title": "E Resources",
+    "path": "/infrastructure/library/e-resources/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/gallery",
+    "title": "Gallery",
+    "path": "/infrastructure/library/gallery/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/library-committee",
+    "title": "Library Committee",
+    "path": "/infrastructure/library/library-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/ndli-club",
+    "title": "NDLI Club",
+    "path": "/infrastructure/library/ndli-club/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/opac",
+    "title": "OPAC",
+    "path": "/infrastructure/library/opac/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/rules",
+    "title": "Rules & Regulations",
+    "path": "/infrastructure/library/rules/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/library/staff",
+    "title": "Staff",
+    "path": "/infrastructure/library/staff/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/medical-centre",
+    "title": "Medical Centre",
+    "path": "/infrastructure/medical-centre/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/seminar-halls",
+    "title": "Seminar Halls",
+    "path": "/infrastructure/seminar-halls/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/transport",
+    "title": "Transport",
+    "path": "/infrastructure/transport/",
+    "kind": "page"
+  },
+  {
+    "key": "infrastructure/wifi-enabled-campus",
+    "title": "WiFi Enabled Campus",
+    "path": "/infrastructure/wifi-enabled-campus/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees",
+    "title": "Institutional Bodies & Committees",
+    "path": "/institutional-bodies-committees/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees",
+    "title": "Institutional Committees",
+    "path": "/institutional-bodies-committees/institutional-committees/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/academic-planning-committee",
+    "title": "Academic Planning Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/academic-planning-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/all-committees",
+    "title": "All Committees",
+    "path": "/institutional-bodies-committees/institutional-committees/all-committees/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/anti-ragging",
+    "title": "Anti-Ragging",
+    "path": "/institutional-bodies-committees/institutional-committees/anti-ragging/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/bos",
+    "title": "BOS",
+    "path": "/institutional-bodies-committees/institutional-committees/bos/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/canteen-advisory-committee",
+    "title": "Canteen Advisory Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/canteen-advisory-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee",
+    "title": "Cultural and Technical Events Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/cultural-and-technical-events-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/finance-committee",
+    "title": "Finance Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/finance-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/gob",
+    "title": "GOB",
+    "path": "/institutional-bodies-committees/institutional-committees/gob/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/grievance-redressal-committee",
+    "title": "Grievance Redressal Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/grievance-redressal-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee",
+    "title": "ICC – Internal Complaint Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/icc-internal-complaint-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/iiic",
+    "title": "IIIC",
+    "path": "/institutional-bodies-committees/institutional-committees/iiic/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee",
+    "title": "News Letter and Magazine Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/rti-committee",
+    "title": "RTI Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/rti-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/scst-committee",
+    "title": "SC&ST Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/scst-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/sports-committee",
+    "title": "Sports Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/sports-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/transport-committee",
+    "title": "Transport Committee",
+    "path": "/institutional-bodies-committees/institutional-committees/transport-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/institutional-committees/women-protection-cell",
+    "title": "Women Protection Cell",
+    "path": "/institutional-bodies-committees/institutional-committees/women-protection-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies",
+    "title": "Professional Bodies",
+    "path": "/institutional-bodies-committees/professional-bodies/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/csi-chapter",
+    "title": "CSI Chapter",
+    "path": "/institutional-bodies-committees/professional-bodies/csi-chapter/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/hma",
+    "title": "HMA",
+    "path": "/institutional-bodies-committees/professional-bodies/hma/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/ici",
+    "title": "ICI",
+    "path": "/institutional-bodies-committees/professional-bodies/ici/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/ieee",
+    "title": "IEEE",
+    "path": "/institutional-bodies-committees/professional-bodies/ieee/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/iete",
+    "title": "IETE",
+    "path": "/institutional-bodies-committees/professional-bodies/iete/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/iste",
+    "title": "ISTE",
+    "path": "/institutional-bodies-committees/professional-bodies/iste/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/nptel",
+    "title": "NPTEL",
+    "path": "/institutional-bodies-committees/professional-bodies/nptel/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-bodies-committees/professional-bodies/task",
+    "title": "TASK",
+    "path": "/institutional-bodies-committees/professional-bodies/task/",
+    "kind": "page"
+  },
+  {
+    "key": "institutional-distinctiveness",
+    "title": "Institutional Distinctiveness",
+    "path": "/institutional-distinctiveness/",
+    "kind": "page"
+  },
+  {
+    "key": "mandatory-disclosure",
+    "title": "Mandatory Disclosure",
+    "path": "/mandatory-disclosure/",
+    "kind": "page"
+  },
+  {
+    "key": "mous",
+    "title": "MoU’s",
+    "path": "/mous/",
+    "kind": "page"
+  },
+  {
+    "key": "naac",
+    "title": "NAAC",
+    "path": "/naac/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/appeal",
+    "title": "Appeal",
+    "path": "/naac/appeal/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/appeal/criteria-1",
+    "title": "Criteria 1",
+    "path": "/naac/appeal/criteria-1/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/appeal/criteria-2",
+    "title": "Criteria 2",
+    "path": "/naac/appeal/criteria-2/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/appeal/criteria-4",
+    "title": "Criteria 4",
+    "path": "/naac/appeal/criteria-4/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/appeal/criteria-6",
+    "title": "Criteria 6",
+    "path": "/naac/appeal/criteria-6/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/naac",
+    "title": "NAAC",
+    "path": "/naac/naac/",
+    "kind": "page"
+  },
+  {
+    "key": "naac/naac-accredited-certificate",
+    "title": "NAAC Accredited Certificate",
+    "path": "/naac/naac-accredited-certificate/",
+    "kind": "page"
+  },
+  {
+    "key": "nba",
+    "title": "NBA",
+    "path": "/nba/",
+    "kind": "page"
+  },
+  {
+    "key": "nirf",
+    "title": "NIRF",
+    "path": "/nirf/",
+    "kind": "page"
+  },
+  {
+    "key": "nirf/engineering",
+    "title": "Engineering",
+    "path": "/nirf/engineering/",
+    "kind": "page"
+  },
+  {
+    "key": "nirf/management",
+    "title": "Management",
+    "path": "/nirf/management/",
+    "kind": "page"
+  },
+  {
+    "key": "nirf/overall",
+    "title": "Overall",
+    "path": "/nirf/overall/",
+    "kind": "page"
+  },
+  {
+    "key": "one-week-fdp-on-ipr-and-patent-filing",
+    "title": "One Week FDP on IPR and Patent Filing",
+    "path": "/one-week-fdp-on-ipr-and-patent-filing/",
+    "kind": "post"
+  },
+  {
+    "key": "orientation-day-2022",
+    "title": "Orientation Day-2022",
+    "path": "/orientation-day-2022/",
+    "kind": "post"
+  },
+  {
+    "key": "orientation-day-2022-2",
+    "title": "TECHSPHERE-2K23",
+    "path": "/orientation-day-2022-2/",
+    "kind": "post"
+  },
+  {
+    "key": "orientation-day-2022-2-2",
+    "title": "ARENA-2K23 – INTER COLLEGE SPORTS CHAMPIONSHIP",
+    "path": "/orientation-day-2022-2-2/",
+    "kind": "post"
+  },
+  {
+    "key": "placement-cell",
+    "title": "Placement Cell",
+    "path": "/placement-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "placement-cell/student-trainings",
+    "title": "Student Trainings",
+    "path": "/placement-cell/student-trainings/",
+    "kind": "page"
+  },
+  {
+    "key": "placements",
+    "title": "PLACEMENT CELL",
+    "path": "/placements/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell",
+    "title": "Placements Cell",
+    "path": "/placements-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/assessments",
+    "title": "Assessments",
+    "path": "/placements-cell/assessments/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/career-guidance",
+    "title": "Career Guidance",
+    "path": "/placements-cell/career-guidance/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/career-guidance-training-placement-committee",
+    "title": "Career Guidance Training & Placement Committee",
+    "path": "/placements-cell/career-guidance-training-placement-committee/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/collaborations-mous",
+    "title": "Collaborations & MoUs",
+    "path": "/placements-cell/collaborations-mous/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/companies-visited",
+    "title": "Companies Visited",
+    "path": "/placements-cell/companies-visited/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/entrepreneur-development-cell",
+    "title": "Entrepreneur Development Cell",
+    "path": "/placements-cell/entrepreneur-development-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/placement-cell-intro",
+    "title": "Placements Intro",
+    "path": "/placements-cell/placement-cell-intro/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/student-training",
+    "title": "Student Training",
+    "path": "/placements-cell/student-training/",
+    "kind": "page"
+  },
+  {
+    "key": "placements-cell/students-placed",
+    "title": "Students Placed",
+    "path": "/placements-cell/students-placed/",
+    "kind": "page"
+  },
+  {
+    "key": "placements/alumni",
+    "title": "Alumni",
+    "path": "/placements/alumni/",
+    "kind": "page"
+  },
+  {
+    "key": "placements/punith",
+    "title": "MATTA PUNITH REDDY19UJ1A0441TCS7 LPA",
+    "path": "/placements/punith/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "A. Rohith19UJ1A1206INTELLIPAAT9LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Y. Kavya19UJ1A0428INTELLIPAAT9LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Talagama Anusha19UJ1A1250INTELLIPAAT9LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Srikanth Ghodke20UJ5A0320INTELLIPAAT9LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "K.Deepika19UJ1A1221INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Bangali Madhura19UJ1A0505INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Devasoth Manohar 19UJ1A0206INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "G. Shiva Kumar 19UJ1A0209INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "Kothagolla Sushmitha20UJ5A0223INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+    "title": "V. Nikhitha20UJ5A0507INMOVIDU 7LPA",
+    "path": "/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+    "kind": "placement"
+  },
+  {
+    "key": "privacy-policy",
+    "title": "Privacy Policy",
+    "path": "/privacy-policy/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links",
+    "title": "Quick Links",
+    "path": "/quick-links/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links/aicte-approvals",
+    "title": "AICTE APPROVALS",
+    "path": "/quick-links/aicte-approvals/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links/feedback",
+    "title": "Feedback",
+    "path": "/quick-links/feedback/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links/feedback-2",
+    "title": "Feedback",
+    "path": "/quick-links/feedback-2/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links/service-rules",
+    "title": "Service Rules",
+    "path": "/quick-links/service-rules/",
+    "kind": "page"
+  },
+  {
+    "key": "quick-links/under-section-2f-12b-of-the-ugc-act-1956",
+    "title": "Under Section (2f)/12B of the UGC Act 1956",
+    "path": "/quick-links/under-section-2f-12b-of-the-ugc-act-1956/",
+    "kind": "page"
+  },
+  {
+    "key": "rd",
+    "title": "R&D",
+    "path": "/rd/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/committee",
+    "title": "Committee",
+    "path": "/rd/committee/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/intro",
+    "title": "Intro",
+    "path": "/rd/intro/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/mission",
+    "title": "Mission",
+    "path": "/rd/mission/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/objective",
+    "title": "Objective",
+    "path": "/rd/objective/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/publications",
+    "title": "Publications",
+    "path": "/rd/publications/",
+    "kind": "page"
+  },
+  {
+    "key": "rd/vision",
+    "title": "Vision",
+    "path": "/rd/vision/",
+    "kind": "page"
+  },
+  {
+    "key": "research-development-cell",
+    "title": "Research & Development Cell",
+    "path": "/research-development-cell/",
+    "kind": "page"
+  },
+  {
+    "key": "research-development-cell/committee",
+    "title": "Committee",
+    "path": "/research-development-cell/committee/",
+    "kind": "page"
+  },
+  {
+    "key": "research-development-cell/policy",
+    "title": "Policy",
+    "path": "/research-development-cell/policy/",
+    "kind": "page"
+  },
+  {
+    "key": "science-day-2023",
+    "title": "Science Day 2023",
+    "path": "/science-day-2023/",
+    "kind": "page"
+  },
+  {
+    "key": "service-rules",
+    "title": "Service Rules",
+    "path": "/service-rules/",
+    "kind": "page"
+  },
+  {
+    "key": "sports",
+    "title": "Sports",
+    "path": "/sports/",
+    "kind": "page"
+  },
+  {
+    "key": "stake-holders-feedback-forms",
+    "title": "Stake Holders Feedback Forms",
+    "path": "/stake-holders-feedback-forms/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi",
+    "title": "Syllabi",
+    "path": "/syllabi/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/civil-syllabus",
+    "title": "Civil Syllabus",
+    "path": "/syllabi/civil-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/cse",
+    "title": "CSE Syllabus",
+    "path": "/syllabi/cse/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/cse-aiml",
+    "title": "CSE AIML Syllabus",
+    "path": "/syllabi/cse-aiml/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/cse-cyber-security",
+    "title": "CSE Cyber Security Syllabus",
+    "path": "/syllabi/cse-cyber-security/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/cse-ds",
+    "title": "CSE DS Syllabus",
+    "path": "/syllabi/cse-ds/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/cso-syllabus",
+    "title": "CSO Syllabus",
+    "path": "/syllabi/cso-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/ece-syllabus",
+    "title": "ECE Syllabus",
+    "path": "/syllabi/ece-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/eee-syllabus",
+    "title": "EEE Syllabus",
+    "path": "/syllabi/eee-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/it-syllabus",
+    "title": "Information Technology Syllabus",
+    "path": "/syllabi/it-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/mba",
+    "title": "MBA",
+    "path": "/syllabi/mba/",
+    "kind": "page"
+  },
+  {
+    "key": "syllabi/mechanical-syllabus",
+    "title": "Mechanical Syllabus",
+    "path": "/syllabi/mechanical-syllabus/",
+    "kind": "page"
+  },
+  {
+    "key": "terms-and-conditions-of-online-fee",
+    "title": "Terms and Conditions of Online Fee",
+    "path": "/terms-and-conditions-of-online-fee/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour",
+    "title": "Virtual Tour",
+    "path": "/virtual-tour/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/canteen",
+    "title": "CANTEEN",
+    "path": "/virtual-tour/canteen/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/central-library",
+    "title": "Central Library",
+    "path": "/virtual-tour/central-library/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/class-room",
+    "title": "Class Room",
+    "path": "/virtual-tour/class-room/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/cse-department",
+    "title": "CSE Lab 1",
+    "path": "/virtual-tour/cse-department/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/cse-lab2",
+    "title": "CSE Lab2",
+    "path": "/virtual-tour/cse-lab2/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/cse-lab3",
+    "title": "CSE Lab3",
+    "path": "/virtual-tour/cse-lab3/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/cse-lab4",
+    "title": "CSE Lab4",
+    "path": "/virtual-tour/cse-lab4/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/ece-analog-circuit-lab",
+    "title": "ECE Analog Circuit Lab",
+    "path": "/virtual-tour/ece-analog-circuit-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/ece-ic-applications-lab",
+    "title": "ECE IC Applications Lab",
+    "path": "/virtual-tour/ece-ic-applications-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/ece-project-lab",
+    "title": "ECE Project Lab",
+    "path": "/virtual-tour/ece-project-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/eee-control-systems-lab",
+    "title": "EEE Control Systems Lab",
+    "path": "/virtual-tour/eee-control-systems-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/eee-elements-lab",
+    "title": "EEE Elements Lab",
+    "path": "/virtual-tour/eee-elements-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/eee-project-lab",
+    "title": "EEE Project Lab",
+    "path": "/virtual-tour/eee-project-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/fme-chemistry-lab",
+    "title": "FME Chemistry Lab",
+    "path": "/virtual-tour/fme-chemistry-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/fme-eee-lab",
+    "title": "FME EEE Lab",
+    "path": "/virtual-tour/fme-eee-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/fme-electrical-machines-lab-1-2",
+    "title": "FME Electrical Machines Lab 1 & 2",
+    "path": "/virtual-tour/fme-electrical-machines-lab-1-2/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/hall-1",
+    "title": "Hall 1",
+    "path": "/virtual-tour/hall-1/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/hall-2",
+    "title": "Hall 2",
+    "path": "/virtual-tour/hall-2/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/it-lab-1",
+    "title": "IT Lab 1",
+    "path": "/virtual-tour/it-lab-1/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/it-lab2",
+    "title": "IT Lab2",
+    "path": "/virtual-tour/it-lab2/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/mechanical-ews",
+    "title": "Mechanical EWS",
+    "path": "/virtual-tour/mechanical-ews/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/mechanical-lab",
+    "title": "Mechanical Lab",
+    "path": "/virtual-tour/mechanical-lab/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/seminar-hall-1",
+    "title": "Seminar Hall 1",
+    "path": "/virtual-tour/seminar-hall-1/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/seminar-hall-2",
+    "title": "Seminar Hall 2",
+    "path": "/virtual-tour/seminar-hall-2/",
+    "kind": "page"
+  },
+  {
+    "key": "virtual-tour/training-and-placement",
+    "title": "Training and Placement",
+    "path": "/virtual-tour/training-and-placement/",
+    "kind": "page"
+  },
+  {
+    "key": "yoga-center",
+    "title": "Yoga Center",
+    "path": "/yoga-center/",
+    "kind": "page"
+  }
+]

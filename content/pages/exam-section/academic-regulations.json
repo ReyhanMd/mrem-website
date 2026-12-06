@@ -1,0 +1,73 @@
+{
+  "key": "exam-section/academic-regulations",
+  "wpId": 672,
+  "kind": "page",
+  "title": "Academic Regulations",
+  "oldPath": "/exam-section/academic-regulations/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/academic-regulations/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2024-01-31T12:13:52",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<i></i><a href=\"https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf1.pdf\">&nbsp;B.Tech R18 Academic Regulations</a>",
+      "text": "B.Tech R18 Academic Regulations"
+    },
+    {
+      "type": "paragraph",
+      "html": "<i></i>&nbsp;<a href=\"https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf2.pdf\">MBA R19 Academic Regulations Modified</a>",
+      "text": "MBA R19 Academic Regulations Modified"
+    },
+    {
+      "type": "paragraph",
+      "html": "<i></i><a href=\"https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf4.pdf\">&nbsp;B.Tech R18 Academic Rules and Regulations</a>",
+      "text": "B.Tech R18 Academic Rules and Regulations"
+    },
+    {
+      "type": "paragraph",
+      "html": "<i></i>&nbsp;<a href=\"https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf5.pdf\">B.Tech R16 Academic Rules and Regulations</a>",
+      "text": "B.Tech R16 Academic Rules and Regulations"
+    },
+    {
+      "type": "paragraph",
+      "html": "<i></i>&nbsp;<a href=\"https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf1.pdf\">PROMOTION RULES FOR R13, R15, R16 &amp; R18 REGULATIONS</a>",
+      "text": "PROMOTION RULES FOR R13, R15, R16 & R18 REGULATIONS"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf1.pdf",
+      "label": "B.Tech R18 Academic Regulations",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf2.pdf",
+      "label": "MBA R19 Academic Regulations Modified",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf4.pdf",
+      "label": "B.Tech R18 Academic Rules and Regulations",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2022/07/mrempdf5.pdf",
+      "label": "B.Tech R16 Academic Rules and Regulations",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,62 @@
+{
+  "key": "departments/mechanical-engineering/course-outcomes-cos",
+  "wpId": 232178,
+  "kind": "page",
+  "title": "ME – Course Outcomes (COs)",
+  "oldPath": "/departments/mechanical-engineering/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/mechanical-engineering/course-outcomes-cos/",
+  "parentKey": "departments/mechanical-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/mechanical-engineering",
+      "title": "Mechanical Engineering"
+    }
+  ],
+  "modified": "2024-11-14T10:50:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R22-5.pdf\">R22</a>",
+      "text": "R22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R18-5.pdf\">R18</a>",
+      "text": "R18"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R16-3.pdf\">R16</a>",
+      "text": "R16"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R22-5.pdf",
+      "label": "R22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R18-5.pdf",
+      "label": "R18",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R16-3.pdf",
+      "label": "R16",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

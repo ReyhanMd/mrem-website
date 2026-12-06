@@ -1,0 +1,126 @@
+{
+  "key": "alumni/about-alumni-association",
+  "wpId": 228135,
+  "kind": "page",
+  "title": "About Alumni Association",
+  "oldPath": "/alumni/about-alumni-association/",
+  "sourceUrl": "https://mrem.ac.in/alumni/about-alumni-association/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2024-01-31T10:42:41",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "MREM ALUMNI ASSOCIATION"
+    },
+    {
+      "type": "paragraph",
+      "html": "Malla Reddy Engineering College and Management Sciences conducts ALUMNI Meet every year, 3rd Saturday of December. The event witnesses the alumni of MREM meeting at one place, sharing their experiences. The Alumni Meet is organized by the management, principal and staff of Malla Reddy Engineering College and Management Sciences. More than 200 alumni attend the event every year to share their experiences with the juniors.",
+      "text": "Malla Reddy Engineering College and Management Sciences conducts ALUMNI Meet every year, 3rd Saturday of December. The event witnesses the alumni of MREM meeting at one place, sharing their experiences. The Alumni Meet is organized by the management, principal and staff of Malla Reddy Engineering College and Management Sciences. More than 200 alumni attend the event every year to share their experiences with the juniors."
+    },
+    {
+      "type": "paragraph",
+      "html": "MREM has produced engineers working for government organizations besides producing efficient software engineers, hardware engineers, entrepreneurs, artists, writers, managers who have a wealth of knowledge and experience. The Alumni Meet brings all these outstanding people together on a single platform. The institute intends to stay in touch with its alumni continuously, to help them in their various endeavours, and to enable them to connect to and stay in touch with their batch mates, their seniors, their juniors, and current students. The former students of MREM have been placed in various reputed companies and they set a good example for the students who take admission here.",
+      "text": "MREM has produced engineers working for government organizations besides producing efficient software engineers, hardware engineers, entrepreneurs, artists, writers, managers who have a wealth of knowledge and experience. The Alumni Meet brings all these outstanding people together on a single platform. The institute intends to stay in touch with its alumni continuously, to help them in their various endeavours, and to enable them to connect to and stay in touch with their batch mates, their seniors, their juniors, and current students. The former students of MREM have been placed in various reputed companies and they set a good example for the students who take admission here."
+    },
+    {
+      "type": "paragraph",
+      "html": "This site is dedicated to all students of Malla Reddy Engineering College and Management Sciences, Medchal, Hyderabad, India.",
+      "text": "This site is dedicated to all students of Malla Reddy Engineering College and Management Sciences, Medchal, Hyderabad, India."
+    },
+    {
+      "type": "paragraph",
+      "html": "Our mission is to keep the latest information about MREM students at a common place, thus creating an active web community of MREM alumnus.",
+      "text": "Our mission is to keep the latest information about MREM students at a common place, thus creating an active web community of MREM alumnus."
+    },
+    {
+      "type": "paragraph",
+      "html": "If you were ever a MREM student and your information does not appear at this site, then we encourage you to create your profile. We recommend you to bookmark this page and also pass on this URL to any MREM friends you know. Your interest is appreciated and we hope your participation will make it more useful and meaningful.",
+      "text": "If you were ever a MREM student and your information does not appear at this site, then we encourage you to create your profile. We recommend you to bookmark this page and also pass on this URL to any MREM friends you know. Your interest is appreciated and we hope your participation will make it more useful and meaningful."
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>ALUMNI ASSISTANCE</b>",
+      "text": "ALUMNI ASSISTANCE"
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>The Coordinator of Alumni Engagement is to help you connect with your classmates and friends in every possible manner.</b>",
+      "text": "The Coordinator of Alumni Engagement is to help you connect with your classmates and friends in every possible manner."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "<b><i>Networking and Intranet</i></b>: Having a good network is always a boon to a professional and especially if you are an alumni member of a reputed institute like MREM, Hyderabad. The institute’s alumni comprise of highly knowledgeable and skilled people and being in touch with each other can be highly rewarding and benefited. The institute plans to strengthen this alumni network. If you wish to seek help to connect to anyone in particular or a group, mail us alumni@mrem.ac.in.",
+          "text": "Networking and Intranet: Having a good network is always a boon to a professional and especially if you are an alumni member of a reputed institute like MREM, Hyderabad. The institute’s alumni comprise of highly knowledgeable and skilled people and being in touch with each other can be highly rewarding and benefited. The institute plans to strengthen this alumni network. If you wish to seek help to connect to anyone in particular or a group, mail us alumni@mrem.ac.in."
+        },
+        {
+          "html": "<b><i>Placement and Internship</i></b>: If you are heading or Leading any department / If you run your own industry, then you can be a part of Placement and Internship program run by the MREM to provide an opportunity to students to be a part of your work.",
+          "text": "Placement and Internship: If you are heading or Leading any department / If you run your own industry, then you can be a part of Placement and Internship program run by the MREM to provide an opportunity to students to be a part of your work."
+        },
+        {
+          "html": "<b><i>Training and Mentoring</i></b>: Your Skills can have a major impact in building a professional Culture at MREM. You can contribute towards it either by working as a freelancer or guest faculty.",
+          "text": "Training and Mentoring: Your Skills can have a major impact in building a professional Culture at MREM. You can contribute towards it either by working as a freelancer or guest faculty."
+        },
+        {
+          "html": "<b><i>Innovations at MREM</i></b>: The Innovation Centre at MREM offering all possible support and infrastructure to the start-ups who plan to incubate with it. The facility is open to all its alumni members.",
+          "text": "Innovations at MREM: The Innovation Centre at MREM offering all possible support and infrastructure to the start-ups who plan to incubate with it. The facility is open to all its alumni members."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Duties and Responsibilities:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "html": "To Post updates regarding activities of college in social networks.",
+          "text": "To Post updates regarding activities of college in social networks."
+        },
+        {
+          "html": "Contact students to know about their designations, and their employers.",
+          "text": "Contact students to know about their designations, and their employers."
+        },
+        {
+          "html": "To arrange guest lectures by the alumni to make the students understand the requirements of the corporate companies.",
+          "text": "To arrange guest lectures by the alumni to make the students understand the requirements of the corporate companies."
+        },
+        {
+          "html": "Gather the information of passed out students pursuing higher degrees.",
+          "text": "Gather the information of passed out students pursuing higher degrees."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Thank You, Donors&nbsp;</b>",
+      "text": "Thank You, Donors"
+    },
+    {
+      "type": "paragraph",
+      "html": "We are proud to witness the generosity of our alumni for fund raising campaign.Your gifts, large or small, but not less than Rs. 500/-, will support the institute and students in numerous ways.",
+      "text": "We are proud to witness the generosity of our alumni for fund raising campaign.Your gifts, large or small, but not less than Rs. 500/-, will support the institute and students in numerous ways."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

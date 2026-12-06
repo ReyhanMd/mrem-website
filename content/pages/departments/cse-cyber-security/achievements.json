@@ -1,0 +1,39 @@
+{
+  "key": "departments/cse-cyber-security/achievements",
+  "wpId": 225554,
+  "kind": "page",
+  "title": "Achievements",
+  "oldPath": "/departments/cse-cyber-security/achievements/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/achievements/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2022-08-08T09:28:31",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Achievements"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

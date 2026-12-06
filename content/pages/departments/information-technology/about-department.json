@@ -1,0 +1,46 @@
+{
+  "key": "departments/information-technology/about-department",
+  "wpId": 225609,
+  "kind": "page",
+  "title": "About Department",
+  "oldPath": "/departments/information-technology/about-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/information-technology/about-department/",
+  "parentKey": "departments/information-technology",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/information-technology",
+      "title": "Information Technology"
+    }
+  ],
+  "modified": "2022-10-10T11:31:19",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Established in the year 2008, the department has B.Tech degree in Information Technology with an intake of 60.",
+      "text": "Established in the year 2008, the department has B.Tech degree in Information Technology with an intake of 60."
+    },
+    {
+      "type": "paragraph",
+      "html": "Our Faculty at IT Department is highly motivated to conduct ground-breaking research, excel in the teaching and learning process. They provide opportunities for students to apply their acquired knowledge to solve real-world problems and gain graduate research experience. The Department has well-equipped classrooms and computer labs with cutting-edge systems and LAN and Wi-Fi connectivity. The department has a lot of industry support and is a Centre of Excellence in Data Science. The department’s student placement record is consistently impressive. The department’s primary goal is to produce computing graduates who are capable of designing and developing computing systems that involve software and hardware integration using state-of-the-art programming and problem-solving techniques. Moreover, it strives to build the organisation’s data/computing infrastructure.",
+      "text": "Our Faculty at IT Department is highly motivated to conduct ground-breaking research, excel in the teaching and learning process. They provide opportunities for students to apply their acquired knowledge to solve real-world problems and gain graduate research experience. The Department has well-equipped classrooms and computer labs with cutting-edge systems and LAN and Wi-Fi connectivity. The department has a lot of industry support and is a Centre of Excellence in Data Science. The department’s student placement record is consistently impressive. The department’s primary goal is to produce computing graduates who are capable of designing and developing computing systems that involve software and hardware integration using state-of-the-art programming and problem-solving techniques. Moreover, it strives to build the organisation’s data/computing infrastructure."
+    },
+    {
+      "type": "paragraph",
+      "html": "Seminars, workshops and FDPs are conducted in the department to keep faculty and students updated with latest developments in various technologies.",
+      "text": "Seminars, workshops and FDPs are conducted in the department to keep faculty and students updated with latest developments in various technologies."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

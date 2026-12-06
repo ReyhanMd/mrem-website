@@ -1,0 +1,82 @@
+{
+  "key": "departments/cse-cyber-security/vision-mission",
+  "wpId": 225546,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/cse-cyber-security/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/vision-mission/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2023-11-10T17:02:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VISION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "<em><strong>The aim is to produce competent computer science engineers capable of making valuable contributions in the field of&nbsp; Computer Science and Engineering- Cyber Security.</strong></em>",
+      "text": "The aim is to produce competent computer science engineers capable of making valuable contributions in the field of Computer Science and Engineering- Cyber Security."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "MISSION:"
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<em><strong>MD-1</strong></em>",
+            "text": "MD-1"
+          },
+          {
+            "html": "<em><strong>Student Support Systems: </strong></em> <em>To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods.</em>",
+            "text": "Student Support Systems: To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods."
+          }
+        ],
+        [
+          {
+            "html": "<em><strong>MD-2</strong></em>",
+            "text": "MD-2"
+          },
+          {
+            "html": "<em><strong>Training the students as per the industry needs: </strong></em> <em>To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs.</em>",
+            "text": "Training the students as per the industry needs: To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs."
+          }
+        ],
+        [
+          {
+            "html": "<em><strong>MD-3</strong></em>",
+            "text": "MD-3"
+          },
+          {
+            "html": "<em><strong>Educating the students, the needs of society: </strong></em> <em>To produce Computer Science and Engineering -Cyber Security graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society.</em>",
+            "text": "Educating the students, the needs of society: To produce Computer Science and Engineering -Cyber Security graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society."
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

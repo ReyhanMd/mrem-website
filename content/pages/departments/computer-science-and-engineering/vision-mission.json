@@ -1,0 +1,51 @@
+{
+  "key": "departments/computer-science-and-engineering/vision-mission",
+  "wpId": 225323,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/computer-science-and-engineering/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/computer-science-and-engineering/vision-mission/",
+  "parentKey": "departments/computer-science-and-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/computer-science-and-engineering",
+      "title": "Computer Science and Engineering"
+    }
+  ],
+  "modified": "2024-09-20T06:19:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The aim is to produce competent computer science engineers capable of making valuable contributions in the field of Computer Science and Engineering.",
+      "text": "The aim is to produce competent computer science engineers capable of making valuable contributions in the field of Computer Science and Engineering."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Student Support Systems: To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods.<br> Training the students as per the industry needs: To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs.<br> Educating the students about the needs of society: To produce Computer Science and Engineering graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society.",
+      "text": "Student Support Systems: To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods. Training the students as per the industry needs: To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs. Educating the students about the needs of society: To produce Computer Science and Engineering graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,85 @@
+{
+  "key": "naac/appeal/criteria-2",
+  "wpId": 232268,
+  "kind": "page",
+  "title": "Criteria 2",
+  "oldPath": "/naac/appeal/criteria-2/",
+  "sourceUrl": "https://mrem.ac.in/naac/appeal/criteria-2/",
+  "parentKey": "naac/appeal",
+  "breadcrumbs": [
+    {
+      "key": "naac",
+      "title": "NAAC"
+    },
+    {
+      "key": "naac/appeal",
+      "title": "Appeal"
+    }
+  ],
+  "modified": "2025-02-01T07:15:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>&nbsp; &nbsp;Criteria 2 – Teaching Learning and Evaluation (350)</strong>",
+            "text": "Criteria 2 – Teaching Learning and Evaluation (350)"
+          }
+        ],
+        [
+          {
+            "html": "<strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Metric</strong>",
+            "text": "Metric"
+          },
+          {
+            "html": "<strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Parameter</strong>",
+            "text": "Parameter"
+          },
+          {
+            "html": "&nbsp; &nbsp; <strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Link</strong> &nbsp; &nbsp;",
+            "text": "Link"
+          }
+        ],
+        [
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2.3.1",
+            "text": "2.3.1"
+          },
+          {
+            "html": "Student centric methods, such as experiential learning, participative learning and problem solving methodologies are used for enhancing learning experiences and teachers using ICT- enabled tools.",
+            "text": "Student centric methods, such as experiential learning, participative learning and problem solving methodologies are used for enhancing learning experiences and teachers using ICT- enabled tools."
+          },
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;View Document",
+            "text": "View Document"
+          }
+        ],
+        [
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2.6.1",
+            "text": "2.6.1"
+          },
+          {
+            "html": "Programme Outcomes (POs) and Course Outcomes (COs) for all Programmes offered by the institution are stated and displayed on website and attainment of POs and COs are evaluated.",
+            "text": "Programme Outcomes (POs) and Course Outcomes (COs) for all Programmes offered by the institution are stated and displayed on website and attainment of POs and COs are evaluated."
+          },
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;View Document",
+            "text": "View Document"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

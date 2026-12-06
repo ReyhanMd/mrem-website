@@ -1,0 +1,47 @@
+{
+  "key": "incubation-center/cell-co-ordinator",
+  "wpId": 232515,
+  "kind": "page",
+  "title": "Cell Co-ordinator",
+  "oldPath": "/incubation-center/cell-co-ordinator/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/cell-co-ordinator/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:53:36",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Prof.V.ANIL KUMAR</strong>",
+      "text": "Prof.V.ANIL KUMAR"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Dept.of Computer Science and Engineering</strong>",
+      "text": "Dept.of Computer Science and Engineering"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>7799622895</strong>",
+      "text": "7799622895"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>incubationcentre@mrem.ac.in</strong>",
+      "text": "incubationcentre@mrem.ac.in"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,38 @@
+{
+  "key": "exam-section/nominal-rolls",
+  "wpId": 229010,
+  "kind": "page",
+  "title": "Nominal Rolls",
+  "oldPath": "/exam-section/nominal-rolls/",
+  "sourceUrl": "https://mrem.ac.in/exam-section/nominal-rolls/",
+  "parentKey": "exam-section",
+  "breadcrumbs": [
+    {
+      "key": "exam-section",
+      "title": "EXAM SECTION"
+    }
+  ],
+  "modified": "2024-01-29T07:38:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/MBA_II_NOMINAL-ROLLS_.2023-2024.pdf\">MBA_II_NOMINAL ROLLS_.2023-2024</a>",
+      "text": "MBA_II_NOMINAL ROLLS_.2023-2024"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/MBA_II_NOMINAL-ROLLS_.2023-2024.pdf",
+      "label": "MBA_II_NOMINAL ROLLS_.2023-2024",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

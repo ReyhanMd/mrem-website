@@ -1,0 +1,35 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies",
+  "wpId": 228234,
+  "kind": "page",
+  "title": "Professional Bodies",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/",
+  "parentKey": "institutional-bodies-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    }
+  ],
+  "modified": "2023-12-14T11:40:45",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Professional Bodies"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

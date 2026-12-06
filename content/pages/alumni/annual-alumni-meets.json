@@ -1,0 +1,35 @@
+{
+  "key": "alumni/annual-alumni-meets",
+  "wpId": 228172,
+  "kind": "page",
+  "title": "Annual Alumni Meets",
+  "oldPath": "/alumni/annual-alumni-meets/",
+  "sourceUrl": "https://mrem.ac.in/alumni/annual-alumni-meets/",
+  "parentKey": "alumni",
+  "breadcrumbs": [
+    {
+      "key": "alumni",
+      "title": "Alumni"
+    }
+  ],
+  "modified": "2023-12-06T10:21:05",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Annual Alumni Meets"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "key": "",
+  "wpId": 11,
+  "kind": "page",
+  "title": "HOME",
+  "oldPath": "/",
+  "sourceUrl": "https://mrem.ac.in/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2026-07-16T12:04:16",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Updates"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mremerp.in/examcell/examresults\">Click to get latest results&nbsp; ***</a>",
+      "text": "Click to get latest results ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSe6Ya1hZIrkmeiSfbPRVAYetEyWPY-u2rh61Wssywe4GpxIEA/viewform\">Admissions Open for Year 2026 – Enroll Now&nbsp; ***</a>",
+      "text": "Admissions Open for Year 2026 – Enroll Now ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2023/04/REGISTRATION-FORM-1.pdf\">COURSE REGISTRATION FORM, Download Now!&nbsp; ***</a>",
+      "text": "COURSE REGISTRATION FORM, Download Now! ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2026/07/B-Category-Notification-2026-27.pdf\">B.Tech Admission Notification for B Category seats 2026-2027!&nbsp; ***</a>",
+      "text": "B.Tech Admission Notification for B Category seats 2026-2027! ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2026/07/Application-for-Catagory-B-2026-27.pdf\">B.Tech Admission application form for B Category seats 2026-2027!&nbsp; ***</a>",
+      "text": "B.Tech Admission application form for B Category seats 2026-2027! ***"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSe6Ya1hZIrkmeiSfbPRVAYetEyWPY-u2rh61Wssywe4GpxIEA/viewform\">B.Tech Admission Online application form for B Category seats 2026-2027!&nbsp; ***</a>",
+      "text": "B.Tech Admission Online application form for B Category seats 2026-2027! ***"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-08-at-1.48.43-PM.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "ADMISSIONS OPEN"
+    },
+    {
+      "type": "paragraph",
+      "html": "Malla Reddy Engineering College &amp; Management Sciences is an institution and is affiliated to JNTU, Hyderabad. The college was started in the year 2008 under the auspices of Vemula Raghava Reddy Lakshmamma Edcuational Society, The college provides a quiet and ideal setting amidst natural surroundings. It is located on Hyderabad – Nagpur National Highway (Medchal Road), Telangana, within a verdant 10 acres of serene environment which is lush green and free of pollution.",
+      "text": "Malla Reddy Engineering College & Management Sciences is an institution and is affiliated to JNTU, Hyderabad. The college was started in the year 2008 under the auspices of Vemula Raghava Reddy Lakshmamma Edcuational Society, The college provides a quiet and ideal setting amidst natural surroundings. It is located on Hyderabad – Nagpur National Highway (Medchal Road), Telangana, within a verdant 10 acres of serene environment which is lush green and free of pollution."
+    },
+    {
+      "type": "link",
+      "href": "https://forms.gle/Lk8Jf7vb52RTfjWE6",
+      "label": "ADMISSIONS 2026"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "COURSES OFFERED"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/master-of-technology-structural-engineering/\"> </a> <a href=\"https://mrem.ac.in/slider_images/master-of-technology-structural-engineering/\">MASTER OF TECHNOLOGY – STRUCTURAL ENGINEERING</a>",
+          "text": "MASTER OF TECHNOLOGY – STRUCTURAL ENGINEERING"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/mba/\"> </a> <a href=\"https://mrem.ac.in/slider_images/mba/\">MASTER OF BUSINESS ADMINISTRATION</a>",
+          "text": "MASTER OF BUSINESS ADMINISTRATION"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/mechanical-engineering/\"> </a> <a href=\"https://mrem.ac.in/slider_images/mechanical-engineering/\">MECHANICAL ENGINEERING</a>",
+          "text": "MECHANICAL ENGINEERING"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/civil-engineering/\"> </a> <a href=\"https://mrem.ac.in/slider_images/civil-engineering/\">CIVIL ENGINEERING</a>",
+          "text": "CIVIL ENGINEERING"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/information-technology/\"> </a> <a href=\"https://mrem.ac.in/slider_images/information-technology/\">INFORMATION TECHNOLOGY</a>",
+          "text": "INFORMATION TECHNOLOGY"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/electronics-and-communication-engineering/\"> </a> <a href=\"https://mrem.ac.in/slider_images/electronics-and-communication-engineering/\">ELECTRONICS AND COMMUNICATION ENGINEERING</a>",
+          "text": "ELECTRONICS AND COMMUNICATION ENGINEERING"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/electrical-and-electronics-engineering/\"> </a> <a href=\"https://mrem.ac.in/slider_images/electrical-and-electronics-engineering/\">ELECTRICAL AND ELECTRONICS ENGINEERING</a>",
+          "text": "ELECTRICAL AND ELECTRONICS ENGINEERING"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/cse-data-science/\"> </a> <a href=\"https://mrem.ac.in/slider_images/cse-data-science/\">CSE – DATA SCIENCE</a>",
+          "text": "CSE – DATA SCIENCE"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/slider_images/cse-aiml/\"> </a> <a href=\"https://mrem.ac.in/slider_images/cse-aiml/\">CSE-AI&amp;ML</a>",
+          "text": "CSE-AI&ML"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-10-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/master-of-technology-structural-engineering/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-9-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/mba/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-1-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/mechanical-engineering/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-2-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/civil-engineering/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-3-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/information-technology/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-8-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/electronics-and-communication-engineering/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-4-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/electrical-and-electronics-engineering/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-7-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/cse-data-science/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-6-300x300.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/slider_images/cse-aiml/"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Events @ MREM"
+    },
+    {
+      "type": "file",
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/03/WhatsApp-Video-2026-02-27-at-2.08.27-PM.mp4",
+      "label": "WhatsApp-Video-2026-02-27-at-2.08.27-PM.mp4",
+      "ext": "mp4"
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/B3jhrOGWE4I?feature=oembed",
+      "id": "B3jhrOGWE4I",
+      "title": "Republic Day Celebrations 2026 | Malla Reddy Engineering College & Management Sciences | NCC Parade"
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/6WIsBUKsy-s?feature=oembed",
+      "id": "6WIsBUKsy-s",
+      "title": "Aerial View ~ Malla Reddy Engineering College and Management Sciences"
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/o1Y33mdMSz0?feature=oembed",
+      "id": "o1Y33mdMSz0",
+      "title": "FLASHMOB 2K23 || MREM || MALLA REDDY ENGINEERING COLLEGE AND MANAGEMENT SCIENCES"
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/81XloqARCMg?feature=oembed",
+      "id": "81XloqARCMg",
+      "title": "One Week FDP Program on IPR and Patent Filing Organized by Malla Reddy Engineering College & Mgmt."
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/o1Y33mdMSz0?feature=oembed",
+      "id": "o1Y33mdMSz0",
+      "title": "FLASHMOB 2K23 || MREM || MALLA REDDY ENGINEERING COLLEGE AND MANAGEMENT SCIENCES"
+    },
+    {
+      "type": "embed",
+      "provider": "youtube",
+      "src": "https://www.youtube.com/embed/22C7dw6ye_Q?feature=oembed",
+      "id": "22C7dw6ye_Q",
+      "title": "A 2-Day Workshop on Web Application Development for Entrepreneurship-MREM-DENAURLEN"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Placements"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">V. Nikhitha<br>20UJ5A0507<br>INMOVIDU <br>7LPA</a>",
+          "text": "V. Nikhitha20UJ5A0507INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Kothagolla Sushmitha<br>20UJ5A0223<br>INMOVIDU <br>7LPA</a>",
+          "text": "Kothagolla Sushmitha20UJ5A0223INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">G. Shiva Kumar <br>19UJ1A0209<br>INMOVIDU <br>7LPA</a>",
+          "text": "G. Shiva Kumar 19UJ1A0209INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Devasoth Manohar <br>19UJ1A0206<br>INMOVIDU <br>7LPA</a>",
+          "text": "Devasoth Manohar 19UJ1A0206INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Bangali Madhura<br>19UJ1A0505<br>INMOVIDU <br>7LPA</a>",
+          "text": "Bangali Madhura19UJ1A0505INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">K.Deepika<br>19UJ1A1221<br>INMOVIDU <br>7LPA</a>",
+          "text": "K.Deepika19UJ1A1221INMOVIDU 7LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Srikanth Ghodke<br>20UJ5A0320<br>INTELLIPAAT<br>9LPA</a>",
+          "text": "Srikanth Ghodke20UJ5A0320INTELLIPAAT9LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Talagama Anusha<br>19UJ1A1250<br>INTELLIPAAT<br>9LPA</a>",
+          "text": "Talagama Anusha19UJ1A1250INTELLIPAAT9LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">Y. Kavya<br>19UJ1A0428<br>INTELLIPAAT<br>9LPA</a>",
+          "text": "Y. Kavya19UJ1A0428INTELLIPAAT9LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\"> </a> <a href=\"https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/\">A. Rohith<br>19UJ1A1206<br>INTELLIPAAT<br>9LPA</a>",
+          "text": "A. Rohith19UJ1A1206INTELLIPAAT9LPA"
+        },
+        {
+          "html": "<a href=\"https://mrem.ac.in/placements/punith/\"> </a> <a href=\"https://mrem.ac.in/placements/punith/\">MATTA PUNITH REDDY<br>19UJ1A0441<br>TCS<br>7 LPA</a>",
+          "text": "MATTA PUNITH REDDY19UJ1A0441TCS7 LPA"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-15-at-4.01.33-PM.jpeg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/PICTURE-2.jpeg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221222_144433038-768x867.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221110_134914362-768x963.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/Madhura-768x1051.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-6.12.06-PM-768x791.jpeg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_100851-2-768x707.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-10.16.24-AM-1-768x975.jpeg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-2.39.31-PM-1-768x1370.jpeg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_121415-768x964.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/"
+    },
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2022/10/IMG_20221010_161721-2-768x998.jpg",
+      "alt": "",
+      "href": "https://mrem.ac.in/placements/punith/"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2023/04/REGISTRATION-FORM-1.pdf",
+      "label": "COURSE REGISTRATION FORM, Download Now! ***",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/07/B-Category-Notification-2026-27.pdf",
+      "label": "B.Tech Admission Notification for B Category seats 2026-2027! ***",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2026/07/Application-for-Catagory-B-2026-27.pdf",
+      "label": "B.Tech Admission application form for B Category seats 2026-2027! ***",
+      "ext": "pdf"
+    }
+  ],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-08-at-1.48.43-PM.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-10-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-9-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-1-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-2-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-3-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-8-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-4-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-7-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-6-300x300.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2026/03/WhatsApp-Video-2026-02-27-at-2.08.27-PM.mp4",
+    "https://i.ytimg.com/vi/B3jhrOGWE4I/hqdefault.jpg",
+    "https://i.ytimg.com/vi/6WIsBUKsy-s/hqdefault.jpg",
+    "https://i.ytimg.com/vi/o1Y33mdMSz0/hqdefault.jpg",
+    "https://i.ytimg.com/vi/81XloqARCMg/hqdefault.jpg",
+    "https://i.ytimg.com/vi/22C7dw6ye_Q/hqdefault.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-15-at-4.01.33-PM.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/PICTURE-2.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221222_144433038-768x867.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221110_134914362-768x963.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/Madhura-768x1051.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-6.12.06-PM-768x791.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_100851-2-768x707.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-10.16.24-AM-1-768x975.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-2.39.31-PM-1-768x1370.jpeg",
+    "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_121415-768x964.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2022/10/IMG_20221010_161721-2-768x998.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://mremerp.in/examcell/examresults",
+      "label": "Click to get latest results ***"
+    },
+    {
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSe6Ya1hZIrkmeiSfbPRVAYetEyWPY-u2rh61Wssywe4GpxIEA/viewform",
+      "label": "Admissions Open for Year 2026 – Enroll Now ***"
+    },
+    {
+      "href": "https://forms.gle/Lk8Jf7vb52RTfjWE6",
+      "label": "ADMISSIONS 2026"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html"
+  ]
+}

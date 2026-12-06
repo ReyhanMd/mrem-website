@@ -1,0 +1,55 @@
+{
+  "key": "gallery/freshers-day-2024",
+  "wpId": 232735,
+  "kind": "page",
+  "title": "Freshers Day 2024",
+  "oldPath": "/gallery/freshers-day-2024/",
+  "sourceUrl": "https://mrem.ac.in/gallery/freshers-day-2024/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:23:33",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong>&nbsp;<a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5826-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7754-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7749-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7621-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6949-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6039-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5888-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5273-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5465-1094x729-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7712-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5856-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5838-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6652-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6423-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6418-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I6306-729x1094-1.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/11/A40I5144-729x1094-1.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

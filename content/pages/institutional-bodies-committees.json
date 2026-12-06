@@ -1,0 +1,30 @@
+{
+  "key": "institutional-bodies-committees",
+  "wpId": 228241,
+  "kind": "page",
+  "title": "Institutional Bodies & Committees",
+  "oldPath": "/institutional-bodies-committees/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2024-01-26T09:19:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Institutional Bodies & Committees"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

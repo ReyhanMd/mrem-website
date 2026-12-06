@@ -1,0 +1,61 @@
+{
+  "key": "departments/cse-aiml/vision-mission",
+  "wpId": 225497,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/cse-aiml/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-aiml/vision-mission/",
+  "parentKey": "departments/cse-aiml",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-aiml",
+      "title": "CSE – AI&ML"
+    }
+  ],
+  "modified": "2024-09-20T10:48:09",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "VISION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To provide quality education that produce technologically &amp; ethically strong Engineers into the challenging digital world.",
+      "text": "To provide quality education that produce technologically & ethically strong Engineers into the challenging digital world."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "MISSION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "1: To educate students in the emerging technology of Artificial Intelligence &amp; Machine Learning.",
+      "text": "1: To educate students in the emerging technology of Artificial Intelligence & Machine Learning."
+    },
+    {
+      "type": "paragraph",
+      "html": "2: To make students industry ready by developing their analytical &amp; technical skills.",
+      "text": "2: To make students industry ready by developing their analytical & technical skills."
+    },
+    {
+      "type": "paragraph",
+      "html": "3: To inculcate academic environment for the students through self learning, E-learning &amp; technical practices",
+      "text": "3: To inculcate academic environment for the students through self learning, E-learning & technical practices"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

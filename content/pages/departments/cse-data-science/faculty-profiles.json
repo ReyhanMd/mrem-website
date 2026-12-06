@@ -1,0 +1,258 @@
+{
+  "key": "departments/cse-data-science/faculty-profiles",
+  "wpId": 227403,
+  "kind": "page",
+  "title": "Faculty",
+  "oldPath": "/departments/cse-data-science/faculty-profiles/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-data-science/faculty-profiles/",
+  "parentKey": "departments/cse-data-science",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-data-science",
+      "title": "CSE – Data Science"
+    }
+  ],
+  "modified": "2024-04-28T12:59:24",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>NAME OF THE FACULTY</strong>",
+            "text": "NAME OF THE FACULTY"
+          },
+          {
+            "html": "<strong>GENDER</strong>",
+            "text": "GENDER"
+          },
+          {
+            "html": "<strong>DESIGNATION</strong>",
+            "text": "DESIGNATION"
+          },
+          {
+            "html": "<strong>QUALIFICATION</strong>",
+            "text": "QUALIFICATION"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>1.</strong>",
+            "text": "1."
+          },
+          {
+            "html": "KAPPERA RAMESH",
+            "text": "KAPPERA RAMESH"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>2.</strong>",
+            "text": "2."
+          },
+          {
+            "html": "THATI SINDHURA",
+            "text": "THATI SINDHURA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>3.</strong>",
+            "text": "3."
+          },
+          {
+            "html": "AKULA SRAVAN",
+            "text": "AKULA SRAVAN"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>4.</strong>",
+            "text": "4."
+          },
+          {
+            "html": "SAMA SURENDER REDDY",
+            "text": "SAMA SURENDER REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>5.</strong>",
+            "text": "5."
+          },
+          {
+            "html": "BOEINI SRIDHAR",
+            "text": "BOEINI SRIDHAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>6.</strong>",
+            "text": "6."
+          },
+          {
+            "html": "GOPA RAJU",
+            "text": "GOPA RAJU"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>7.</strong>",
+            "text": "7."
+          },
+          {
+            "html": "MEKALA ANIL KUMAR YADAV",
+            "text": "MEKALA ANIL KUMAR YADAV"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>8.</strong>",
+            "text": "8."
+          },
+          {
+            "html": "JAKASANI NAVEEN PRASAD",
+            "text": "JAKASANI NAVEEN PRASAD"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>9.</strong>",
+            "text": "9."
+          },
+          {
+            "html": "BATHULA REVATHI",
+            "text": "BATHULA REVATHI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

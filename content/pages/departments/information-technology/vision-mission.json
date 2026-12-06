@@ -1,0 +1,51 @@
+{
+  "key": "departments/information-technology/vision-mission",
+  "wpId": 225613,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/information-technology/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/information-technology/vision-mission/",
+  "parentKey": "departments/information-technology",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/information-technology",
+      "title": "Information Technology"
+    }
+  ],
+  "modified": "2024-09-20T11:04:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The motivation is to produce competent IT professionals capable of making valuable contributions in the field of Information Technology",
+      "text": "The motivation is to produce competent IT professionals capable of making valuable contributions in the field of Information Technology"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Student Support Systems: To provide quality education through innovative teaching and learning process to meet industry requirements.<br> Training the students as per the industry needs: To impart the idea of creative thinking with real world problem solving potential among IT professionals through experiential learning.<br> Educating the students about the needs of society: To develop IT graduates capable of working ethically for societal benefits by providing competent programming skills.",
+      "text": "Student Support Systems: To provide quality education through innovative teaching and learning process to meet industry requirements. Training the students as per the industry needs: To impart the idea of creative thinking with real world problem solving potential among IT professionals through experiential learning. Educating the students about the needs of society: To develop IT graduates capable of working ethically for societal benefits by providing competent programming skills."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

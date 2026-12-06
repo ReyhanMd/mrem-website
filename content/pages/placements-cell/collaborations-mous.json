@@ -1,0 +1,113 @@
+{
+  "key": "placements-cell/collaborations-mous",
+  "wpId": 229322,
+  "kind": "page",
+  "title": "Collaborations & MoUs",
+  "oldPath": "/placements-cell/collaborations-mous/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/collaborations-mous/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:18:39",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "<strong>Memorandum of Understanding (MoU)</strong>",
+            "text": "Memorandum of Understanding (MoU)"
+          }
+        ],
+        [
+          {
+            "html": "NSDC &amp; Ethnotech Academic Solutions",
+            "text": "NSDC & Ethnotech Academic Solutions"
+          },
+          {
+            "html": "Vishwgna Devmatics Pvt. Ltd.",
+            "text": "Vishwgna Devmatics Pvt. Ltd."
+          }
+        ],
+        [
+          {
+            "html": "Eduzone",
+            "text": "Eduzone"
+          },
+          {
+            "html": "MSR Pvt. Ltd.",
+            "text": "MSR Pvt. Ltd."
+          }
+        ],
+        [
+          {
+            "html": "ByteXL",
+            "text": "ByteXL"
+          },
+          {
+            "html": "Smrithi Industries",
+            "text": "Smrithi Industries"
+          }
+        ],
+        [
+          {
+            "html": "Maven Management",
+            "text": "Maven Management"
+          },
+          {
+            "html": "Saiven",
+            "text": "Saiven"
+          }
+        ],
+        [
+          {
+            "html": "SAK Informatics",
+            "text": "SAK Informatics"
+          },
+          {
+            "html": "HIEE",
+            "text": "HIEE"
+          }
+        ],
+        [
+          {
+            "html": "Tirumala Constructions",
+            "text": "Tirumala Constructions"
+          },
+          {
+            "html": "EPIT Research Labs",
+            "text": "EPIT Research Labs"
+          }
+        ],
+        [
+          {
+            "html": "Axis",
+            "text": "Axis"
+          },
+          {
+            "html": "",
+            "text": ""
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/HIEE.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/HIEE2.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/HIEE3.jpg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

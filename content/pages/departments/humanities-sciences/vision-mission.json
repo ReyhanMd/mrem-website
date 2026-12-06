@@ -1,0 +1,61 @@
+{
+  "key": "departments/humanities-sciences/vision-mission",
+  "wpId": 226060,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/humanities-sciences/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/humanities-sciences/vision-mission/",
+  "parentKey": "departments/humanities-sciences",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/humanities-sciences",
+      "title": "Humanities & Sciences"
+    }
+  ],
+  "modified": "2024-09-20T11:08:59",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To impart basic knowledge of science and humanities in Engineering Education with applied orientation to meet the technological and socio economic needs of the nation.",
+      "text": "To impart basic knowledge of science and humanities in Engineering Education with applied orientation to meet the technological and socio economic needs of the nation."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To synchronize knowledge of science and Humanities with engineering through vibrant curriculum and pedagogy.",
+      "text": "To synchronize knowledge of science and Humanities with engineering through vibrant curriculum and pedagogy."
+    },
+    {
+      "type": "paragraph",
+      "html": "To create entrepreneur, engineers and responsible citizens to address societal challenges with technical competencies and discipline.",
+      "text": "To create entrepreneur, engineers and responsible citizens to address societal challenges with technical competencies and discipline."
+    },
+    {
+      "type": "paragraph",
+      "html": "To provide value based ethical, moral education with a human face focusing on the four skills of the English language LSRW to the budding Engineers and Scientists.",
+      "text": "To provide value based ethical, moral education with a human face focusing on the four skills of the English language LSRW to the budding Engineers and Scientists."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

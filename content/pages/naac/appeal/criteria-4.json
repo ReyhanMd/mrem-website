@@ -1,0 +1,91 @@
+{
+  "key": "naac/appeal/criteria-4",
+  "wpId": 232270,
+  "kind": "page",
+  "title": "Criteria 4",
+  "oldPath": "/naac/appeal/criteria-4/",
+  "sourceUrl": "https://mrem.ac.in/naac/appeal/criteria-4/",
+  "parentKey": "naac/appeal",
+  "breadcrumbs": [
+    {
+      "key": "naac",
+      "title": "NAAC"
+    },
+    {
+      "key": "naac/appeal",
+      "title": "Appeal"
+    }
+  ],
+  "modified": "2025-02-01T07:16:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "Criteria 4 – Infrastructure and Learning Resources (100)",
+            "text": "Criteria 4 – Infrastructure and Learning Resources (100)"
+          }
+        ],
+        [
+          {
+            "html": "Metric",
+            "text": "Metric"
+          },
+          {
+            "html": "Parameter",
+            "text": "Parameter"
+          },
+          {
+            "html": "Link",
+            "text": "Link"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4.2.1",
+            "text": "4.2.1"
+          },
+          {
+            "html": "Library is automated with digital facilities using Integrated Library Management System (ILMS), adequate subscriptions to e-resources including provision links to OER repositories, amount spend on purchase of books, journals and usage of library.",
+            "text": "Library is automated with digital facilities using Integrated Library Management System (ILMS), adequate subscriptions to e-resources including provision links to OER repositories, amount spend on purchase of books, journals and usage of library."
+          },
+          {
+            "html": "&nbsp; &nbsp; &nbsp;View Document",
+            "text": "View Document"
+          }
+        ],
+        [
+          {
+            "html": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4.3.1",
+            "text": "4.3.1"
+          },
+          {
+            "html": "Institution frequently updates its IT facilities and provides sufficient bandwidth for internet connection.",
+            "text": "Institution frequently updates its IT facilities and provides sufficient bandwidth for internet connection."
+          },
+          {
+            "html": "&nbsp; &nbsp; View Document",
+            "text": "View Document"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "html": ".",
+      "text": "."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

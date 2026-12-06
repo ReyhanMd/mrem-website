@@ -1,0 +1,324 @@
+{
+  "key": "departments/electronics-communications-engineering/faculty-profiles",
+  "wpId": 227407,
+  "kind": "page",
+  "title": "Faculty",
+  "oldPath": "/departments/electronics-communications-engineering/faculty-profiles/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/faculty-profiles/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2024-04-28T12:29:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>Name of the faculty</strong>",
+            "text": "Name of the faculty"
+          },
+          {
+            "html": "<strong>GENDER</strong>",
+            "text": "GENDER"
+          },
+          {
+            "html": "<strong>DESIGNATION</strong>",
+            "text": "DESIGNATION"
+          },
+          {
+            "html": "<strong>QUALIFICATION</strong>",
+            "text": "QUALIFICATION"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>1</strong>",
+            "text": "1"
+          },
+          {
+            "html": "KUNAMALLA SARITHA",
+            "text": "KUNAMALLA SARITHA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>2</strong>",
+            "text": "2"
+          },
+          {
+            "html": "GANGONE SWATHI",
+            "text": "GANGONE SWATHI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>3&nbsp;</strong>",
+            "text": "3"
+          },
+          {
+            "html": "GHODKE VISHWANATH",
+            "text": "GHODKE VISHWANATH"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "KONAPALLY PREM SAGAR",
+            "text": "KONAPALLY PREM SAGAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<strong>5</strong>",
+            "text": "5"
+          },
+          {
+            "html": "BILLA SHIRISHA",
+            "text": "BILLA SHIRISHA"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>6</strong>",
+            "text": "6"
+          },
+          {
+            "html": "HARILAL J",
+            "text": "HARILAL J"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>7</strong>",
+            "text": "7"
+          },
+          {
+            "html": "JILLELA KAVITHA",
+            "text": "JILLELA KAVITHA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>8</strong>",
+            "text": "8"
+          },
+          {
+            "html": "MEDIPALLY NAGASRI",
+            "text": "MEDIPALLY NAGASRI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>9</strong>",
+            "text": "9"
+          },
+          {
+            "html": "KONA VENKATA GANESH",
+            "text": "KONA VENKATA GANESH"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<strong>10</strong>",
+            "text": "10"
+          },
+          {
+            "html": "PARRI KRISHNA RAO",
+            "text": "PARRI KRISHNA RAO"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>11</strong>",
+            "text": "11"
+          },
+          {
+            "html": "CHERUKU HARIVEENA",
+            "text": "CHERUKU HARIVEENA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>12</strong>",
+            "text": "12"
+          },
+          {
+            "html": "DATTI ATCHUTARAO",
+            "text": "DATTI ATCHUTARAO"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

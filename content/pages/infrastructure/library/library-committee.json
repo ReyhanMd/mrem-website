@@ -1,0 +1,236 @@
+{
+  "key": "infrastructure/library/library-committee",
+  "wpId": 229191,
+  "kind": "page",
+  "title": "Library Committee",
+  "oldPath": "/infrastructure/library/library-committee/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/library-committee/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2025-04-10T09:09:06",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name of the Member</strong>",
+            "text": "Name of the Member"
+          },
+          {
+            "html": "<strong>Back Ground</strong>",
+            "text": "Back Ground"
+          },
+          {
+            "html": "<strong>Designation in the Committee</strong>",
+            "text": "Designation in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr. M. Sreedhar Reddy",
+            "text": "Dr. M. Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of MREM",
+            "text": "Principal of MREM"
+          },
+          {
+            "html": "Chairman",
+            "text": "Chairman"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Mr G Jaya Krishna",
+            "text": "Mr G Jaya Krishna"
+          },
+          {
+            "html": "Librarian",
+            "text": "Librarian"
+          },
+          {
+            "html": "Coordinator",
+            "text": "Coordinator"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr B Subba Ratnam",
+            "text": "Dr B Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "K. Swathi",
+            "text": "K. Swathi"
+          },
+          {
+            "html": "Asst. Librarian",
+            "text": "Asst. Librarian"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mr E Shravan Kumar",
+            "text": "Mr E Shravan Kumar"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mr K Srinivas",
+            "text": "Mr K Srinivas"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mr I Sree Vidya",
+            "text": "Mr I Sree Vidya"
+          },
+          {
+            "html": "Assistant Professor of EEE",
+            "text": "Assistant Professor of EEE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mr P Sreenivasa Kumar",
+            "text": "Mr P Sreenivasa Kumar"
+          },
+          {
+            "html": "Assistant Professor of Mech.",
+            "text": "Assistant Professor of Mech."
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr M Ravinder Reddy",
+            "text": "Mr M Ravinder Reddy"
+          },
+          {
+            "html": "Assistant Professor of H&amp;S",
+            "text": "Assistant Professor of H&S"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Mrs M Rajitha",
+            "text": "Mrs M Rajitha"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

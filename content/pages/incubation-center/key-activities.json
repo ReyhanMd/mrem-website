@@ -1,0 +1,58 @@
+{
+  "key": "incubation-center/key-activities",
+  "wpId": 232507,
+  "kind": "page",
+  "title": "Key Activities",
+  "oldPath": "/incubation-center/key-activities/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/key-activities/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T11:45:50",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Key Activities:</strong>",
+      "text": "Key Activities:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "Providing Incubation facilities for early stage Start Ups and Industries looking for scale up",
+          "text": "Providing Incubation facilities for early stage Start Ups and Industries looking for scale up"
+        },
+        {
+          "html": "Promoting entrepreneurship among young minds of DBIT and other associate institutions",
+          "text": "Promoting entrepreneurship among young minds of DBIT and other associate institutions"
+        },
+        {
+          "html": "Training Faculty members of academic institutions as Trainers and Motivators for entrepreneurship development",
+          "text": "Training Faculty members of academic institutions as Trainers and Motivators for entrepreneurship development"
+        },
+        {
+          "html": "Technology Development Programs for budding entrepreneurs",
+          "text": "Technology Development Programs for budding entrepreneurs"
+        },
+        {
+          "html": "Actively engaged in Research and Development resulting in technology transfer to MSME’s and Start Ups",
+          "text": "Actively engaged in Research and Development resulting in technology transfer to MSME’s and Start Ups"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

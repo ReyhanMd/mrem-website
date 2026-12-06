@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/mechanical-ews",
+  "wpId": 233044,
+  "kind": "page",
+  "title": "Mechanical EWS",
+  "oldPath": "/virtual-tour/mechanical-ews/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/mechanical-ews/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:09:26",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749229748696!6m8!1m7!1sCAoSHENJQUJJaEF0aGpTQW1tSjlMSFFqcld1cHNqOGM.!2m2!1d17.63293146431555!2d78.50593343835034!3f216.43!4f-15.530000000000001!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

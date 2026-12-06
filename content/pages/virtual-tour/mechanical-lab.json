@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/mechanical-lab",
+  "wpId": 233042,
+  "kind": "page",
+  "title": "Mechanical Lab",
+  "oldPath": "/virtual-tour/mechanical-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/mechanical-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:08:38",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749229705927!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYnJJQUFjc0o.!2m2!1d17.63294102179423!2d78.50595987962758!3f323!4f-7.069999999999993!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

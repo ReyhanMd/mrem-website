@@ -1,0 +1,51 @@
+{
+  "key": "departments/electronics-communications-engineering/vision-mission",
+  "wpId": 225589,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/electronics-communications-engineering/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/vision-mission/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2024-09-20T10:22:26",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vision:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The ambition is to produce competent Electronics and Communication Engineering Graduates capable of making valuable contributions in the field of Electronics and Communication Engineering",
+      "text": "The ambition is to produce competent Electronics and Communication Engineering Graduates capable of making valuable contributions in the field of Electronics and Communication Engineering"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission:"
+    },
+    {
+      "type": "paragraph",
+      "html": "Student Support Systems: To produce globally competitive ECE graduates with strong technical knowledge through latest pedagogical techniques and ICT tools.<br> Training the students as per the industry needs: To impart interdisciplinary skills in the students for analyzing and designing electronic systems using multifarious CAD tools and advanced communication technologies.<br> Educating the students, the needs of society: To conduct programs fostering ethical and innovative thinking for developing future leaders, prioritizing societal health, safety, and environmental concerns.",
+      "text": "Student Support Systems: To produce globally competitive ECE graduates with strong technical knowledge through latest pedagogical techniques and ICT tools. Training the students as per the industry needs: To impart interdisciplinary skills in the students for analyzing and designing electronic systems using multifarious CAD tools and advanced communication technologies. Educating the students, the needs of society: To conduct programs fostering ethical and innovative thinking for developing future leaders, prioritizing societal health, safety, and environmental concerns."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

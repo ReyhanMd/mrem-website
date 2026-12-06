@@ -1,0 +1,30 @@
+{
+  "key": "academics",
+  "wpId": 195,
+  "kind": "page",
+  "title": "ACADEMICS",
+  "oldPath": "/academics/",
+  "sourceUrl": "https://mrem.ac.in/academics/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-07-01T11:17:21",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "ACADEMICS"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

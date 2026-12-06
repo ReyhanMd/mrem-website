@@ -1,0 +1,81 @@
+{
+  "key": "placements-cell/student-training",
+  "wpId": 226463,
+  "kind": "page",
+  "title": "Student Training",
+  "oldPath": "/placements-cell/student-training/",
+  "sourceUrl": "https://mrem.ac.in/placements-cell/student-training/",
+  "parentKey": "placements-cell",
+  "breadcrumbs": [
+    {
+      "key": "placements-cell",
+      "title": "Placements Cell"
+    }
+  ],
+  "modified": "2024-09-20T10:38:46",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Coordination meetings between industry and MREM for training and placements are conducted to provide job experience for the student"
+    },
+    {
+      "type": "paragraph",
+      "html": "Imparts training in soft skills to the students from the first year class onwards to prepare them for careers in industry",
+      "text": "Imparts training in soft skills to the students from the first year class onwards to prepare them for careers in industry"
+    },
+    {
+      "type": "paragraph",
+      "html": "In addition to the Soft Skills training program, we also conduct a 10 hour program to refresh the technical skills of the final year students to face the Technical Test &amp; Interviews. This program basically deals with “C” and Data Structures and is very much helpful for the non-computer science students who opt for software jobs.",
+      "text": "In addition to the Soft Skills training program, we also conduct a 10 hour program to refresh the technical skills of the final year students to face the Technical Test & Interviews. This program basically deals with “C” and Data Structures and is very much helpful for the non-computer science students who opt for software jobs."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Roles Of T&P Cell:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<i></i>Giving Pre-Placement Training to students",
+          "text": "Giving Pre-Placement Training to students"
+        },
+        {
+          "html": "<i></i>Arranging On Campus and Off Campus interviews",
+          "text": "Arranging On Campus and Off Campus interviews"
+        },
+        {
+          "html": "<i></i>Arranging Industry Interaction",
+          "text": "Arranging Industry Interaction"
+        },
+        {
+          "html": "<i></i>Arranging Personality Development Programmes",
+          "text": "Arranging Personality Development Programmes"
+        },
+        {
+          "html": "<i></i>Imparts training in soft skills to the students from the first year class onwards to prepare them for careers in industry",
+          "text": "Imparts training in soft skills to the students from the first year class onwards to prepare them for careers in industry"
+        },
+        {
+          "html": "<i></i>Coordinates between industry and MREM for training and placements.",
+          "text": "Coordinates between industry and MREM for training and placements."
+        },
+        {
+          "html": "<i></i>To refresh the technical skills of the final year students to face the Technical Test &amp; Interviews. This program basically deals with “C” and Data Structures and is very much helpful for the non-computer science students who opt for software jobs.",
+          "text": "To refresh the technical skills of the final year students to face the Technical Test & Interviews. This program basically deals with “C” and Data Structures and is very much helpful for the non-computer science students who opt for software jobs."
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

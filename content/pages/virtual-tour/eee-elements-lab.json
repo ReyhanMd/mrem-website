@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/eee-elements-lab",
+  "wpId": 233029,
+  "kind": "page",
+  "title": "EEE Elements Lab",
+  "oldPath": "/virtual-tour/eee-elements-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/eee-elements-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T16:59:42",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749229170456!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYmxZQURQOVg.!2m2!1d17.63294102179423!2d78.50595987962758!3f51.34!4f-5.140000000000001!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

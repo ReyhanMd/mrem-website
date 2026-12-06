@@ -1,0 +1,44 @@
+{
+  "key": "gallery/womens-day-2023",
+  "wpId": 228669,
+  "kind": "page",
+  "title": "Womens Day 2023",
+  "oldPath": "/gallery/womens-day-2023/",
+  "sourceUrl": "https://mrem.ac.in/gallery/womens-day-2023/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:07:12",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>IGNITE 2025</strong> <a href=\"https://ignite2025.in/\">https://ignite2025.in/</a>",
+      "text": "IGNITE 2025 https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7470-3-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7476-3-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7508-2-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7532-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7534-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_7563-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

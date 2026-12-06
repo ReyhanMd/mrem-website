@@ -1,0 +1,192 @@
+{
+  "key": "departments/cse-cyber-security/faculty-profiles",
+  "wpId": 227401,
+  "kind": "page",
+  "title": "Faculty",
+  "oldPath": "/departments/cse-cyber-security/faculty-profiles/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-cyber-security/faculty-profiles/",
+  "parentKey": "departments/cse-cyber-security",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-cyber-security",
+      "title": "CSE – Cyber Security"
+    }
+  ],
+  "modified": "2024-04-28T12:21:32",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name of the Faculty</strong>",
+            "text": "Name of the Faculty"
+          },
+          {
+            "html": "<strong>GENDER</strong>",
+            "text": "GENDER"
+          },
+          {
+            "html": "<strong>Designation</strong>",
+            "text": "Designation"
+          },
+          {
+            "html": "<strong>Highest Qualification</strong>",
+            "text": "Highest Qualification"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>1.<br> </strong>",
+            "text": "1."
+          },
+          {
+            "html": "AREPU YUVA KISHORE",
+            "text": "AREPU YUVA KISHORE"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>2.</strong>",
+            "text": "2."
+          },
+          {
+            "html": "MOHAMMAD SAYYEDPASHA",
+            "text": "MOHAMMAD SAYYEDPASHA"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>3.</strong>",
+            "text": "3."
+          },
+          {
+            "html": "MOHAMMED YOUNUS MOHAMMED YOUNUS",
+            "text": "MOHAMMED YOUNUS MOHAMMED YOUNUS"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>4.</strong>",
+            "text": "4."
+          },
+          {
+            "html": "EGA PRIYANKA",
+            "text": "EGA PRIYANKA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>5.</strong>",
+            "text": "5."
+          },
+          {
+            "html": "CHERLAPALLY SWAPNA",
+            "text": "CHERLAPALLY SWAPNA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>6.</strong>",
+            "text": "6."
+          },
+          {
+            "html": "RAVI KOTA",
+            "text": "RAVI KOTA"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

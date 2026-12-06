@@ -1,0 +1,53 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/head-of-the-department",
+  "wpId": 225632,
+  "kind": "page",
+  "title": "Head of the department",
+  "oldPath": "/departments/electrical-and-electronics-engineering/head-of-the-department/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/head-of-the-department/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-02-02T03:24:13",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.37.39.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>Dr. Kallol Bhaumik</strong>",
+      "text": "Dr. Kallol Bhaumik"
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>M.Tech., Ph.D</strong>",
+      "text": "M.Tech., Ph.D"
+    },
+    {
+      "type": "paragraph",
+      "html": "Dr. Kallol Bhaumik completed his B.Tech in Electrical Engineering from the West Bengal University of Technology, West Bengal, India, in 2011. He further pursued M.Tech in Power Systems from the West Bengal University of Technology, West Bengal, India, in 2013. In 2022, he successfully earned his Ph.D. from IIT (ISM), Dhanbad, India. Dr. Bhaumik currently serves as an Associate Professor in the Department of Electrical and Electronics Engineering at Malla Reddy Engineering College and Management Sciences, located in Hyderabad, Telangana, India. With a decade of combined experience in both teaching and industry, he has obtained three patents and contributed to numerous publications in national and international journals and conferences. His research areas of interest encompass Wireless Power Transfer, EV, Power Electronics Applications, Application of High-Frequency Converter, Resonant power conversion, mainly applied to contactless energy transfer, high-frequency induction heating systems, and Multi-zone Multi-output Inverters.",
+      "text": "Dr. Kallol Bhaumik completed his B.Tech in Electrical Engineering from the West Bengal University of Technology, West Bengal, India, in 2011. He further pursued M.Tech in Power Systems from the West Bengal University of Technology, West Bengal, India, in 2013. In 2022, he successfully earned his Ph.D. from IIT (ISM), Dhanbad, India. Dr. Bhaumik currently serves as an Associate Professor in the Department of Electrical and Electronics Engineering at Malla Reddy Engineering College and Management Sciences, located in Hyderabad, Telangana, India. With a decade of combined experience in both teaching and industry, he has obtained three patents and contributed to numerous publications in national and international journals and conferences. His research areas of interest encompass Wireless Power Transfer, EV, Power Electronics Applications, Application of High-Frequency Converter, Resonant power conversion, mainly applied to contactless energy transfer, high-frequency induction heating systems, and Multi-zone Multi-output Inverters."
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.37.39.jpeg"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

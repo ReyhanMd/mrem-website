@@ -1,0 +1,49 @@
+{
+  "key": "about-college/about-chairman",
+  "wpId": 496,
+  "kind": "page",
+  "title": "Chairman",
+  "oldPath": "/about-college/about-chairman/",
+  "sourceUrl": "https://mrem.ac.in/about-college/about-chairman/",
+  "parentKey": "about-college",
+  "breadcrumbs": [
+    {
+      "key": "about-college",
+      "title": "ABOUT COLLEGE"
+    }
+  ],
+  "modified": "2024-07-30T10:38:48",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/07/chairman.png",
+      "alt": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sri. V Malla Reddy"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Chairman"
+    },
+    {
+      "type": "paragraph",
+      "html": "Education is empowerment leading to foster individual, social, professional and economic development and it shapes the difference between the worlds today. <strong>Sri V Malla Reddy</strong> Chairman is the backbone of Malla Reddy Engineering College and Management Sciences. His dynamic and intelligent leadership has been instrumental in the phenomenal growth of the college. Altruism and industrious attitudes are his strengths and they are the key factors for success of Malla Reddy Engineering College and Management Sciences. His vision was to bring technical education to the door step of rural India. The establishment of this college has fulfilled his long cherished dream of starting an Engineering College to serve the society offering technical education in both conventional and hi-tech disciplines of engineering with all the state-of-the-art facilities. There is no better place to advance your career than Malla Reddy Engineering College and Management Sciences, being your promising future here.",
+      "text": "Education is empowerment leading to foster individual, social, professional and economic development and it shapes the difference between the worlds today. Sri V Malla Reddy Chairman is the backbone of Malla Reddy Engineering College and Management Sciences. His dynamic and intelligent leadership has been instrumental in the phenomenal growth of the college. Altruism and industrious attitudes are his strengths and they are the key factors for success of Malla Reddy Engineering College and Management Sciences. His vision was to bring technical education to the door step of rural India. The establishment of this college has fulfilled his long cherished dream of starting an Engineering College to serve the society offering technical education in both conventional and hi-tech disciplines of engineering with all the state-of-the-art facilities. There is no better place to advance your career than Malla Reddy Engineering College and Management Sciences, being your promising future here."
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/07/chairman.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

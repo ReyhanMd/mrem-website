@@ -1,0 +1,830 @@
+{
+  "key": "departments/master-of-business-administration-mba/faculty-profiles",
+  "wpId": 227414,
+  "kind": "page",
+  "title": "Faculty",
+  "oldPath": "/departments/master-of-business-administration-mba/faculty-profiles/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/faculty-profiles/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-04-30T09:44:03",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<b>S.NO</b>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<b>Name of the faculty</b>",
+            "text": "Name of the faculty"
+          },
+          {
+            "html": "<b>GENDER</b>",
+            "text": "GENDER"
+          },
+          {
+            "html": "<b>DESIGNATION</b>",
+            "text": "DESIGNATION"
+          },
+          {
+            "html": "<b>QUALIFICATION</b>",
+            "text": "QUALIFICATION"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<b>1</b>",
+            "text": "1"
+          },
+          {
+            "html": "YARRAM SWETHA",
+            "text": "YARRAM SWETHA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>2</b>",
+            "text": "2"
+          },
+          {
+            "html": "SANAGAPALLI NAGA JYOTHI RADHIKA",
+            "text": "SANAGAPALLI NAGA JYOTHI RADHIKA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<b>3</b>",
+            "text": "3"
+          },
+          {
+            "html": "PUTTA SHYAM REDDY",
+            "text": "PUTTA SHYAM REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>4</b>",
+            "text": "4"
+          },
+          {
+            "html": "MARRI ANANTH REDDY",
+            "text": "MARRI ANANTH REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>5&nbsp;</b>",
+            "text": "5"
+          },
+          {
+            "html": "MOHAMMAD SOHAIL BABA",
+            "text": "MOHAMMAD SOHAIL BABA"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>6</b>",
+            "text": "6"
+          },
+          {
+            "html": "GEETHA RANI.K",
+            "text": "GEETHA RANI.K"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>7</b>",
+            "text": "7"
+          },
+          {
+            "html": "SHAIK MASTAN VALI",
+            "text": "SHAIK MASTAN VALI"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<b>8</b>",
+            "text": "8"
+          },
+          {
+            "html": "SEEMA NAAZNEEN",
+            "text": "SEEMA NAAZNEEN"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>9</b>",
+            "text": "9"
+          },
+          {
+            "html": "POLLAM HARISH YADAV",
+            "text": "POLLAM HARISH YADAV"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>10</b>",
+            "text": "10"
+          },
+          {
+            "html": "GANTA MOULI",
+            "text": "GANTA MOULI"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Professor",
+            "text": "Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>11</b>",
+            "text": "11"
+          },
+          {
+            "html": "TATIREDDY SUDHAKAR REDDY",
+            "text": "TATIREDDY SUDHAKAR REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>12</b>",
+            "text": "12"
+          },
+          {
+            "html": "GOLIPALLY SOWJANYA",
+            "text": "GOLIPALLY SOWJANYA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>13</b>",
+            "text": "13"
+          },
+          {
+            "html": "THOLICHUKKA SRIKANTH",
+            "text": "THOLICHUKKA SRIKANTH"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>14</b>",
+            "text": "14"
+          },
+          {
+            "html": "SHAIK MOHAMMAD RAFI",
+            "text": "SHAIK MOHAMMAD RAFI"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<b>15</b>",
+            "text": "15"
+          },
+          {
+            "html": "GOLLAPUDI KARTHIK CHAKRAVARTHY",
+            "text": "GOLLAPUDI KARTHIK CHAKRAVARTHY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>16</b>",
+            "text": "16"
+          },
+          {
+            "html": "ESSIMILA MAHESH",
+            "text": "ESSIMILA MAHESH"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>17</b>",
+            "text": "17"
+          },
+          {
+            "html": "KANDHUKURI PRASANNA",
+            "text": "KANDHUKURI PRASANNA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>18</b>",
+            "text": "18"
+          },
+          {
+            "html": "GUDAPATI PRIYA DARSINI",
+            "text": "GUDAPATI PRIYA DARSINI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>19</b>",
+            "text": "19"
+          },
+          {
+            "html": "CHINDRADA KAVITHA",
+            "text": "CHINDRADA KAVITHA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>20</b>",
+            "text": "20"
+          },
+          {
+            "html": "MEHRAJ JABEEN BANGAN PALLI SHAIK",
+            "text": "MEHRAJ JABEEN BANGAN PALLI SHAIK"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<b>21</b>",
+            "text": "21"
+          },
+          {
+            "html": "MOHAMMAD SOFIA UNISSA",
+            "text": "MOHAMMAD SOFIA UNISSA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>22</strong>",
+            "text": "22"
+          },
+          {
+            "html": "MEDIPALLY RAJITHA",
+            "text": "MEDIPALLY RAJITHA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>23</strong>",
+            "text": "23"
+          },
+          {
+            "html": "UNNISA THAIR",
+            "text": "UNNISA THAIR"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>24</strong>",
+            "text": "24"
+          },
+          {
+            "html": "MATTA KUMARI PARIMALA",
+            "text": "MATTA KUMARI PARIMALA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>25</strong>",
+            "text": "25"
+          },
+          {
+            "html": "TEKULAPALLY NIHARIKA REDDY",
+            "text": "TEKULAPALLY NIHARIKA REDDY"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>26</strong>",
+            "text": "26"
+          },
+          {
+            "html": "CHIRRA NARENDAR REDDY",
+            "text": "CHIRRA NARENDAR REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>27</strong>",
+            "text": "27"
+          },
+          {
+            "html": "MAMINDLA POOJA YADAV",
+            "text": "MAMINDLA POOJA YADAV"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>28</strong>",
+            "text": "28"
+          },
+          {
+            "html": "SINGARENI PRABHAKAR",
+            "text": "SINGARENI PRABHAKAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>29</strong>",
+            "text": "29"
+          },
+          {
+            "html": "NALLAMOTHU SAPTA SAGAR",
+            "text": "NALLAMOTHU SAPTA SAGAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>30</strong>",
+            "text": "30"
+          },
+          {
+            "html": "PATLOLLA SHRUTHI",
+            "text": "PATLOLLA SHRUTHI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>31</strong>",
+            "text": "31"
+          },
+          {
+            "html": "RYAKALA SANDHYA",
+            "text": "RYAKALA SANDHYA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>32</strong>",
+            "text": "32"
+          },
+          {
+            "html": "APPALA SAI KIRAN",
+            "text": "APPALA SAI KIRAN"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>33</strong>",
+            "text": "33"
+          },
+          {
+            "html": "POTHULA VIJAYA GANGA",
+            "text": "POTHULA VIJAYA GANGA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Associate Professor",
+            "text": "Associate Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>34</strong>",
+            "text": "34"
+          },
+          {
+            "html": "SRIPATHI PRAVEEN",
+            "text": "SRIPATHI PRAVEEN"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>35</strong>",
+            "text": "35"
+          },
+          {
+            "html": "PATLOLLA SWAPNA",
+            "text": "PATLOLLA SWAPNA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

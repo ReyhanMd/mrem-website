@@ -1,0 +1,285 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/sports-committee",
+  "wpId": 229181,
+  "kind": "page",
+  "title": "Sports Committee",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/sports-committee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/sports-committee/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-06-28T05:50:03",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<b>Objective</b>",
+      "text": "Objective"
+    },
+    {
+      "type": "paragraph",
+      "html": "To provide healthy leisure time for every MREM students.",
+      "text": "To provide healthy leisure time for every MREM students."
+    },
+    {
+      "type": "paragraph",
+      "html": "<b>Role and Responsibilities</b>",
+      "text": "Role and Responsibilities"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "<b>Coordination with the Student Sports&nbsp; Convener</b> Keeping stock of previous and current years’ sports goods. Ordering sports goods in consultation with the Office Superintendent. Arranging the venues for sports&nbsp;events&nbsp;in&nbsp;consultation with&nbsp;the&nbsp;Office Superintendent. Drawing lots for various sports.",
+          "text": "Coordination with the Student Sports Convener Keeping stock of previous and current years’ sports goods. Ordering sports goods in consultation with the Office Superintendent. Arranging the venues for sports events in consultation with the Office Superintendent. Drawing lots for various sports."
+        },
+        {
+          "html": "<b>Coordination with the Principal</b> Obtaining permission to hold sports events in the college campus. To recommend students for permission to participate in the intra-or inter-college events. To recommend sanction for Entry/Registration Fees to participate in various sports events. To recommend attendance to students who have taken part in sports events.",
+          "text": "Coordination with the Principal Obtaining permission to hold sports events in the college campus. To recommend students for permission to participate in the intra-or inter-college events. To recommend sanction for Entry/Registration Fees to participate in various sports events. To recommend attendance to students who have taken part in sports events."
+        },
+        {
+          "html": "Sort out any issues taking place during matches (team selections, objections, quarrels etc.).",
+          "text": "Sort out any issues taking place during matches (team selections, objections, quarrels etc.)."
+        },
+        {
+          "html": "Maintaining discipline in all events happening in and outside the college.",
+          "text": "Maintaining discipline in all events happening in and outside the college."
+        },
+        {
+          "html": "Holding sports events for staff members.",
+          "text": "Holding sports events for staff members."
+        },
+        {
+          "html": "Maintaining records of sports events attended by students outside the college, within the University and outside. This is especially important from the Annual Day point of view, as the information is required for the Principal’s Report and Prize Distribution Ceremony.",
+          "text": "Maintaining records of sports events attended by students outside the college, within the University and outside. This is especially important from the Annual Day point of view, as the information is required for the Principal’s Report and Prize Distribution Ceremony."
+        },
+        {
+          "html": "The schedule of events for the whole academic year shall be finalized well in advance in consultation with the Students’ Sports Committee.",
+          "text": "The schedule of events for the whole academic year shall be finalized well in advance in consultation with the Students’ Sports Committee."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name of the Member</strong>",
+            "text": "Name of the Member"
+          },
+          {
+            "html": "<strong>Back Ground</strong>",
+            "text": "Back Ground"
+          },
+          {
+            "html": "<strong>Position in the Committee</strong>",
+            "text": "Position in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr. M. Sreedhar Reddy",
+            "text": "Dr. M. Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of Mrem",
+            "text": "Principal of Mrem"
+          },
+          {
+            "html": "Chairman",
+            "text": "Chairman"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Mr. N. Prashanth",
+            "text": "Mr. N. Prashanth"
+          },
+          {
+            "html": "Physical Director",
+            "text": "Physical Director"
+          },
+          {
+            "html": "Convener",
+            "text": "Convener"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr. B. Subba Ratnam",
+            "text": "Dr. B. Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mr. B. Mahesh",
+            "text": "Mr. B. Mahesh"
+          },
+          {
+            "html": "Administrative Officer",
+            "text": "Administrative Officer"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mr. K. Venkata Krishna",
+            "text": "Mr. K. Venkata Krishna"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mr. G. Prudhvidhar",
+            "text": "Mr. G. Prudhvidhar"
+          },
+          {
+            "html": "Assistant Professor of Maths",
+            "text": "Assistant Professor of Maths"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mr. J. Harilal",
+            "text": "Mr. J. Harilal"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mr. Md. Sayeed Pasha",
+            "text": "Mr. Md. Sayeed Pasha"
+          },
+          {
+            "html": "Assistant Professor of CSD",
+            "text": "Assistant Professor of CSD"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr. S. Abhishek Yadav",
+            "text": "Mr. S. Abhishek Yadav"
+          },
+          {
+            "html": "Assistant Professor of IT",
+            "text": "Assistant Professor of IT"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Mr. Md. Sohail Baba",
+            "text": "Mr. Md. Sohail Baba"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

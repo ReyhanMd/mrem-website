@@ -1,0 +1,30 @@
+{
+  "key": "admissions2023",
+  "wpId": 227189,
+  "kind": "page",
+  "title": "Admissions2023",
+  "oldPath": "/admissions2023/",
+  "sourceUrl": "https://mrem.ac.in/admissions2023/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2023-06-22T10:35:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Admissions2023"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

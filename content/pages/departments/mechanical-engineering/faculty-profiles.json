@@ -1,0 +1,302 @@
+{
+  "key": "departments/mechanical-engineering/faculty-profiles",
+  "wpId": 227417,
+  "kind": "page",
+  "title": "Faculty",
+  "oldPath": "/departments/mechanical-engineering/faculty-profiles/",
+  "sourceUrl": "https://mrem.ac.in/departments/mechanical-engineering/faculty-profiles/",
+  "parentKey": "departments/mechanical-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/mechanical-engineering",
+      "title": "Mechanical Engineering"
+    }
+  ],
+  "modified": "2026-07-16T12:28:39",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.NO</strong>",
+            "text": "S.NO"
+          },
+          {
+            "html": "<strong>NAME OF THE FACULTY</strong>",
+            "text": "NAME OF THE FACULTY"
+          },
+          {
+            "html": "<strong>GENDER</strong>",
+            "text": "GENDER"
+          },
+          {
+            "html": "<strong>DESIGNATION</strong>",
+            "text": "DESIGNATION"
+          },
+          {
+            "html": "<strong>QUALIFICATION</strong>",
+            "text": "QUALIFICATION"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "<strong>1</strong>",
+            "text": "1"
+          },
+          {
+            "html": "P SREENIVASA KUMAR",
+            "text": "P SREENIVASA KUMAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>2</strong>",
+            "text": "2"
+          },
+          {
+            "html": "VASA RAMAlINGESWARA RAO",
+            "text": "VASA RAMAlINGESWARA RAO"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>3</strong>",
+            "text": "3"
+          },
+          {
+            "html": "CHITTOR NAGA VENKATA SRIDHAR",
+            "text": "CHITTOR NAGA VENKATA SRIDHAR"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Professor",
+            "text": "Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<strong>4</strong>",
+            "text": "4"
+          },
+          {
+            "html": "BAIRAPAKA RAVI",
+            "text": "BAIRAPAKA RAVI"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>5</strong>",
+            "text": "5"
+          },
+          {
+            "html": "BHAVANASI SUBBARATNAM",
+            "text": "BHAVANASI SUBBARATNAM"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Professor",
+            "text": "Professor"
+          },
+          {
+            "html": "PhD",
+            "text": "PhD"
+          }
+        ],
+        [
+          {
+            "html": "<strong>6</strong>",
+            "text": "6"
+          },
+          {
+            "html": "ISKALA KRISHNA MURALI",
+            "text": "ISKALA KRISHNA MURALI"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>7</strong>",
+            "text": "7"
+          },
+          {
+            "html": "MIDIDODDI JYOTHI",
+            "text": "MIDIDODDI JYOTHI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>8</strong>",
+            "text": "8"
+          },
+          {
+            "html": "SUKANYA KASHABOINA",
+            "text": "SUKANYA KASHABOINA"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>9</strong>",
+            "text": "9"
+          },
+          {
+            "html": "VEMULA BHARATH SIMHA REDDY",
+            "text": "VEMULA BHARATH SIMHA REDDY"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>11</strong>",
+            "text": "11"
+          },
+          {
+            "html": "RAM KISHORE BABU",
+            "text": "RAM KISHORE BABU"
+          },
+          {
+            "html": "Male",
+            "text": "Male"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ],
+        [
+          {
+            "html": "<strong>12</strong>",
+            "text": "12"
+          },
+          {
+            "html": "RAMADUGU UMA RANI",
+            "text": "RAMADUGU UMA RANI"
+          },
+          {
+            "html": "Female",
+            "text": "Female"
+          },
+          {
+            "html": "Assistant Professor",
+            "text": "Assistant Professor"
+          },
+          {
+            "html": "PG",
+            "text": "PG"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

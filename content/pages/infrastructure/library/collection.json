@@ -1,0 +1,600 @@
+{
+  "key": "infrastructure/library/collection",
+  "wpId": 225382,
+  "kind": "page",
+  "title": "Collection",
+  "oldPath": "/infrastructure/library/collection/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/collection/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2025-04-10T09:07:57",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The following table shows the data relating to the library collection:"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "Title",
+            "text": "Title"
+          },
+          {
+            "html": "Quantity",
+            "text": "Quantity"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Total number of volumes",
+            "text": "Total number of volumes"
+          },
+          {
+            "html": "33961",
+            "text": "33961"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Total number of Titles",
+            "text": "Total number of Titles"
+          },
+          {
+            "html": "5654",
+            "text": "5654"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "No. of Journals",
+            "text": "No. of Journals"
+          },
+          {
+            "html": "72",
+            "text": "72"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "No. of Magazines",
+            "text": "No. of Magazines"
+          },
+          {
+            "html": "20",
+            "text": "20"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Total Back Volumes",
+            "text": "Total Back Volumes"
+          },
+          {
+            "html": "500",
+            "text": "500"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Project Reports",
+            "text": "Project Reports"
+          },
+          {
+            "html": "1300",
+            "text": "1300"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Total No. of DVD &amp; CD",
+            "text": "Total No. of DVD & CD"
+          },
+          {
+            "html": "1160+",
+            "text": "1160+"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "E-Journals",
+            "text": "E-Journals"
+          },
+          {
+            "html": "10000+",
+            "text": "10000+"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "E-Books",
+            "text": "E-Books"
+          },
+          {
+            "html": "20000+",
+            "text": "20000+"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "News Papers",
+            "text": "News Papers"
+          },
+          {
+            "html": "8",
+            "text": "8"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "News Letters",
+            "text": "News Letters"
+          },
+          {
+            "html": "04",
+            "text": "04"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Books Summary:"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Department-wise number of Books, Journals and E Journals:"
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "S No",
+            "text": "S No"
+          },
+          {
+            "html": "Course",
+            "text": "Course"
+          },
+          {
+            "html": "Titles",
+            "text": "Titles"
+          },
+          {
+            "html": "Volumes",
+            "text": "Volumes"
+          },
+          {
+            "html": "Journals (Indian)",
+            "text": "Journals (Indian)"
+          },
+          {
+            "html": "Journals (Foreign)",
+            "text": "Journals (Foreign)"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "B.Tech",
+            "text": "B.Tech"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "CIVIL",
+            "text": "CIVIL"
+          },
+          {
+            "html": "684",
+            "text": "684"
+          },
+          {
+            "html": "2988",
+            "text": "2988"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "EEE",
+            "text": "EEE"
+          },
+          {
+            "html": "455",
+            "text": "455"
+          },
+          {
+            "html": "2197",
+            "text": "2197"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "MECH",
+            "text": "MECH"
+          },
+          {
+            "html": "696",
+            "text": "696"
+          },
+          {
+            "html": "3464",
+            "text": "3464"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "ECE",
+            "text": "ECE"
+          },
+          {
+            "html": "983",
+            "text": "983"
+          },
+          {
+            "html": "6909",
+            "text": "6909"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "CSE",
+            "text": "CSE"
+          },
+          {
+            "html": "1094",
+            "text": "1094"
+          },
+          {
+            "html": "7627",
+            "text": "7627"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "CSE – AIML",
+            "text": "CSE – AIML"
+          },
+          {
+            "html": "22",
+            "text": "22"
+          },
+          {
+            "html": "107",
+            "text": "107"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "01",
+            "text": "01"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "CSE – CS",
+            "text": "CSE – CS"
+          },
+          {
+            "html": "17",
+            "text": "17"
+          },
+          {
+            "html": "57",
+            "text": "57"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "01",
+            "text": "01"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "CSE – IoT",
+            "text": "CSE – IoT"
+          },
+          {
+            "html": "20",
+            "text": "20"
+          },
+          {
+            "html": "72",
+            "text": "72"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "01",
+            "text": "01"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "CSD",
+            "text": "CSD"
+          },
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "81",
+            "text": "81"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "01",
+            "text": "01"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "IT",
+            "text": "IT"
+          },
+          {
+            "html": "43",
+            "text": "43"
+          },
+          {
+            "html": "476",
+            "text": "476"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "01",
+            "text": "01"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "H&amp;S",
+            "text": "H&S"
+          },
+          {
+            "html": "976",
+            "text": "976"
+          },
+          {
+            "html": "7078",
+            "text": "7078"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "PG (MBA)",
+            "text": "PG (MBA)"
+          }
+        ],
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "MBA",
+            "text": "MBA"
+          },
+          {
+            "html": "650",
+            "text": "650"
+          },
+          {
+            "html": "2905",
+            "text": "2905"
+          },
+          {
+            "html": "06",
+            "text": "06"
+          },
+          {
+            "html": "02",
+            "text": "02"
+          }
+        ],
+        [
+          {
+            "html": "Grand Total",
+            "text": "Grand Total"
+          },
+          {
+            "html": "5654",
+            "text": "5654"
+          },
+          {
+            "html": "33961",
+            "text": "33961"
+          },
+          {
+            "html": "72",
+            "text": "72"
+          },
+          {
+            "html": "12",
+            "text": "12"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

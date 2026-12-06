@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/fme-eee-lab",
+  "wpId": 233050,
+  "kind": "page",
+  "title": "FME EEE Lab",
+  "oldPath": "/virtual-tour/fme-eee-lab/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/fme-eee-lab/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:17:19",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749230226053!6m8!1m7!1sCAoSHENJQUJJaEFEeWM1VVZRNnhEMmZEYlh3QUJUZWk.!2m2!1d17.63296185573838!2d78.50599204261455!3f12.72!4f-6.930000000000007!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

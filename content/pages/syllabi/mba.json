@@ -1,0 +1,48 @@
+{
+  "key": "syllabi/mba",
+  "wpId": 229398,
+  "kind": "page",
+  "title": "MBA",
+  "oldPath": "/syllabi/mba/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/mba/",
+  "parentKey": "syllabi",
+  "breadcrumbs": [
+    {
+      "key": "syllabi",
+      "title": "Syllabi"
+    }
+  ],
+  "modified": "2024-01-31T12:25:05",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22MBASyllabus.pdf\">R22MBASyllabus</a>",
+      "text": "R22MBASyllabus"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R19MBASyllabus.pdf\">R19MBASyllabus</a>",
+      "text": "R19MBASyllabus"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R22MBASyllabus.pdf",
+      "label": "R22MBASyllabus",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R19MBASyllabus.pdf",
+      "label": "R19MBASyllabus",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

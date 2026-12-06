@@ -1,0 +1,55 @@
+{
+  "key": "arena-2k23",
+  "wpId": 228700,
+  "kind": "page",
+  "title": "Arena 2K23",
+  "oldPath": "/arena-2k23/",
+  "sourceUrl": "https://mrem.ac.in/arena-2k23/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2025-03-05T16:15:56",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "IGNITE 2025",
+      "text": "IGNITE 2025"
+    },
+    {
+      "type": "link",
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0537-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0593-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0605-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0740-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0742-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0756-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0933-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_0946-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1063-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1071-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1094-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_1128-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9648-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9709-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9730-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9966-scaled.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_9999-scaled.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

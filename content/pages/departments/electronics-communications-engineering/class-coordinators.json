@@ -1,0 +1,41 @@
+{
+  "key": "departments/electronics-communications-engineering/class-coordinators",
+  "wpId": 225595,
+  "kind": "page",
+  "title": "Class Coordinators",
+  "oldPath": "/departments/electronics-communications-engineering/class-coordinators/",
+  "sourceUrl": "https://mrem.ac.in/departments/electronics-communications-engineering/class-coordinators/",
+  "parentKey": "departments/electronics-communications-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electronics-communications-engineering",
+      "title": "Electronics & Communications Engineering"
+    }
+  ],
+  "modified": "2022-08-08T10:17:15",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Class Coordinators"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

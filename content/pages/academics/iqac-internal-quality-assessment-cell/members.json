@@ -1,0 +1,332 @@
+{
+  "key": "academics/iqac-internal-quality-assessment-cell/members",
+  "wpId": 229131,
+  "kind": "page",
+  "title": "Members",
+  "oldPath": "/academics/iqac-internal-quality-assessment-cell/members/",
+  "sourceUrl": "https://mrem.ac.in/academics/iqac-internal-quality-assessment-cell/members/",
+  "parentKey": "academics/iqac-internal-quality-assessment-cell",
+  "breadcrumbs": [
+    {
+      "key": "academics",
+      "title": "ACADEMICS"
+    },
+    {
+      "key": "academics/iqac-internal-quality-assessment-cell",
+      "title": "IQAC – Internal Quality Assessment Cell"
+    }
+  ],
+  "modified": "2024-09-20T11:21:25",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name of Person</strong>",
+            "text": "Name of Person"
+          },
+          {
+            "html": "<strong>Role in IQAC</strong>",
+            "text": "Role in IQAC"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr. M. Sreedhar Reddy<br> Principal",
+            "text": "Dr. M. Sreedhar Reddy Principal"
+          },
+          {
+            "html": "Chairman",
+            "text": "Chairman"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Dr. VIJAY KUMAR<br> Assoc. Professor, ME",
+            "text": "Dr. VIJAY KUMAR Assoc. Professor, ME"
+          },
+          {
+            "html": "Coordinator",
+            "text": "Coordinator"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr. B. SUBBA RATNAM<br> Professor &amp; Director",
+            "text": "Dr. B. SUBBA RATNAM Professor & Director"
+          },
+          {
+            "html": "Memebr",
+            "text": "Memebr"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mr. V. RAGHAVENDER REDDY<br> Finance and Accounts",
+            "text": "Mr. V. RAGHAVENDER REDDY Finance and Accounts"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Dr. K. VENKATA GANESH<br> Assoc. Professor, ECE",
+            "text": "Dr. K. VENKATA GANESH Assoc. Professor, ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Dr. K. BHAUMIK<br> Assoc. Professor, EEE",
+            "text": "Dr. K. BHAUMIK Assoc. Professor, EEE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Dr. V. MANI SARMA<br> Professor, CSE",
+            "text": "Dr. V. MANI SARMA Professor, CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Dr. M. PRIYANKA<br> Asst. Professor, CE",
+            "text": "Dr. M. PRIYANKA Asst. Professor, CE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr. B. RAVI<br> Asst. Professor, Mech",
+            "text": "Mr. B. RAVI Asst. Professor, Mech"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "10",
+            "text": "10"
+          },
+          {
+            "html": "Dr. PHALGUNA RAO<br> Professor, IT",
+            "text": "Dr. PHALGUNA RAO Professor, IT"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "11",
+            "text": "11"
+          },
+          {
+            "html": "Dr. SHAIK MASTAN VALI<br> Assoc. Professor, MBA",
+            "text": "Dr. SHAIK MASTAN VALI Assoc. Professor, MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "12",
+            "text": "12"
+          },
+          {
+            "html": "Dr. SUMATHI SD<br> Asst. Professor, English",
+            "text": "Dr. SUMATHI SD Asst. Professor, English"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "13",
+            "text": "13"
+          },
+          {
+            "html": "N. PRASHANTH<br> Physical Director",
+            "text": "N. PRASHANTH Physical Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "14",
+            "text": "14"
+          },
+          {
+            "html": "Dr. G. VISHWANATH<br> Professor, ECE",
+            "text": "Dr. G. VISHWANATH Professor, ECE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "15",
+            "text": "15"
+          },
+          {
+            "html": "A. RAVI KUMAR<br> Librarian",
+            "text": "A. RAVI KUMAR Librarian"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "16",
+            "text": "16"
+          },
+          {
+            "html": "Y. SHAYAM REDDY<br> Sr. Accountant",
+            "text": "Y. SHAYAM REDDY Sr. Accountant"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "17",
+            "text": "17"
+          },
+          {
+            "html": "Prof. A. PRABHU KUMAR<br> Ex-Principal JNTUHCE, Special Invitee",
+            "text": "Prof. A. PRABHU KUMAR Ex-Principal JNTUHCE, Special Invitee"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "18",
+            "text": "18"
+          },
+          {
+            "html": "PARAH SHAH<br> Industry Expert",
+            "text": "PARAH SHAH Industry Expert"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "19",
+            "text": "19"
+          },
+          {
+            "html": "SHAIK SANA KHUSHIRIYA<br> Alumni",
+            "text": "SHAIK SANA KHUSHIRIYA Alumni"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "20",
+            "text": "20"
+          },
+          {
+            "html": "S. SAHAS REDDY<br> Alumni",
+            "text": "S. SAHAS REDDY Alumni"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

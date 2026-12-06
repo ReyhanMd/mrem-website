@@ -1,0 +1,32 @@
+{
+  "key": "research-development-cell",
+  "wpId": 228229,
+  "kind": "page",
+  "title": "Research & Development Cell",
+  "oldPath": "/research-development-cell/",
+  "sourceUrl": "https://mrem.ac.in/research-development-cell/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2023-12-14T10:09:18",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Research & Development Cell"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/05/College_Image-1.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

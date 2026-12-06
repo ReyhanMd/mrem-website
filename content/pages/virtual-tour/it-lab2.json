@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/it-lab2",
+  "wpId": 233014,
+  "kind": "page",
+  "title": "IT Lab2",
+  "oldPath": "/virtual-tour/it-lab2/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/it-lab2/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T16:44:18",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749228240229!6m8!1m7!1sCAoSHENJQUJJaEFBM2lVa3h4T2pObWZEYmJZQURJMEo.!2m2!1d17.63297172916733!2d78.50596022639837!3f11.62!4f1.2900000000000063!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

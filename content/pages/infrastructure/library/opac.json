@@ -1,0 +1,46 @@
+{
+  "key": "infrastructure/library/opac",
+  "wpId": 232788,
+  "kind": "page",
+  "title": "OPAC",
+  "oldPath": "/infrastructure/library/opac/",
+  "sourceUrl": "https://mrem.ac.in/infrastructure/library/opac/",
+  "parentKey": "infrastructure/library",
+  "breadcrumbs": [
+    {
+      "key": "infrastructure",
+      "title": "INFRASTRUCTURE"
+    },
+    {
+      "key": "infrastructure/library",
+      "title": "Library"
+    }
+  ],
+  "modified": "2025-03-12T06:15:17",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "The Central Library can be accessed through the <strong>On-line Public Access Catalogue (OPAC)</strong> within the campus and outside of the campus as well.",
+      "text": "The Central Library can be accessed through the On-line Public Access Catalogue (OPAC) within the campus and outside of the campus as well."
+    },
+    {
+      "type": "paragraph",
+      "html": "Web OPAC Link – <a href=\"http://103.52.36.94:2025/newgenlibctxt/\">Click here to access</a>",
+      "text": "Web OPAC Link – Click here to access"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "http://103.52.36.94:2025/newgenlibctxt/",
+      "label": "Click here to access"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,51 @@
+{
+  "key": "departments/master-of-business-administration-mba/vision-mission",
+  "wpId": 226128,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/master-of-business-administration-mba/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/vision-mission/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-09-20T11:21:14",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "VISION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "To be recognized as a Global Business School with moral and ethical values to deliver the highest quality management professionals to cater to the needs of the industry and society at large.",
+      "text": "To be recognized as a Global Business School with moral and ethical values to deliver the highest quality management professionals to cater to the needs of the industry and society at large."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "MISSION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "M1. To provide the state-of-the-art infrastructure with experienced mentors towards the foundation of an eco-friendly environment<br> M2. To adopt a teaching-learning atmosphere that forges moral values and ethical Management.<br> M3. To provide transformative knowledge, that facilitates the students to understand their true perspective to become global Professionals.",
+      "text": "M1. To provide the state-of-the-art infrastructure with experienced mentors towards the foundation of an eco-friendly environment M2. To adopt a teaching-learning atmosphere that forges moral values and ethical Management. M3. To provide transformative knowledge, that facilitates the students to understand their true perspective to become global Professionals."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

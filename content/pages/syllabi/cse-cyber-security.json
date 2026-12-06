@@ -1,0 +1,48 @@
+{
+  "key": "syllabi/cse-cyber-security",
+  "wpId": 228444,
+  "kind": "page",
+  "title": "CSE Cyber Security Syllabus",
+  "oldPath": "/syllabi/cse-cyber-security/",
+  "sourceUrl": "https://mrem.ac.in/syllabi/cse-cyber-security/",
+  "parentKey": "syllabi",
+  "breadcrumbs": [
+    {
+      "key": "syllabi",
+      "title": "Syllabi"
+    }
+  ],
+  "modified": "2024-01-23T07:08:15",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R18-CSE-CYBER-SECURITY.pdf\"><strong>R-18 SYLLABUS</strong></a>",
+      "text": "R-18 SYLLABUS"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.CSECyberSecurityIandIIYearSyllabus.pdf\"><strong>R-22 SYLLABUS</strong></a>",
+      "text": "R-22 SYLLABUS"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R18-CSE-CYBER-SECURITY.pdf",
+      "label": "R-18 SYLLABUS",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/01/R22B.Tech_.CSECyberSecurityIandIIYearSyllabus.pdf",
+      "label": "R-22 SYLLABUS",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

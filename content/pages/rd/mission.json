@@ -1,0 +1,50 @@
+{
+  "key": "rd/mission",
+  "wpId": 231995,
+  "kind": "page",
+  "title": "Mission",
+  "oldPath": "/rd/mission/",
+  "sourceUrl": "https://mrem.ac.in/rd/mission/",
+  "parentKey": "rd",
+  "breadcrumbs": [
+    {
+      "key": "rd",
+      "title": "R&D"
+    }
+  ],
+  "modified": "2024-11-24T06:04:23",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mission"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To create state-of-the-art infrastructure facilities for optimization of knowledge acquisition",
+          "text": "To create state-of-the-art infrastructure facilities for optimization of knowledge acquisition"
+        },
+        {
+          "html": "To nurture the students holistically and make them competent to excel in the global scenario.",
+          "text": "To nurture the students holistically and make them competent to excel in the global scenario."
+        },
+        {
+          "html": "To promote R&amp;D and consultancy through strong industry-institute interaction to address the societal problem",
+          "text": "To promote R&D and consultancy through strong industry-institute interaction to address the societal problem"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

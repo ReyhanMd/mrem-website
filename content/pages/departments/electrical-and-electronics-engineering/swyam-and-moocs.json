@@ -1,0 +1,88 @@
+{
+  "key": "departments/electrical-and-electronics-engineering/swyam-and-moocs",
+  "wpId": 229448,
+  "kind": "page",
+  "title": "SWAYAM AND MOOCS",
+  "oldPath": "/departments/electrical-and-electronics-engineering/swyam-and-moocs/",
+  "sourceUrl": "https://mrem.ac.in/departments/electrical-and-electronics-engineering/swyam-and-moocs/",
+  "parentKey": "departments/electrical-and-electronics-engineering",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/electrical-and-electronics-engineering",
+      "title": "Electrical and Electronics Engineering"
+    }
+  ],
+  "modified": "2024-01-31T13:23:07",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "To provide advanced learning and acquaintance in engineering and technology VCE is encouraging SWAYAM (Study Webs of Active Learning for Young Aspiring Minds) – Ministry of Human Resource Development, Government of India initiative – Massive Open Online courses (MOOCs) – SWAYAM/NPTEL.",
+      "text": "To provide advanced learning and acquaintance in engineering and technology VCE is encouraging SWAYAM (Study Webs of Active Learning for Young Aspiring Minds) – Ministry of Human Resource Development, Government of India initiative – Massive Open Online courses (MOOCs) – SWAYAM/NPTEL."
+    },
+    {
+      "type": "paragraph",
+      "html": "The National Programme on Technology Enhanced Learning (NPTEL) is a project initiated and handled by seven Indian Institutes of Technology (IIT-Bombay, Delhi, Kanpur, Kharagpur, Madras, Roorkee, and Guwahati) and Indian Institute of Science, Bangalore. It is a project funded by MHRD, Government of India, to develop and promote multimedia and web technology based learning open for all. Currently, more than 1200 courses are available on the web portal&nbsp;<a href=\"https://nptel.ac.in/\">http://nptel.ac.in</a>&nbsp;for viewing and downloading.",
+      "text": "The National Programme on Technology Enhanced Learning (NPTEL) is a project initiated and handled by seven Indian Institutes of Technology (IIT-Bombay, Delhi, Kanpur, Kharagpur, Madras, Roorkee, and Guwahati) and Indian Institute of Science, Bangalore. It is a project funded by MHRD, Government of India, to develop and promote multimedia and web technology based learning open for all. Currently, more than 1200 courses are available on the web portal http://nptel.ac.in for viewing and downloading."
+    },
+    {
+      "type": "paragraph",
+      "html": "<strong>NPTEL</strong> has also initiated open online courses with certification where courses in different domains are regularly launched. Interested students can enroll in the courses at&nbsp;<a href=\"https://onlinecourses.nptel.ac.in./\">http://onlinecourses.nptel.ac.in.</a>&nbsp;At the end of the course a certification exam (optional) is held on specific dates at specific centers. A certificate from IIT is awarded to those who register and appear for the examination. These exams have nominal fees with a facility of scholarship and partial fee waiver for SC/ST candidates.",
+      "text": "NPTEL has also initiated open online courses with certification where courses in different domains are regularly launched. Interested students can enroll in the courses at http://onlinecourses.nptel.ac.in. At the end of the course a certification exam (optional) is held on specific dates at specific centers. A certificate from IIT is awarded to those who register and appear for the examination. These exams have nominal fees with a facility of scholarship and partial fee waiver for SC/ST candidates."
+    },
+    {
+      "type": "paragraph",
+      "html": "The college has a complete series of video lectures available from NPTEL&nbsp;<a href=\"http://192.168.0.25/\">here.</a>",
+      "text": "The college has a complete series of video lectures available from NPTEL here."
+    },
+    {
+      "type": "paragraph",
+      "html": "We are glad to announce that our college is an approved&nbsp;<strong>NPTEL local chapter</strong>from<strong>February2019(<a href=\"https://archive.nptel.ac.in/LocalChapter/statistics/2545/\">https://archive.nptel.ac.in/LocalChapter/statistics/2545/</a>)</strong>This acilitates our students and faculty to use NPTEL content better. Each department has an NPTEL coordinator.",
+      "text": "We are glad to announce that our college is an approved NPTEL local chapterfromFebruary2019(https://archive.nptel.ac.in/LocalChapter/statistics/2545/)This acilitates our students and faculty to use NPTEL content better. Each department has an NPTEL coordinator."
+    },
+    {
+      "type": "paragraph",
+      "html": "College <strong>SPOC Name</strong>&nbsp;– DR SHAIK MASTAN VALI",
+      "text": "College SPOC Name – DR SHAIK MASTAN VALI"
+    },
+    {
+      "type": "paragraph",
+      "html": "EEE Coordinator:&nbsp;<strong>Mr.S.Manish</strong>",
+      "text": "EEE Coordinator: Mr.S.Manish"
+    },
+    {
+      "type": "paragraph",
+      "html": "All are invited to be part of this and take benefits.",
+      "text": "All are invited to be part of this and take benefits."
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [
+    {
+      "href": "https://nptel.ac.in/",
+      "label": "http://nptel.ac.in"
+    },
+    {
+      "href": "https://onlinecourses.nptel.ac.in./",
+      "label": "http://onlinecourses.nptel.ac.in."
+    },
+    {
+      "href": "http://192.168.0.25/",
+      "label": "here."
+    },
+    {
+      "href": "https://archive.nptel.ac.in/LocalChapter/statistics/2545/",
+      "label": "https://archive.nptel.ac.in/LocalChapter/statistics/2545/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

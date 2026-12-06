@@ -1,0 +1,249 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/transport-committee",
+  "wpId": 229164,
+  "kind": "page",
+  "title": "Transport Committee",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/transport-committee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/transport-committee/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-06-27T06:12:41",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<b>Functions &amp; Responsibilities:</b>",
+      "text": "Functions & Responsibilities:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "html": "To monitor the bus timings to reach the college in time.",
+          "text": "To monitor the bus timings to reach the college in time."
+        },
+        {
+          "html": "To resolve complaints and to receive suggestions on all transport and traffic matters.",
+          "text": "To resolve complaints and to receive suggestions on all transport and traffic matters."
+        },
+        {
+          "html": "To resolve disciplinary activities in the buses.",
+          "text": "To resolve disciplinary activities in the buses."
+        },
+        {
+          "html": "To fix the bus fair to be collected from the students.",
+          "text": "To fix the bus fair to be collected from the students."
+        },
+        {
+          "html": "To identify new routes based on the demand.",
+          "text": "To identify new routes based on the demand."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name of the Member</strong>",
+            "text": "Name of the Member"
+          },
+          {
+            "html": "<b>Back Ground</b>",
+            "text": "Back Ground"
+          },
+          {
+            "html": "<strong>Position</strong>",
+            "text": "Position"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Mr M. Mahipal Reddy",
+            "text": "Mr M. Mahipal Reddy"
+          },
+          {
+            "html": "Transport In-Charge",
+            "text": "Transport In-Charge"
+          },
+          {
+            "html": "Chairman",
+            "text": "Chairman"
+          }
+        ],
+        [
+          {
+            "html": "2.",
+            "text": "2."
+          },
+          {
+            "html": "Mr N. Prashanth",
+            "text": "Mr N. Prashanth"
+          },
+          {
+            "html": "Physical Director",
+            "text": "Physical Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Mr B. Mahesh",
+            "text": "Mr B. Mahesh"
+          },
+          {
+            "html": "Administrative Officer",
+            "text": "Administrative Officer"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Mrs N. Sindhuja",
+            "text": "Mrs N. Sindhuja"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Mrs A. Swathi",
+            "text": "Mrs A. Swathi"
+          },
+          {
+            "html": "Assistant Professor of Mathematics",
+            "text": "Assistant Professor of Mathematics"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mr J. Harilal",
+            "text": "Mr J. Harilal"
+          },
+          {
+            "html": "Assistant Professor of ECE",
+            "text": "Assistant Professor of ECE"
+          },
+          {
+            "html": "Convener",
+            "text": "Convener"
+          }
+        ],
+        [
+          {
+            "html": "7",
+            "text": "7"
+          },
+          {
+            "html": "Mr K. Venkata Krishna",
+            "text": "Mr K. Venkata Krishna"
+          },
+          {
+            "html": "Assistant Professor of CSE",
+            "text": "Assistant Professor of CSE"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "8",
+            "text": "8"
+          },
+          {
+            "html": "Mrs M. Mounika",
+            "text": "Mrs M. Mounika"
+          },
+          {
+            "html": "Assistant Professor of IT",
+            "text": "Assistant Professor of IT"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "9",
+            "text": "9"
+          },
+          {
+            "html": "Mr Md. Sohail Baba",
+            "text": "Mr Md. Sohail Baba"
+          },
+          {
+            "html": "Assistant Professor of MBA",
+            "text": "Assistant Professor of MBA"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

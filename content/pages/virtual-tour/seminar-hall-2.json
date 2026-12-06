@@ -1,0 +1,32 @@
+{
+  "key": "virtual-tour/seminar-hall-2",
+  "wpId": 233068,
+  "kind": "page",
+  "title": "Seminar Hall 2",
+  "oldPath": "/virtual-tour/seminar-hall-2/",
+  "sourceUrl": "https://mrem.ac.in/virtual-tour/seminar-hall-2/",
+  "parentKey": "virtual-tour",
+  "breadcrumbs": [
+    {
+      "key": "virtual-tour",
+      "title": "Virtual Tour"
+    }
+  ],
+  "modified": "2025-06-06T17:34:58",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "embed",
+      "provider": "google-streetview",
+      "src": "https://www.google.com/maps/embed?pb=!4v1749231287890!6m8!1m7!1sCAoSHENJQUJJaEFEeWNLenpqYUNYV2ZEYjVBQUMtRHU.!2m2!1d17.63294102179423!2d78.50595987962758!3f160.1!4f3.7099999999999937!5f0.4000000000000002"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

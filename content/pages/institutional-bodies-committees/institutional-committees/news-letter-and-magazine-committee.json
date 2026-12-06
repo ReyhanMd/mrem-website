@@ -1,0 +1,164 @@
+{
+  "key": "institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee",
+  "wpId": 229158,
+  "kind": "page",
+  "title": "News Letter and Magazine Committee",
+  "oldPath": "/institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/institutional-committees/news-letter-and-magazine-committee/",
+  "parentKey": "institutional-bodies-committees/institutional-committees",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/institutional-committees",
+      "title": "Institutional Committees"
+    }
+  ],
+  "modified": "2024-05-17T16:05:33",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "table",
+      "head": [
+        [
+          {
+            "html": "<strong>S.No</strong>",
+            "text": "S.No"
+          },
+          {
+            "html": "<strong>Name</strong>",
+            "text": "Name"
+          },
+          {
+            "html": "<strong>Actual Designation</strong>",
+            "text": "Actual Designation"
+          },
+          {
+            "html": "<strong>Designation in the Committee</strong>",
+            "text": "Designation in the Committee"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          {
+            "html": "1",
+            "text": "1"
+          },
+          {
+            "html": "Dr M. Sreedhar Reddy",
+            "text": "Dr M. Sreedhar Reddy"
+          },
+          {
+            "html": "Principal of MREM",
+            "text": "Principal of MREM"
+          },
+          {
+            "html": "Chairperson",
+            "text": "Chairperson"
+          }
+        ],
+        [
+          {
+            "html": "2",
+            "text": "2"
+          },
+          {
+            "html": "Dr Sumathi D Surwase",
+            "text": "Dr Sumathi D Surwase"
+          },
+          {
+            "html": "Associate Professor in English",
+            "text": "Associate Professor in English"
+          },
+          {
+            "html": "Coordinator &amp; Editor in Chief",
+            "text": "Coordinator & Editor in Chief"
+          }
+        ],
+        [
+          {
+            "html": "3",
+            "text": "3"
+          },
+          {
+            "html": "Dr B Subba Ratnam",
+            "text": "Dr B Subba Ratnam"
+          },
+          {
+            "html": "Professor &amp; Director",
+            "text": "Professor & Director"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "4",
+            "text": "4"
+          },
+          {
+            "html": "Dr G Prem Sagar",
+            "text": "Dr G Prem Sagar"
+          },
+          {
+            "html": "Coordinator IQAC",
+            "text": "Coordinator IQAC"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "5",
+            "text": "5"
+          },
+          {
+            "html": "Dr PVVSN Raju",
+            "text": "Dr PVVSN Raju"
+          },
+          {
+            "html": "Expert or Counsellor",
+            "text": "Expert or Counsellor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ],
+        [
+          {
+            "html": "6",
+            "text": "6"
+          },
+          {
+            "html": "Mr P Chandrakanth",
+            "text": "Mr P Chandrakanth"
+          },
+          {
+            "html": "Assistant Editor",
+            "text": "Assistant Editor"
+          },
+          {
+            "html": "Member",
+            "text": "Member"
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

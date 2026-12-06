@@ -1,0 +1,82 @@
+{
+  "key": "departments/cse-data-science/vision-mission",
+  "wpId": 225527,
+  "kind": "page",
+  "title": "Vision & Mission",
+  "oldPath": "/departments/cse-data-science/vision-mission/",
+  "sourceUrl": "https://mrem.ac.in/departments/cse-data-science/vision-mission/",
+  "parentKey": "departments/cse-data-science",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/cse-data-science",
+      "title": "CSE – Data Science"
+    }
+  ],
+  "modified": "2024-09-20T10:59:22",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VISION:"
+    },
+    {
+      "type": "paragraph",
+      "html": "The aim is to produce competent computer science engineers capable of making valuable contributions in the field of&nbsp; Computer Science and Engineering- Data Science.",
+      "text": "The aim is to produce competent computer science engineers capable of making valuable contributions in the field of Computer Science and Engineering- Data Science."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "MISSION:"
+    },
+    {
+      "type": "table",
+      "head": [],
+      "rows": [
+        [
+          {
+            "html": "MD-1",
+            "text": "MD-1"
+          },
+          {
+            "html": "Student Support Systems: To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods.",
+            "text": "Student Support Systems: To provide comprehensive knowledge and facilitate all round development of the graduates by adopting appropriate pedagogical methods."
+          }
+        ],
+        [
+          {
+            "html": "MD-2",
+            "text": "MD-2"
+          },
+          {
+            "html": "Training the students as per the industry needs: To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs.",
+            "text": "Training the students as per the industry needs: To impart software development and real-time problem-solving abilities with a practical oriented approach to enable them to become entrepreneurs."
+          }
+        ],
+        [
+          {
+            "html": "MD-3",
+            "text": "MD-3"
+          },
+          {
+            "html": "Educating the students, the needs of society: To produce Computer Science and Engineering-Data Science graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society.",
+            "text": "Educating the students, the needs of society: To produce Computer Science and Engineering-Data Science graduates, committed to professional ethics, and be able to produce solutions in favour of a safe and healthy society."
+          }
+        ]
+      ]
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

@@ -1,0 +1,69 @@
+{
+  "key": "institutional-bodies-committees/professional-bodies/csi-chapter",
+  "wpId": 229280,
+  "kind": "page",
+  "title": "CSI Chapter",
+  "oldPath": "/institutional-bodies-committees/professional-bodies/csi-chapter/",
+  "sourceUrl": "https://mrem.ac.in/institutional-bodies-committees/professional-bodies/csi-chapter/",
+  "parentKey": "institutional-bodies-committees/professional-bodies",
+  "breadcrumbs": [
+    {
+      "key": "institutional-bodies-committees",
+      "title": "Institutional Bodies & Committees"
+    },
+    {
+      "key": "institutional-bodies-committees/professional-bodies",
+      "title": "Professional Bodies"
+    }
+  ],
+  "modified": "2024-11-23T16:39:29",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "https://mrem.ac.in/wp-content/uploads/2024/01/csi-logo.png",
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "html": "The Computer Society of India (CSI) is a prestigious professional organization that plays a pivotal role in advancing the field of information technology in India. Established in 1965, CSI has grown to become one of the largest and most influential IT societies in the country.",
+      "text": "The Computer Society of India (CSI) is a prestigious professional organization that plays a pivotal role in advancing the field of information technology in India. Established in 1965, CSI has grown to become one of the largest and most influential IT societies in the country."
+    },
+    {
+      "type": "paragraph",
+      "html": "CSI serves as a platform for IT professionals, academics, and enthusiasts to come together, share knowledge, and contribute to the growth of the industry. The society fosters collaboration through conferences, seminars, workshops, and publications, creating a vibrant ecosystem for the exchange of ideas and technological innovations.",
+      "text": "CSI serves as a platform for IT professionals, academics, and enthusiasts to come together, share knowledge, and contribute to the growth of the industry. The society fosters collaboration through conferences, seminars, workshops, and publications, creating a vibrant ecosystem for the exchange of ideas and technological innovations."
+    },
+    {
+      "type": "paragraph",
+      "html": "With a mission to facilitate the use of technology for the benefit of society, CSI actively promotes education and research in computing. It provides a range of services, including certification programs, to enhance the skills of IT professionals and keep them abreast of the latest advancements in the field.",
+      "text": "With a mission to facilitate the use of technology for the benefit of society, CSI actively promotes education and research in computing. It provides a range of services, including certification programs, to enhance the skills of IT professionals and keep them abreast of the latest advancements in the field."
+    },
+    {
+      "type": "paragraph",
+      "html": "CSI is also involved in advocacy and policy-making, working closely with government bodies and industry stakeholders to shape the future of IT in India. The society takes a keen interest in promoting ethical practices, cybersecurity, and digital inclusivity.",
+      "text": "CSI is also involved in advocacy and policy-making, working closely with government bodies and industry stakeholders to shape the future of IT in India. The society takes a keen interest in promoting ethical practices, cybersecurity, and digital inclusivity."
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/PB.pdf\">View Certificate</a>",
+      "text": "View Certificate"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/PB.pdf",
+      "label": "View Certificate",
+      "ext": "pdf"
+    }
+  ],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/csi-logo.png"
+  ],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

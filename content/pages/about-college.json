@@ -1,0 +1,30 @@
+{
+  "key": "about-college",
+  "wpId": 192,
+  "kind": "page",
+  "title": "ABOUT COLLEGE",
+  "oldPath": "/about-college/",
+  "sourceUrl": "https://mrem.ac.in/about-college/",
+  "parentKey": null,
+  "breadcrumbs": [],
+  "modified": "2022-07-01T11:16:47",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "ABOUT COLLEGE"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": [
+    "source-rendered-html",
+    "no-body-content"
+  ]
+}

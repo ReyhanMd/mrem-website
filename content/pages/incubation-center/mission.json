@@ -1,0 +1,32 @@
+{
+  "key": "incubation-center/mission",
+  "wpId": 231978,
+  "kind": "page",
+  "title": "Mission",
+  "oldPath": "/incubation-center/mission/",
+  "sourceUrl": "https://mrem.ac.in/incubation-center/mission/",
+  "parentKey": "incubation-center",
+  "breadcrumbs": [
+    {
+      "key": "incubation-center",
+      "title": "Incubation Center"
+    }
+  ],
+  "modified": "2024-11-23T10:54:09",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "To impart state-of-the-art knowledge to individuals in various technological disciplines and to inculcate in them a high degree of consciousness and human values, thereby enabling them to face the challenges of life with courage and conviction social",
+      "text": "To impart state-of-the-art knowledge to individuals in various technological disciplines and to inculcate in them a high degree of consciousness and human values, thereby enabling them to face the challenges of life with courage and conviction social"
+    }
+  ],
+  "files": [],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

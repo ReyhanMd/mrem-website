@@ -1,0 +1,62 @@
+{
+  "key": "departments/master-of-business-administration-mba/course-outcomes-cos",
+  "wpId": 232186,
+  "kind": "page",
+  "title": "MBA – Course Outcomes (COs)",
+  "oldPath": "/departments/master-of-business-administration-mba/course-outcomes-cos/",
+  "sourceUrl": "https://mrem.ac.in/departments/master-of-business-administration-mba/course-outcomes-cos/",
+  "parentKey": "departments/master-of-business-administration-mba",
+  "breadcrumbs": [
+    {
+      "key": "departments",
+      "title": "DEPARTMENTS"
+    },
+    {
+      "key": "departments/master-of-business-administration-mba",
+      "title": "Master of Business Administration (MBA)"
+    }
+  ],
+  "modified": "2024-11-14T11:22:42",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R22-9.pdf\">R22</a>",
+      "text": "R22"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R19.pdf\">R19</a>",
+      "text": "R19"
+    },
+    {
+      "type": "paragraph",
+      "html": "<a href=\"https://mrem.ac.in/wp-content/uploads/2024/11/R17.pdf\">R17</a>",
+      "text": "R17"
+    }
+  ],
+  "files": [
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R22-9.pdf",
+      "label": "R22",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R19.pdf",
+      "label": "R19",
+      "ext": "pdf"
+    },
+    {
+      "href": "https://mrem.ac.in/wp-content/uploads/2024/11/R17.pdf",
+      "label": "R17",
+      "ext": "pdf"
+    }
+  ],
+  "images": [],
+  "externalLinks": [],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}

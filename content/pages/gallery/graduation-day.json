@@ -1,0 +1,55 @@
+{
+  "key": "gallery/graduation-day",
+  "wpId": 228553,
+  "kind": "page",
+  "title": "Graduation Day",
+  "oldPath": "/gallery/graduation-day/",
+  "sourceUrl": "https://mrem.ac.in/gallery/graduation-day/",
+  "parentKey": "gallery",
+  "breadcrumbs": [
+    {
+      "key": "gallery",
+      "title": "Gallery"
+    }
+  ],
+  "modified": "2025-03-05T16:08:28",
+  "harvestedAt": "2026-12-06T07:04:46.296Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "<strong>Graduation Day : 2023</strong>",
+      "text": "Graduation Day : 2023"
+    },
+    {
+      "type": "paragraph",
+      "html": "IGNITE 2025",
+      "text": "IGNITE 2025"
+    },
+    {
+      "type": "link",
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "files": [],
+  "images": [
+    "https://mrem.ac.in/wp-content/uploads/2024/01/replicate-prediction-p6ahs7rbwto3vx5evsyv3c37iq.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.41.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.42.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.43.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.44.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.46.jpg",
+    "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2023-09-12-at-10.30.47.jpg"
+  ],
+  "externalLinks": [
+    {
+      "href": "https://ignite2025.in/",
+      "label": "https://ignite2025.in/"
+    }
+  ],
+  "contacts": {
+    "phones": [],
+    "emails": []
+  },
+  "flags": []
+}
