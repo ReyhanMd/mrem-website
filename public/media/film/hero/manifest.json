@@ -1,0 +1,64 @@
+{
+  "frames": 96,
+  "generatedAt": "2026-12-06T12:48:37.812Z",
+  "land": {
+    "width": 1600,
+    "height": 900,
+    "base": "/media/film/hero/land/",
+    "bytes": 5359280,
+    "poster": {
+      "avif": "/media/film/hero/land-poster.avif",
+      "webp": "/media/film/hero/land-poster.webp"
+    },
+    "stills": [
+      {
+        "key": "drawing",
+        "alt": "Night: MREM's main block as a line drawing of light, a thin blue horizon glowing behind it.",
+        "avif": "/media/film/hero/land-still-drawing.avif",
+        "webp": "/media/film/hero/land-still-drawing.webp"
+      },
+      {
+        "key": "sunrise",
+        "alt": "Sunrise: saffron light rakes across the main block, its windows still lit.",
+        "avif": "/media/film/hero/land-still-sunrise.avif",
+        "webp": "/media/film/hero/land-still-sunrise.webp"
+      },
+      {
+        "key": "morning",
+        "alt": "Morning: the main block in full sun, the national flag in front of the tower and the aircraft on the lawn.",
+        "avif": "/media/film/hero/land-still-morning.avif",
+        "webp": "/media/film/hero/land-still-morning.webp"
+      }
+    ]
+  },
+  "port": {
+    "width": 720,
+    "height": 1280,
+    "base": "/media/film/hero/port/",
+    "bytes": 2668252,
+    "poster": {
+      "avif": "/media/film/hero/port-poster.avif",
+      "webp": "/media/film/hero/port-poster.webp"
+    },
+    "stills": [
+      {
+        "key": "drawing",
+        "alt": "Night: MREM's main block as a line drawing of light, a thin blue horizon glowing behind it.",
+        "avif": "/media/film/hero/port-still-drawing.avif",
+        "webp": "/media/film/hero/port-still-drawing.webp"
+      },
+      {
+        "key": "sunrise",
+        "alt": "Sunrise: saffron light rakes across the main block, its windows still lit.",
+        "avif": "/media/film/hero/port-still-sunrise.avif",
+        "webp": "/media/film/hero/port-still-sunrise.webp"
+      },
+      {
+        "key": "morning",
+        "alt": "Morning: the main block in full sun, the national flag in front of the tower and the aircraft on the lawn.",
+        "avif": "/media/film/hero/port-still-morning.avif",
+        "webp": "/media/film/hero/port-still-morning.webp"
+      }
+    ]
+  }
+}

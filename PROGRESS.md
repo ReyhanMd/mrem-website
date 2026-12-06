@@ -4,7 +4,7 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 
 ## Current phase
 
-**Phase 2: Hero, vision and mission, programmes.** Phase 0 is tagged `p0-recon` and Phase 1 `p1-foundation`. The user approved Phase 1 and then said: do not stop at checkpoints, and push the UI and UX as far as it will go. Each phase is still committed and tagged on completion.
+**Phase 3: the rest of the home page** (sections 6.3 and 6.6 to 6.14). Phase 0 is tagged `p0-recon`, Phase 1 `p1-foundation`, Phase 2 `p2-hero`. The user approved Phase 1 and then said: do not stop at checkpoints, and push the UI and UX as far as it will go ("continue make it even better"). Each phase is still committed and tagged on completion.
 
 ## Done
 
@@ -47,17 +47,37 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 - Checked in the browser at 1440 × 900 and 375 × 812: header fit, mega menu, log-in list, palette, phone menu (focus returns to the trigger, scroll unlocks), tables and galleries, no sideways overflow.
 - Home page JavaScript: 162 KB gzip (budget 220 KB), down from 230 KB after the changes under Decisions.
 
+### Phase 2: hero, vision and mission, programmes (tag `p2-hero`)
+
+- The campus model and film (`scripts/film/`):
+  - `scene.mjs` builds MREM's main block in three.js from the college's own photographs and the drone film: five storeys, the twelve-bay red and white wings, the cream side block, the tower with the MREM sign, the arched glass entrance, porch and fascia, the planter with the national flag (confirmed by the app's launch film), palms, shrubs and the aircraft on the lawn.
+  - It renders offline in headless Chromium on the GPU with accumulated samples (soft sun shadows, a sky light, anti-aliasing), bloom, haze and a sky shader keyed through night, a blue horizon, a saffron sunrise and a golden morning.
+  - `render.ts` writes 96 PNG frames per framing (landscape 1600×900, portrait 720×1280) to `.cache/film/`; `encode.ts` makes the WebP sequence, posters and three stills under `public/media/film/hero/` (8.7 MB in all, loaded progressively) with `manifest.json`.
+- Frame engine `lib/motion/frames.ts`: loads every 8th frame first, then 4th, 2nd and the rest (Save-Data and slow connections stop at every 4th); decodes only the frames near the playhead at the drawn size into a 72 MB budget; blends the two nearest frames so 96 frames move continuously. Loading starts after the page's `load` event.
+- Light: `lib/motion/light.ts` (the times of day as numbers, the hero's dawn keyframes) and `components/motion/LightDriver.tsx` (the section under the middle of the viewport sets the light; it blends into the next across the last quarter).
+- Hero (`components/sections/hero/`): pinned 300vh (220vh in portrait). The film runs from the night line drawing to morning; the wordmark widens 75 to 100 on the `wdth` axis; the slogan rises out of two masks; the title hands the frame to the film; a note says the film is a model. Reduced motion: the morning still with everything shown, then the night and sunrise stills. No script: the poster and all text.
+- Vision and mission (`components/sections/vision/`): the vision (verbatim) lights word by word with a soft three-word edge and a glow on the edge; MREM's flag film from the campus app runs beside it in a tall frame, scrubbed by `currentTime` (seeks chained, never stacked; it loads a viewport ahead); the three missions (verbatim labels and text) stack as sticky panels, the one beneath stepping back to 0.94 and dimming to 0.4. Phones: the film first and full width, panels stack without scaling. Reduced motion and no script: everything lit, the poster in place of the film, panels listed.
+- Programmes explorer (`components/sections/programmes/`): pinned 280vh on screens at least 768 wide and 560 tall. Scroll moves the rim light down the list; the detail pane wipes in along a slanted edge and draws the programme's own line drawing (`Motif.tsx`, computed geometry: a butterfly switching network, a neural network, a fitted scatter, a network ring, an AM carrier, transmission towers, meshing gears, a Warren truss, a decision tree, a loaded frame, an atom and a benzene ring). Rows are buttons: a click, the arrow keys, Home and End, or tabbing onto a row scroll the page to that programme's beat. Phones and short windows: a strip of choices over swipeable panes, no pin. Reduced motion and no script: every pane in a grid with its drawing complete. One plain line per programme, condensed from the department's own page (`lib/content/programme-notes.ts`); intakes from MREM's courses-offered table; M.Tech says plainly that its course details are not published yet and points to admissions.
+- `npm run screens` (`scripts/qa/screens.ts`): each pinned section at 0, 10, 25, 50, 75 and 100% of its range at 390×844, 768×1024, 1440×900 and 1920×1080, plus one contact sheet per section and size, in `docs/screens/` (`--reduced` for the reduced-motion pass).
+- Self-critique and the accessory removed: the wordmark came back to the design's own scale (22vw, 22rem cap) so it stops hiding the building at 1920; the active programme row lost its light wash (the rim bar and the gold intake already say "active"); drawings may grow to 680 px in large panes; mission panels shortened and their text set on a diagonal from the title.
+- Home page JavaScript: 167 KB gzip for modern browsers (budget 220 KB): the three section drivers add 5 KB. The build also lists a 39 KB polyfill chunk that only browsers without module support download. Home HTML is 51 KB gzip (the line drawings are server-rendered SVG).
+
 ## Next
 
-1. Phase 2: the hero (First Light) with the campus film, vision and mission, and the programmes explorer, each with designed phone and reduced-motion versions; screenshots at 0, 10, 25, 50, 75, 100% of each section at four viewports into `docs/screens/`; self-critique; tag `p2-hero`.
-2. Content pass (Phase 3): typos carried over from the old site (for example "Blood dotation camp", "Capacty building"), stray "> >" prefixes in admissions links, and stale 2025-26 labels; each change logged in `CONTENT_CHANGES.md`.
+1. Phase 3, the rest of the home page in `MOTION.md` §4 order: 6.3 the college in one breath (light flood, one count-in on 840), 6.6 campus walk, 6.7 life at MREM, 6.8 placements route, 6.9 research and partners, 6.10 leadership, 6.11 trust, 6.13 admissions finale (the film's night frame), 6.14 footer check. Then replace the Phase 1 "Explore MREM" index on home.
+2. Content pass: typos carried over from the old site (for example "Blood dotation camp", "Capacty building"), stray "> >" prefixes in admissions links, and stale 2025-26 labels; each change logged in `CONTENT_CHANGES.md`.
 3. Gallery lightbox; magnetic Apply; the sun-arc progress control on home.
 
 ## Decisions made
 
 - Pure black `#000000` base; palette from the seal colours the app sampled (`DESIGN.md` §4.1). One "noon flood" of saffron-gold light (awaiting the user's OK).
 - One typeface: Instrument Sans variable (`wght` 400–700, `wdth` 75–100).
-- 3D campus: one Blender model, shown as a pre-rendered film scrubbed by a WebCodecs/WebGL2 frame engine on the home page, and as an interactive real-time model on `/campus` (awaiting the user's OK). OpenStreetMap has no campus footprints.
+- 3D campus: one model, shown as a pre-rendered film scrubbed on the home page, and later as an interactive real-time model on `/campus` (awaiting the user's OK). OpenStreetMap has no campus footprints.
+- Phase 2 changed how the film is made and played:
+  - The model is built and rendered in three.js offline (headless Chromium, GPU, accumulated samples) instead of Blender, which is not installed; the same scene code can drive the real-time `/campus` model later.
+  - Playback is a WebP image sequence on a 2D canvas instead of WebCodecs and WebGL2: no decoder or GL code ships, it works in every browser, and frame blending keeps it smooth. `MOTION.md` §5 is revised accordingly.
+  - The model has five storeys (counted on MREM's photographs, not four); the flag stands in front of the entrance because MREM's own launch film shows it there; the aircraft faces the entrance, nose toward the building.
+- The launch film in vision and mission is scrubbed with `currentTime` on an H.264 file encoded with short keyframe intervals (no B-frames), so each seek decodes a few frames.
 - IA: eight sections (About, Programmes, Admissions, Campus, Placements, Research, Students, Trust); rules in `lib/content/ia.ts`.
 - `/wp-content/uploads/*` keeps its exact paths on the new site (rewrite to object storage); no redirects for documents.
 - Placements from Dec 2022 (with roll numbers) are not shown; outside the three-year window.
@@ -74,6 +94,8 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 See `CONTENT_GAPS.md` section A (blocking) and `DESIGN.md` §9 (design decisions).
 
 ## Skills and tools
+
+Used in Phase 2: `frontend-design` (hero, vision and mission, explorer), three.js (offline renderer only, dev dependency), Playwright (`npm run screens`), the built-in browser pane.
 
 Used in Phase 1: `frontend-design` (header, menus, inner page template), the Next.js docs shipped in `node_modules/next/dist/docs` (view transitions, `next/font/local`), Lenis's type definitions, the built-in browser pane (checks at desktop and phone sizes).
 
@@ -97,6 +119,9 @@ npm run build               # static build of all 407 routes
 npm run typecheck
 npm run media               # media pipeline (-- --only=brand,curated,content,film, -- --force)
 npm run qa:redirects        # redirect map vs live routes
+npm run screens             # section screenshots at four sizes (-- --only=hero --vp=1440x900 --reduced)
+node scripts/film/render.ts --variant=land   # render film frames (also --variant=port, --frames, --samples, --force)
+node scripts/film/encode.ts                  # frames to WebP sequence, posters, stills, manifest
 npm run harvest:rest        # WordPress REST dump (polite, cached)
 npm run harvest:pages       # page records, nav, indexes
 npm run harvest:assets      # images + videos to assets/raw (slow: host throttles)

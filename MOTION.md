@@ -90,12 +90,15 @@ Pins: 6.2, 6.4, 6.5, 6.6, 6.8, 6.12 = six (6.12 is off for public launch, leavin
 
 ## 5. The frame engine
 
-- Input: one H.264 MP4 per clip, encoded by `scripts/media` with no B-frames, GOP 8, `faststart`, CRF tuned per clip; landscape 1920×1080 at about 4 Mbps and portrait 1080×1920 for phones, 24 or 30 fps.
-- Decode: WebCodecs `VideoDecoder`, one GOP at a time, ahead of the playhead in the direction of travel, into a ring of about 24 WebGL2 textures. Runs in a worker with `OffscreenCanvas` where supported.
-- Draw: the two frames nearest the scroll position are blended by the fractional part, so a 24 fps film moves continuously at 60 or 120 Hz. A light follow (`0.65`) on top of Lenis, never a heavy second lag.
-- Budgets: DPR capped at 1.25 for the film canvas; if frame time exceeds 20 ms for 30 frames, drop DPR to 1.
-- Fallbacks: WebP image sequence on 2D canvas; then the poster image.
-- The first frame is a plain `<img>` (AVIF/WebP, preloaded) so LCP never waits for JavaScript.
+Revised in Phase 2 (see `PROGRESS.md`, Decisions): a WebP image sequence on a 2D canvas, not WebCodecs and WebGL2.
+
+- Input: the offline render (`scripts/film/`), 96 frames per framing, landscape 1600×900 and portrait 720×1280, encoded as WebP at quality 66, plus AVIF and WebP posters and three stills.
+- Load: every 8th frame first, then every 4th, 2nd and the rest, four requests at a time, after the page's `load` event. Save-Data and 2G/3G stop at every 4th frame.
+- Decode: only the frames near the playhead, at the size they are drawn, into a least-recently-used set of bitmaps capped at 72 MB (6 to 32 frames); the frame furthest from the playhead goes first.
+- Draw: the two frames nearest the scroll position are blended by the fractional part, so 96 frames move continuously at any refresh rate. A light follow (`1 - e^(-12 dt)`) on top of Lenis. Until a frame is decoded the nearest decoded one holds, never black.
+- Budgets: DPR capped at 1.25 for the film canvas.
+- Fallbacks: the poster image, which is also the first paint (a plain `<img>` with `fetchpriority="high"`, so LCP never waits for JavaScript).
+- Short clips that come from MREM as video (the launch film) are scrubbed with `currentTime` on an H.264 file with short keyframe intervals and no B-frames; seeks are chained on `seeked`, never stacked.
 
 ## 6. Engineering rules
 
