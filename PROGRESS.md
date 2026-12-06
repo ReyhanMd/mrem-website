@@ -4,7 +4,7 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 
 ## Current phase
 
-**Phase 3: the rest of the home page** (sections 6.3 and 6.6 to 6.14). Phase 0 is tagged `p0-recon`, Phase 1 `p1-foundation`, Phase 2 `p2-hero`. The user approved Phase 1 and then said: do not stop at checkpoints, and push the UI and UX as far as it will go ("continue make it even better"). Each phase is still committed and tagged on completion.
+**Phase 4: inner page templates.** Phase 0 is tagged `p0-recon`, Phase 1 `p1-foundation`, Phase 2 `p2-hero`, Phase 3 `p3-home`. The user approved Phase 1 and then said: do not stop at checkpoints, and push the UI and UX as far as it will go ("continue make it even better"). Each phase is still committed and tagged on completion.
 
 ## Done
 
@@ -62,11 +62,27 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 - Self-critique and the accessory removed: the wordmark came back to the design's own scale (22vw, 22rem cap) so it stops hiding the building at 1920; the active programme row lost its light wash (the rim bar and the gold intake already say "active"); drawings may grow to 680 px in large panes; mission panels shortened and their text set on a diagonal from the title.
 - Home page JavaScript: 167 KB gzip for modern browsers (budget 220 KB): the three section drivers add 5 KB. The build also lists a 39 KB polyfill chunk that only browsers without module support download. Home HTML is 51 KB gzip (the line drawings are server-rendered SVG).
 
+### Phase 3: the rest of the home page (tag `p3-home`)
+
+Home now runs night, dawn, noon, morning, afternoon, evening and back to night: hero, one breath, vision and mission, programmes, campus, life, placements, research and partners, leadership, the record, the admissions finale. The Phase 1 "Explore MREM" index is gone from home (the footer sitemap covers it).
+
+- 6.3 The college in one breath (`components/sections/breath/`): a saffron and gold flood rises and falls with the section, the text turns black on it, and 840 (the sum of MREM's eight B.Tech intakes) counts in once. The MBA and M.Tech seats, 2008, ten acres and 25 km from Secunderabad follow in one line.
+- 6.6 Campus (`components/sections/campus/`, content in `lib/content/campus.ts`): revised to an editorial sequence with no pin and no second film. Buses, the courts and the Arena gym are photographs that open from an inset clip and settle; the library is set as type (33,961 books, 72 national and 12 international journals, 150 seats) under a rule of light; medical care and the hostels close it as two plain columns.
+- 6.7 Life at MREM (`components/sections/life/`): eight event photographs ordered from noon to night move sideways in a 300vh sticky stage; each drifts inside its frame; a rule shows progress; a native-dialog lightbox opens the full photo with its caption. Phones swipe; reduced motion gets a grid.
+- 6.8 Placements (`components/sections/placements/`, content in `lib/content/record.ts`): MREM has published no placement results for 2023-24 to 2025-26, so the section is the training route MREM does publish (first-year soft skills, online aptitude tests, third-year CRT and the seven-day programme, the final-year C and data structures refresher, interviews) with a line of light that lights each stop, the T&P director's name, and a dashed, marked gap for the missing results. No company names: the only lists are from 2022-23 and earlier.
+- 6.9 Research and partners: the incubation centre's aim quoted as written, the Centre of Excellence (IT), the Technology Business Incubator (CSE Data Science) and the R&D cell as a ruled list, nine professional bodies as a wall of initials with full names and dates where MREM gives them (IETE forum 2014, TASK 2017, HMA 2023), and the 13 MoU partners from the collaborations page as plain names. No logos.
+- 6.10 Leadership: Chairman, Principal and Secretary from their own pages; the principal's line is his own words in quotation marks, the others are MREM's description, condensed. Portraits drift inside their frames.
+- 6.11 On the record: NBA (CSE, IT, ECE, EEE, 2024-25 to 2026-27), AICTE approvals 2018-19 to 2024-25, JNTUH proceedings, NIRF 2023-24 and 2024-25, audit reports 2019-20 to 2022-23, each as a row with a rail of years that fills once; then UGC 2(f), NAAC, mandatory disclosure, IQAC and the four statutory committees. No NAAC grade.
+- 6.13 Admissions finale (`components/sections/finale/`): the night drawing from the hero film (captioned as the model, not a photograph) with its windows coming on; "Admissions for 2026-27 are open."; Apply leans toward a fine pointer; fee structure, EAPCET cut ranks 2025-26, programmes, how admission works; the three admissions numbers as tap-to-call; address, Maps and email. On home the footer's own apply band is hidden so it is not said twice.
+- 6.12 Campus app: not built; needs the app's screens (CONTENT_GAPS C11).
+- Checked at 1440×900 and 390×844 with `npm run screens` (contact sheets in `docs/screens/`). Fixes from that pass: the bodies wall set three by three, a year no longer breaks across lines in the gap title, the record's year labels stay on one line on phones, the Chairman's portrait (only 665 px tall at source) is shown no larger than its pixels allow.
+- All 37 links in the new content resolve to real routes. Home page JavaScript: 168.7 KB gzip for modern browsers (budget 220 KB); CSS 18.5 KB; HTML 67.5 KB gzip.
+
 ## Next
 
-1. Phase 3, the rest of the home page in `MOTION.md` §4 order: 6.3 the college in one breath (light flood, one count-in on 840), 6.6 campus walk, 6.7 life at MREM, 6.8 placements route, 6.9 research and partners, 6.10 leadership, 6.11 trust, 6.13 admissions finale (the film's night frame), 6.14 footer check. Then replace the Phase 1 "Explore MREM" index on home.
+1. Phase 4, inner page templates (`BRIEF.md` §7): programme and department pages (the Motif drawing as each page's header, intake, labs, HOD), admissions (fee table, cut ranks with the year in the title), campus and facilities, placements (the route, the dated recruiter lists by year, the gap), research, trust (documents by year, the same rails), students (ERP links), and the leadership pages. The real-time `/campus` model, if the user approves it.
 2. Content pass: typos carried over from the old site (for example "Blood dotation camp", "Capacty building"), stray "> >" prefixes in admissions links, and stale 2025-26 labels; each change logged in `CONTENT_CHANGES.md`.
-3. Gallery lightbox; magnetic Apply; the sun-arc progress control on home.
+3. The sun-arc progress control on home; 6.12 once the app's screens arrive.
 
 ## Decisions made
 
@@ -81,6 +97,7 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 - IA: eight sections (About, Programmes, Admissions, Campus, Placements, Research, Students, Trust); rules in `lib/content/ia.ts`.
 - `/wp-content/uploads/*` keeps its exact paths on the new site (rewrite to object storage); no redirects for documents.
 - Placements from Dec 2022 (with roll numbers) are not shown; outside the three-year window.
+- Phase 3 revisions to `MOTION.md` §4 (recorded there): 6.6 is a photo sequence without a pin or a second film (the only usable footage is the 848 px drone copy); 6.8 has no card stack because there are no current results; 6.9 is not a bento (a ruled list, a wall of initials and plain names carry it without identical cards); 6.12 waits for the app's screens. Four pins in all.
 - The site never claims a NAAC grade until IQAC supplies the certificate.
 - Phase 1, for the 220 KB budget (`BRIEF.md` §7) and smoother scrolling:
   - GSAP is not shipped to the browser. Pins are CSS `position: sticky` inside tall sections and scrubbed values come from one small rAF engine (`lib/motion/scroll.ts`), so scroll is never trapped and the browser does the pinning. Lenis runs on its own `autoRaf` loop and writes the real scroll position, so anchors, find-in-page and the back button work. GSAP stays installed in case a later section needs it; adding it costs about 45 KB gzip on that page.

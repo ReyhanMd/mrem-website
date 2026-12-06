@@ -22,8 +22,16 @@ const POSITIONS = [0, 0.1, 0.25, 0.5, 0.75, 1];
 /** Home sections: a name, a selector, and whether it pins. */
 const SECTIONS = [
   { name: "hero", sel: ".hero", pinned: true },
+  { name: "breath", sel: "[data-section='breath']", pinned: false },
   { name: "vision", sel: "[data-section='vision']", pinned: true },
   { name: "programmes", sel: "[data-section='programmes']", pinned: true },
+  { name: "campus", sel: "[data-section='campus']", pinned: false },
+  { name: "life", sel: "[data-section='life']", pinned: true },
+  { name: "placements", sel: "[data-section='placements']", pinned: false },
+  { name: "research", sel: "[data-section='research']", pinned: false },
+  { name: "leadership", sel: "[data-section='leadership']", pinned: false },
+  { name: "trust", sel: "[data-section='trust']", pinned: false },
+  { name: "finale", sel: "[data-section='finale']", pinned: false },
 ].filter((s) => !arg("only") || arg("only")!.split(",").includes(s.name));
 
 const out = join("docs", "screens");

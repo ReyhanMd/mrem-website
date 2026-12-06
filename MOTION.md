@@ -76,17 +76,17 @@ Each section is a folder in `components/sections/<name>/` with its own `timeline
 | 6.3 | The college in one breath | Light flood + one count-in (840) | none | Same | Flood shown at full, number static |
 | 6.4 | Vision and mission | Vision: word-by-word light fill scrubbed. Missions: sticky stacking panels (previous scales to 0.94, dims to 0.4). Launch film in a tall panel beside the vision, scrubbed | 200vh (missions) | Film full-width above the text, missions stack without scale | Full text lit, panels listed |
 | 6.5 | Programmes explorer | Pinned master–detail; scroll advances; clip-path morph of the pane; arrow keys and clicks jump | 280vh | Snap strip + pane, no pin | List and panes as a static list |
-| 6.6 | Campus walk | Second film clip along the front lawn, with facility hotspots; selecting one expands by shared element | 260vh | Native swipe carousel of facility cards | Facility list with stills |
-| 6.7 | Life at MREM | Film strip scrubbed sideways; cursor preview on desktop; lightbox with YouTube facade | none (horizontal transform within a 160vh sticky) | Swipe strip | Static grid |
-| 6.8 | Placements: the route | SVG route draws with scroll; numbered stops; then a draggable card stack | 200vh | Route vertical, cards swipe | Route drawn, cards listed |
-| 6.9 | Research and partners | The one bento; tiles light in order of importance as the light passes | none | Single column | Static |
-| 6.10 | Leadership | Portrait and text parallax at different rates; pull quotes verbatim | none | No parallax | Static |
-| 6.11 | Trust | None. Plain list, high contrast | none | Same | Same |
-| 6.12 | Campus app (flagged) | Pinned phone frame swaps screens by role | 240vh | Phone frame full-width, swipe | Screens listed |
-| 6.13 | Admissions finale | Film's night beat (held frame, windows glow); magnetic Apply | none | Apply full width | Same, no magnet |
+| 6.6 | Campus walk (revised in Phase 3) | Editorial photo sequence, no second film: each frame opens from an inset clip and its photo settles from 1.14 to 1 as it passes; the library is set as type under a rule of light that grows with the scroll | none | Photos and copy stack | Photos open, rule drawn |
+| 6.7 | Life at MREM | Film strip moves sideways with the scroll in a 300vh sticky stage; each photo drifts inside its frame against the travel; a rule under the strip shows progress; native-dialog lightbox (Esc, Close, backdrop; focus returns) | 300vh | Native swipe strip with snap | Static grid |
+| 6.8 | Placements: the route (revised in Phase 3) | A line of light runs down the training route, ending at 62% of the window; each stop (Year 1 to the interview) lights as the line passes. Placement results are a dashed, marked gap: MREM has published none for 2023-24 to 2025-26, so there is no card stack | none (the heading column is sticky) | Route vertical, single column | Route fully lit |
+| 6.9 | Research and partners (revised in Phase 3) | No bento. The incubation centre's aim quoted large; research units as a ruled list whose rule lights on hover; professional bodies as a three-by-three wall of their initials; MoU partners as plain names | none | Single column, wall in two columns | Same |
+| 6.10 | Leadership | Three portraits at three sizes; each photo drifts about 4% inside its frame against the scroll. Quotation marks only around the principal's own words | none | No drift, stacked | Static |
+| 6.11 | Trust: on the record | One row per approval or report with a rail of academic years 2018-19 to 2026-27: a lit cell is a year with a published document, the NBA cycle is one bar. The rails fill left to right once, as the list comes into view | none | Same, axis above | Rails lit |
+| 6.12 | Campus app (flagged) | Not built in Phase 3: needs the app's screens (CONTENT_GAPS C11) | (240vh) | | |
+| 6.13 | Admissions finale | The film's night drawing above the page's last words; its windows come on (opacity 0.28 to 1) as the section arrives; Apply leans up to 10 px toward a fine pointer within 120 px. On home it stands in for the footer's apply band | none | Apply, docs, phones stacked | Drawing lit, no magnet |
 | 6.14 | Footer | None | none | Same | Same |
 
-Pins: 6.2, 6.4, 6.5, 6.6, 6.8, 6.12 = six (6.12 is off for public launch, leaving five).
+Pins as built after Phase 3: 6.2 (300vh), 6.4 missions (200vh), 6.5 (280vh), 6.7 (300vh) = four. 6.12 would make five.
 
 ## 5. The frame engine
 

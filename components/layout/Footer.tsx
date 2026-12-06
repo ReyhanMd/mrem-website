@@ -26,8 +26,8 @@ export function Footer() {
         About this site
       </h2>
 
-      {/* ---- apply and contact ---- */}
-      <div className="container-site grid gap-10 border-t border-line pb-14 pt-16 md:grid-cols-12 md:gap-8 md:pt-24">
+      {/* ---- apply and contact (on the home page the admissions finale says this, so it is hidden there) ---- */}
+      <div className="footer-admit container-site grid gap-10 border-t border-line pb-14 pt-16 md:grid-cols-12 md:gap-8 md:pt-24">
         <div className="md:col-span-7">
           <p className="type-h2 max-w-[14ch] text-bone">Admissions for {siteConfig.admissions.year} are open.</p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">

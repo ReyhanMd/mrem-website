@@ -47,15 +47,16 @@ Placeholders render as a plain, dashed-rim note in the page ("Awaiting MREM: …
 | # | Gap | Where it would go | Placeholder | Owner |
 | --- | --- | --- | --- | --- |
 | C1 | Timeline milestones with dates: founding (27 May 2008 is known), first batch, each programme's launch year, NBA (2024), NAAC, MBA and M.Tech start | 6.3 horizontal timeline (needs three or more dated milestones) | A single statement instead of a timeline | Principal's office |
-| C2 | High-resolution leadership portraits: Chairman, Directors (Principal and Secretary exist at 2560 px) | 6.10 Leadership | Typographic treatment (name, role, quote) without a portrait | Management |
+| C2 | High-resolution leadership portraits: Chairman, Directors (Principal and Secretary exist at 2560 px) | 6.10 Leadership | The Chairman's portrait is the 1000 × 665 copy on his page, so it is shown no wider than 560 px; the Directors are not on the home page | Management |
 | C3 | Lab lists per department, current | Department pages | Harvested lab pages shown as published | HODs |
-| C4 | MoU partner list and logos | 6.9 Research and partners | MoU tile omitted (the MoUs page is empty) | T&P / R&D |
+| C4 | MoU dates, scope and logos | 6.9 Research and partners | The `/mous` page is empty, but `/placements-cell/collaborations-mous` names 13 partners; they are listed as plain text with no dates and no logos | T&P / R&D |
 | C5 | R&D publications, incubation startups, R&D committee | 6.9, Research pages | Those pages are empty on the old site; omitted | R&D coordinator |
 | C6 | Exam notifications, schedules, previous papers, internal marks, syllabus pages | Students section | These old pages are empty; the new pages link to the ERP (`mremerp.in`) where the live data is | Controller of Examinations |
 | C7 | Alumni association content | Students / Alumni | Alumni pages partly empty; shown as published | Alumni coordinator |
 | C8 | Student photos: consent for every identifiable student in placements and gallery photos | Placements, gallery, Life at MREM | Only crowd and event photos without close-ups until consent is confirmed | Principal's office |
 | C9 | Captions for TechSprint Hackathon 2026 and MERAK 2026 (found on MREM's YouTube channel) | 6.7 Life at MREM | Titles from YouTube only | Media team |
 | C10 | Photography: see the shopping list at the end of `IMAGE_AUDIT.md` | Everywhere | Typography and the 3D campus carry the design | Media team |
+| C11 | Campus app screens for each role (student, parent, staff) and its store links | 6.12 Campus app (flagged) | Section not built; the app's launch film is used in 6.4 | App team |
 
 ## D. Pages that are empty on the old site (89)
 
