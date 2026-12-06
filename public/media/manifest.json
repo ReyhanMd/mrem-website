@@ -1,0 +1,4223 @@
+{
+ "brand": {
+  "seal64": "/media/brand/seal-64.webp",
+  "seal64png": "/media/brand/seal-64.png",
+  "seal128": "/media/brand/seal-128.webp",
+  "seal128png": "/media/brand/seal-128.png",
+  "seal256": "/media/brand/seal-256.webp",
+  "seal256png": "/media/brand/seal-256.png",
+  "seal512": "/media/brand/seal-512.webp",
+  "seal512png": "/media/brand/seal-512.png"
+ },
+ "photos": {
+  "main-block-flag": {
+   "width": 1600,
+   "height": 1200,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/main-block-flag-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/main-block-flag-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/main-block-flag-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/main-block-flag-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/main-block-flag-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/main-block-flag-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/main-block-flag-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/main-block-flag-1600.avif"
+    }
+   ],
+   "alt": "Staff salute as the national flag is raised in front of MREM's main block, the college name in red over the porch, palms on either side.",
+   "caption": "Independence Day 2023, in front of the main block.",
+   "time": "noon",
+   "focus": [
+    45,
+    40
+   ],
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBQCdASoYABIAPu1qrlAppiQiqAqpMB2JQBYdgbIDe/Uc5woLtWNpyj+z6AixlJyQAAD9412wkA544psSw+DMyGYdXElUx34jBWWCfJEnrIpyFJcrRM50TOS7Me1moUGKYW+RsOytz9mkWYx3evi07yzOCK50AAA="
+  },
+  "aerial-main-block": {
+   "width": 1440,
+   "height": 961,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/aerial-main-block-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/aerial-main-block-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/aerial-main-block-1200.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/photos/aerial-main-block-1440.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/aerial-main-block-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/aerial-main-block-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/aerial-main-block-1200.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/photos/aerial-main-block-1440.avif"
+    }
+   ],
+   "alt": "An aerial view of MREM's main block in soft evening light: the central entrance with the MREM lettering, palms, steps and the aircraft on the front lawn.",
+   "caption": "The main block from the air.",
+   "time": "dusk",
+   "focus": [
+    50,
+    50
+   ],
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4WAoAAAAQAAAAFwAADwAAQUxQSBwAAAABH3D//4iIgaK2baCSLMmSPLY9ByCi/4lnPDo+VlA4IE4AAADQAwCdASoYABAAPu1kqk2ppaQiMAgBMB2JQBYdg9IH6UgjvSHwPXAA/qe2ggJ6exBJWEu1aZ8qegzipovQWnJ1vpV3iLyqutVUa3AAAAA="
+  },
+  "ncc-march-past": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/ncc-march-past-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ncc-march-past-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ncc-march-past-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ncc-march-past-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/ncc-march-past-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ncc-march-past-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ncc-march-past-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ncc-march-past-1600.avif"
+    }
+   ],
+   "alt": "The NCC contingent marching past in step on Republic Day 2026, palms and the campus blocks behind.",
+   "caption": "Republic Day 2026: the NCC march past.",
+   "time": "noon",
+   "focus": [
+    55,
+    55
+   ],
+   "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JYwCdACHD0pg4zrpVuAD9DxMClPXI4sJtgId9Ii8TyR4MsP+qdHCa3H22iOYnkI2+r308CgAAAA=="
+  },
+  "srk-block": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/srk-block-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/srk-block-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/srk-block-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/srk-block-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/srk-block-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/srk-block-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/srk-block-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/srk-block-1600.avif"
+    }
+   ],
+   "alt": "Guests walk out of the SRK Block entrance, escorted by NCC cadets, on Republic Day 2026.",
+   "caption": "Republic Day 2026 at the SRK Block.",
+   "time": "noon",
+   "focus": [
+    55,
+    45
+   ],
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdMoACTlaOH3ZARXpAAP7tcVzLvhgOapBtDtcpmKOrxa54eYSczSKHfyCvF5cro1xeLU49WWpKmomNR32b8SdhAAAA"
+  },
+  "assembly-ground": {
+   "width": 1600,
+   "height": 1200,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/assembly-ground-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/assembly-ground-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/assembly-ground-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/assembly-ground-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/assembly-ground-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/assembly-ground-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/assembly-ground-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/assembly-ground-1600.avif"
+    }
+   ],
+   "alt": "Staff, cadets and students stand in formation on the ground under a wide monsoon sky, a campus block to the right.",
+   "caption": "Independence Day 2023 on the ground.",
+   "time": "day",
+   "focus": [
+    45,
+    60
+   ],
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACQBACdASoYABIAPuFgpU2opiOiN/VYARAcCUAABcGxSrIh2mqWj8WOxSgl9AAA/tcm9Yd18G8VE6YBbPSPP/pgGQvRfkwDcmXz3vwJ6VnU4asmzv5V9Z+ORvYZ5u39cSI0eQvsMW1yxYEr7gKrhiUB2Yk/gAAA"
+  },
+  "yoga-day-courts": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/yoga-day-courts-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/yoga-day-courts-800.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/photos/yoga-day-courts-1080.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/yoga-day-courts-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/yoga-day-courts-800.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/photos/yoga-day-courts-1080.avif"
+    }
+   ],
+   "alt": "Students doing yoga on the blue courts on Yoga Day 2024, with the long cream and red blocks and palms behind.",
+   "caption": "Yoga Day 2024 on the courts.",
+   "time": "noon",
+   "focus": [
+    50,
+    55
+   ],
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASoYABgAPu1opk2ppiMiMBgMATAdiWYAnSEAuzwSlOXiZkmC7pKBQI7LAZ4AAP7nYvr8zB239j1iYAE3pImCWUEkoLXT1I+O6F3P/WEDQtb2W4z3qkeDGxao6PU053E7bKJoW+WiCEGbCzlnQHyc3Jsf5VYaAOH/0UZ5Xo2mXNCeCx9FT404/gNAAAA="
+  },
+  "ignite-stage-dusk": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/ignite-stage-dusk-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ignite-stage-dusk-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ignite-stage-dusk-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ignite-stage-dusk-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/ignite-stage-dusk-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ignite-stage-dusk-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ignite-stage-dusk-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ignite-stage-dusk-1600.avif"
+    }
+   ],
+   "alt": "The Ignite '24 annual day stage lit at dusk, its lighting rig in front of the red MREM block.",
+   "caption": "Ignite '24, the annual day.",
+   "time": "dusk",
+   "focus": [
+    50,
+    50
+   ],
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYABAAPu1oqk6ppiQiMAgBMB2JZACdMoADTsq4MDZcVEdc2CgA/tcmrw9EM/mnvKsi8mZ0VXhJM30QXYkHw0hFNVWGWybxEG3lnaTV26oGZPFZuWCnjLyIRhifCn5QRjPAdQAA"
+  },
+  "symphonia-crowd": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/symphonia-crowd-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/symphonia-crowd-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/symphonia-crowd-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/symphonia-crowd-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/symphonia-crowd-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/symphonia-crowd-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/symphonia-crowd-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/symphonia-crowd-1600.avif"
+    }
+   ],
+   "alt": "Students in the crowd at night under falling confetti and blue stage light at Symphonia 2K24.",
+   "caption": "Symphonia 2K24.",
+   "time": "night",
+   "focus": [
+    50,
+    55
+   ],
+   "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JZgC7ACHfr3yC3hZP4akgAP7ymEWWzo4Lpy+7QR4xhM52bzN4idYjGy+iBKcUJcChL1AXt4AAAA=="
+  },
+  "symphonia-stage": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/symphonia-stage-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/symphonia-stage-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/symphonia-stage-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/symphonia-stage-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/symphonia-stage-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/symphonia-stage-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/symphonia-stage-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/symphonia-stage-1600.avif"
+    }
+   ],
+   "alt": "A guitarist and a violinist play on the Symphonia 2K24 stage in purple light.",
+   "caption": "Symphonia 2K24, on stage.",
+   "time": "night",
+   "focus": [
+    55,
+    45
+   ],
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JYgCdMoMpAEJf8w2gwYKxgXheVAD+48GGOkS45YwS2T2Ehatw9JBKjKt7rblbdmYgJ1KHsp3hxb627TFO8sghnbiQ21ilqgSuNo9AN5VZgKgAAAA="
+  },
+  "arena-kabaddi": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/arena-kabaddi-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/arena-kabaddi-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/arena-kabaddi-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/arena-kabaddi-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/arena-kabaddi-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/arena-kabaddi-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/arena-kabaddi-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/arena-kabaddi-1600.avif"
+    }
+   ],
+   "alt": "A kabaddi tackle on the dirt court at Arena 2K23, spectators watching from the bank behind.",
+   "caption": "Arena 2K23, inter-college sports.",
+   "time": "day",
+   "focus": [
+    45,
+    50
+   ],
+   "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JQBOmUABWMFjNE6pT0wlAAP4jOZC9ZfXuoeFnt6kSsywB9MlSCSdiFmfX5uPU122F0ARcNIAAAA=="
+  },
+  "ncc-main-block-steps": {
+   "width": 1600,
+   "height": 1200,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/ncc-main-block-steps-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ncc-main-block-steps-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ncc-main-block-steps-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ncc-main-block-steps-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/ncc-main-block-steps-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/ncc-main-block-steps-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/ncc-main-block-steps-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/ncc-main-block-steps-1600.avif"
+    }
+   ],
+   "alt": "NCC cadets in uniform lined up on the steps of the main block on Independence Day 2023.",
+   "caption": "NCC cadets at the main block, Independence Day 2023.",
+   "time": "noon",
+   "focus": [
+    50,
+    55
+   ],
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASoYABIAPuFeqk2opSQiMAwBEBwJYwC7M47C+jJAIvgn+o7TGvNJN4gAyew/mczrXnpApyxYmdiBLPyfZ55Z9cap2vgWjCuGXO0CxfnfcUPi/JCqFEPSVJ+htE1W26w/uITCOwAA"
+  },
+  "techsphere-main-block": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/techsphere-main-block-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/techsphere-main-block-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/techsphere-main-block-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/techsphere-main-block-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/techsphere-main-block-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/techsphere-main-block-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/techsphere-main-block-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/techsphere-main-block-1600.avif"
+    }
+   ],
+   "alt": "The main block hung with Techsphere 2K23 banners, the flag on the tower.",
+   "caption": "Techsphere 2K23.",
+   "time": "day",
+   "focus": [
+    50,
+    45
+   ],
+   "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYABAAPu1yrU+pp6QiMAgBMB2JZQC2yCHNKHF3gTHVAdwAAP7tSQYxJE5d2i2kNJwWWbdPyF2iTzLdoepfVj4Jx3J4gnX6BIHUQAAA"
+  },
+  "principal": {
+   "width": 1600,
+   "height": 1576,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/principal-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/principal-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/principal-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/principal-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/principal-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/principal-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/principal-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/principal-1600.avif"
+    }
+   ],
+   "alt": "MREM's Principal, seated at the office desk.",
+   "caption": "The Principal.",
+   "time": "day",
+   "focus": [
+    50,
+    35
+   ],
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASoYABgAPuFgqk2opaQiMAwBEBwJQBdgAg15CkFdvG17NjwiWm4x+eEKpIAA/uVzsaohptMAqK8dNZ/nJJcXIP3aadM1KjzRek9MnhFA7eM1NovGVi6msm/eEYsZ7mrR5P/SZFLIvD2WrG35Ri5IcAAA"
+  },
+  "secretary": {
+   "width": 1600,
+   "height": 1521,
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/photos/secretary-480.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/secretary-800.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/secretary-1200.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/secretary-1600.webp"
+    }
+   ],
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/photos/secretary-480.avif"
+    },
+    {
+     "w": 800,
+     "src": "/media/photos/secretary-800.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/photos/secretary-1200.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/photos/secretary-1600.avif"
+    }
+   ],
+   "alt": "MREM's Secretary, seated at the office desk.",
+   "caption": "The Secretary.",
+   "time": "day",
+   "focus": [
+    50,
+    35
+   ],
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBQCdASoYABcAPu1mq08ppaOiKA1RMB2JQBkiAiObQn2NNeDXEQUPz6DecFPeF5gAAN5ZISWpl4HBAb9cMTDcRIjIjFLG0UPXHh5Mrg9jWNbe4zc2Lq2xjB5Fgh9Ny33A4HCiD8oJKT5t6osGAOyAAAA="
+  }
+ },
+ "content": {
+  "https://mrem.ac.in/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-25-at-11.32.33-AM.jpeg": {
+   "width": 401,
+   "height": 425,
+   "webp": [
+    {
+     "w": 401,
+     "src": "/media/c/ec3f1a0f483b-401.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/07/MALLA-REDDY-ENGINEERING-COLLEGE-AND-MANAGEMENT-SCIENCES-35.png": {
+   "width": 1600,
+   "height": 800,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/678ebf27395c-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/678ebf27395c-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/678ebf27395c-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/07/WAD-poster.png": {
+   "width": 1600,
+   "height": 1131,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/51782e2245ba-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/51782e2245ba-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/51782e2245ba-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-08-at-1.48.43-PM.jpeg": {
+   "width": 832,
+   "height": 730,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d39fbdfac812-640.webp"
+    },
+    {
+     "w": 832,
+     "src": "/media/c/d39fbdfac812-832.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-10.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/cfd3a622a9e7-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/cfd3a622a9e7-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-9.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5db0edfc4b62-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/5db0edfc4b62-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-1.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/93c8b549012a-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/93c8b549012a-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-2.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/060966b952b6-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/060966b952b6-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-3.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/bfc1f44e42cc-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/bfc1f44e42cc-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-8.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/2aa88e71f155-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/2aa88e71f155-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-4.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/556cbc233c71-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/556cbc233c71-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-7.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/12913a526aeb-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/12913a526aeb-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/10/Admissions-Banner-26-2027-final-6.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/cdcadb5fe190-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/cdcadb5fe190-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-15-at-4.01.33-PM.jpeg": {
+   "width": 353,
+   "height": 441,
+   "webp": [
+    {
+     "w": 353,
+     "src": "/media/c/1c9748825cbc-353.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/PICTURE-2.jpeg": {
+   "width": 309,
+   "height": 394,
+   "webp": [
+    {
+     "w": 309,
+     "src": "/media/c/6f700b1742b7-309.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221222_144433038.jpg": {
+   "width": 1600,
+   "height": 1807,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/2470062bfeee-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/2470062bfeee-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/2470062bfeee-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/InShot_20221110_134914362.jpg": {
+   "width": 1600,
+   "height": 2007,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e5d29439057a-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/e5d29439057a-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/e5d29439057a-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/Madhura.jpg": {
+   "width": 823,
+   "height": 1126,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7a3e7a4df3e7-640.webp"
+    },
+    {
+     "w": 823,
+     "src": "/media/c/7a3e7a4df3e7-823.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-11-30-at-6.12.06-PM.jpeg": {
+   "width": 1080,
+   "height": 1113,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/af18bff7db8f-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/af18bff7db8f-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_100851-2.jpg": {
+   "width": 1600,
+   "height": 1472,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9b1e83750e3e-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/9b1e83750e3e-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/9b1e83750e3e-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-10.16.24-AM-1.jpeg": {
+   "width": 1008,
+   "height": 1280,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7052473be7a2-640.webp"
+    },
+    {
+     "w": 1008,
+     "src": "/media/c/7052473be7a2-1008.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-01-at-2.39.31-PM-1.jpeg": {
+   "width": 897,
+   "height": 1600,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/df149e79d01d-640.webp"
+    },
+    {
+     "w": 897,
+     "src": "/media/c/df149e79d01d-897.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/12/IMG_20221201_121415.jpg": {
+   "width": 1020,
+   "height": 1280,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ed5e7e36a463-640.webp"
+    },
+    {
+     "w": 1020,
+     "src": "/media/c/ed5e7e36a463-1020.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/10/IMG_20221010_161721-2.jpg": {
+   "width": 1080,
+   "height": 1404,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/03dac4498a71-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/03dac4498a71-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/NBA-Malla-Reddy-Engineering-College-and-Management-Sciences-Telangana15_4_2024_14_22_53-1_pages-to-jpg-0002.jpg": {
+   "width": 1600,
+   "height": 2263,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b445b3965149-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b445b3965149-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b445b3965149-1600.webp"
+    }
+   ],
+   "alt": "NBA 2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/NBA-Malla-Reddy-Engineering-College-and-Management-Sciences-Telangana15_4_2024_14_22_53-1_pages-to-jpg-0001.jpg": {
+   "width": 1600,
+   "height": 2263,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4e786c0df24e-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/4e786c0df24e-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/4e786c0df24e-1600.webp"
+    }
+   ],
+   "alt": "NBA"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/10/5-unique-hiking-spots-you-need-t-know.png": {
+   "width": 1600,
+   "height": 1200,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ae4369420416-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/ae4369420416-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/ae4369420416-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-10.15.11.jpeg": {
+   "width": 1280,
+   "height": 905,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/0d8b4a7a5385-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/0d8b4a7a5385-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/04/techsphere_mrem_r9_v2.jpg": {
+   "width": 1600,
+   "height": 1131,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/88c040f0ba11-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/88c040f0ba11-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/88c040f0ba11-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/11/18.png": {
+   "width": 1600,
+   "height": 451,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/87d595b7d930-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/87d595b7d930-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/87d595b7d930-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7945-1-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9a52df8910fa-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/9a52df8910fa-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/9a52df8910fa-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7939-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4da16ab3df00-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/4da16ab3df00-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/4da16ab3df00-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7945-4.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/3099f076916d-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/3099f076916d-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/3099f076916d-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7937-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/90be97270574-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/90be97270574-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/90be97270574-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7936-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4c573dbc54a6-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/4c573dbc54a6-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/4c573dbc54a6-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7935-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d5cd99d3d4f4-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/d5cd99d3d4f4-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/d5cd99d3d4f4-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7932-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a3e4c04b649b-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/a3e4c04b649b-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/a3e4c04b649b-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7929-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1e2cfd48f5c5-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/1e2cfd48f5c5-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/1e2cfd48f5c5-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7926-3.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/19d4aa5a28d9-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/19d4aa5a28d9-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/19d4aa5a28d9-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7923-3.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b4b6222643c5-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b4b6222643c5-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b4b6222643c5-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7921-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e3c0ada35bb0-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/e3c0ada35bb0-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/e3c0ada35bb0-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7920-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e80d60854583-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/e80d60854583-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/e80d60854583-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7918-3.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1144fc436156-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/1144fc436156-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/1144fc436156-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7915-1.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/39cbf1678a48-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/39cbf1678a48-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/39cbf1678a48-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7912-1.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/67a858187db1-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/67a858187db1-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/67a858187db1-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7950-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/cec9e9eede8a-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/cec9e9eede8a-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/cec9e9eede8a-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/A40I7943-2.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ad3c0ceab7a8-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/ad3c0ceab7a8-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/ad3c0ceab7a8-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/647161361.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7f65898ed8b0-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/7f65898ed8b0-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/940428606.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/22b7cc48c585-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/22b7cc48c585-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/968717624.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5678d619fa96-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/5678d619fa96-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/1398883103.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ebf5b3b28a69-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/ebf5b3b28a69-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/1512026989.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/3ae14cdd68eb-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/3ae14cdd68eb-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/1718471831.jpg": {
+   "width": 1080,
+   "height": 1080,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1acf046ae6f1-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/1acf046ae6f1-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/IMG-20241123-WA0019.jpg": {
+   "width": 1280,
+   "height": 960,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/681950aac5cc-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/681950aac5cc-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/07/chairman.png": {
+   "width": 1000,
+   "height": 665,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/3bb18993b214-640.webp"
+    },
+    {
+     "w": 1000,
+     "src": "/media/c/3bb18993b214-1000.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/05/principal-1.jpg": {
+   "width": 1600,
+   "height": 1576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/00c6dddd85b1-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/00c6dddd85b1-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/00c6dddd85b1-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/05/Sec.jpg": {
+   "width": 1600,
+   "height": 1521,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e432f0e637a1-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/e432f0e637a1-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/e432f0e637a1-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-10-at-12.00.34-PM-1.jpeg": {
+   "width": 1600,
+   "height": 1349,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9fcdbbecacac-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/9fcdbbecacac-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/9fcdbbecacac-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-24-at-7.53.15-PM.jpeg": {
+   "width": 1600,
+   "height": 1200,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/2fe6420f6755-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/2fe6420f6755-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/2fe6420f6755-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-13-at-16.40.01.jpeg": {
+   "width": 905,
+   "height": 1280,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f5bf3b764694-640.webp"
+    },
+    {
+     "w": 905,
+     "src": "/media/c/f5bf3b764694-905.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-13-at-16.40.06.jpeg": {
+   "width": 1600,
+   "height": 1599,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d5939544693c-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/d5939544693c-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/d5939544693c-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/12/80383e9b-31d3-464e-8775-04c1e7626a3e_page-0001.jpg": {
+   "width": 1240,
+   "height": 1755,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/8a2368dd757a-640.webp"
+    },
+    {
+     "w": 1240,
+     "src": "/media/c/8a2368dd757a-1240.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/07/cse.jpg": {
+   "width": 558,
+   "height": 372,
+   "webp": [
+    {
+     "w": 558,
+     "src": "/media/c/7e997d4b3e62-558.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/07/iot.jpg": {
+   "width": 1600,
+   "height": 900,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/089d7dad2945-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/089d7dad2945-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/089d7dad2945-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2022/07/ds.jpg": {
+   "width": 1200,
+   "height": 675,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b29ace5b74a0-640.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/c/b29ace5b74a0-1200.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.42.14-AM.jpeg": {
+   "width": 419,
+   "height": 470,
+   "webp": [
+    {
+     "w": 419,
+     "src": "/media/c/2867041a0d07-419.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02227.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1473cd96e0e7-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/1473cd96e0e7-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/1473cd96e0e7-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02229.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/93e496ec5d39-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/93e496ec5d39-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/93e496ec5d39-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02238.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5ee5e0a9ecf5-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/5ee5e0a9ecf5-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/5ee5e0a9ecf5-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02240.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7684e943f109-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/7684e943f109-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/7684e943f109-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02249.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/19c41daeca26-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/19c41daeca26-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/19c41daeca26-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02257.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/85d427563554-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/85d427563554-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/85d427563554-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02263.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1ee2b0f81792-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/1ee2b0f81792-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/1ee2b0f81792-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02271.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b3f69da8e87f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b3f69da8e87f-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b3f69da8e87f-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02279.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/17e92e51b3cb-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/17e92e51b3cb-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/17e92e51b3cb-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02281.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ea852e1ca3f7-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/ea852e1ca3f7-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/ea852e1ca3f7-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02287.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b017f826c3e7-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b017f826c3e7-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b017f826c3e7-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02296.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7a15c9eba4fe-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/7a15c9eba4fe-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/7a15c9eba4fe-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02300.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/baf03ef3a3b4-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/baf03ef3a3b4-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/baf03ef3a3b4-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02302.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4fae3f3c9f1c-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/4fae3f3c9f1c-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/4fae3f3c9f1c-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02334.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c63e881f70d3-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/c63e881f70d3-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/c63e881f70d3-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02336.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f4c0c63f8757-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/f4c0c63f8757-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/f4c0c63f8757-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02339.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9ad765d36a4e-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/9ad765d36a4e-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/9ad765d36a4e-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02354.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/87f7cef27547-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/87f7cef27547-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/87f7cef27547-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02377.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a971d123ab67-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/a971d123ab67-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/a971d123ab67-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02403.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b40d11e3861f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b40d11e3861f-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b40d11e3861f-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02443.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f7a424bf6514-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/f7a424bf6514-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/f7a424bf6514-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02451.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c1c312c4a111-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/c1c312c4a111-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/c1c312c4a111-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02559.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b18973e2fd75-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/b18973e2fd75-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/b18973e2fd75-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02619.jpg": {
+   "width": 1600,
+   "height": 2400,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d4c7b37118f8-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/d4c7b37118f8-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/d4c7b37118f8-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/03/DSC02664.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/05cb1a4a46d8-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/05cb1a4a46d8-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/05cb1a4a46d8-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere1.png": {
+   "width": 1129,
+   "height": 638,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/8adba5d8bd4e-640.webp"
+    },
+    {
+     "w": 1129,
+     "src": "/media/c/8adba5d8bd4e-1129.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere2.png": {
+   "width": 1129,
+   "height": 639,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/1b2e87a28caa-640.webp"
+    },
+    {
+     "w": 1129,
+     "src": "/media/c/1b2e87a28caa-1129.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere3.png": {
+   "width": 642,
+   "height": 571,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/cb9d5f2432c2-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere4.png": {
+   "width": 611,
+   "height": 581,
+   "webp": [
+    {
+     "w": 611,
+     "src": "/media/c/11d3941c5f64-611.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere5.png": {
+   "width": 579,
+   "height": 614,
+   "webp": [
+    {
+     "w": 579,
+     "src": "/media/c/ea1fb04a1b8c-579.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere6.png": {
+   "width": 800,
+   "height": 492,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/0c8b8e892b2a-640.webp"
+    },
+    {
+     "w": 800,
+     "src": "/media/c/0c8b8e892b2a-800.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere7.png": {
+   "width": 771,
+   "height": 580,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/6020361c8422-640.webp"
+    },
+    {
+     "w": 771,
+     "src": "/media/c/6020361c8422-771.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere8.png": {
+   "width": 753,
+   "height": 562,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f05a17f03c21-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/techsphere9.png": {
+   "width": 718,
+   "height": 532,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/86056019ded8-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_5666.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/450d8be1511f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/450d8be1511f-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/450d8be1511f-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_5714.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/65f8ec990fe7-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/65f8ec990fe7-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/65f8ec990fe7-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_5739.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/331218d534c5-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/331218d534c5-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/331218d534c5-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_5781.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/386ba395b1e2-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/386ba395b1e2-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/386ba395b1e2-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/IMG_5978.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/77f177a03796-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/77f177a03796-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/77f177a03796-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/06/IMG_8561.jpg": {
+   "width": 1600,
+   "height": 1067,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/807791d2b705-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/807791d2b705-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/807791d2b705-1600.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-21-at-5.31.13-PM-e1687352853152.jpeg": {
+   "width": 1152,
+   "height": 650,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a0ac19556b03-640.webp"
+    },
+    {
+     "w": 1152,
+     "src": "/media/c/a0ac19556b03-1152.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.41.41-PM.png": {
+   "width": 1056,
+   "height": 1220,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/0c70ed0e3462-640.webp"
+    },
+    {
+     "w": 1056,
+     "src": "/media/c/0c70ed0e3462-1056.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.44.02-PM.png": {
+   "width": 1122,
+   "height": 1310,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f247772b8c30-640.webp"
+    },
+    {
+     "w": 1122,
+     "src": "/media/c/f247772b8c30-1122.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.47.43-PM.png": {
+   "width": 1066,
+   "height": 1318,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5aba6d71195f-640.webp"
+    },
+    {
+     "w": 1066,
+     "src": "/media/c/5aba6d71195f-1066.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.49.04-PM.png": {
+   "width": 1082,
+   "height": 1216,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/63f581e633a6-640.webp"
+    },
+    {
+     "w": 1082,
+     "src": "/media/c/63f581e633a6-1082.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.52.10-PM.png": {
+   "width": 1068,
+   "height": 1264,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/72ff28ecfe91-640.webp"
+    },
+    {
+     "w": 1068,
+     "src": "/media/c/72ff28ecfe91-1068.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.53.23-PM.png": {
+   "width": 1134,
+   "height": 1310,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b2fc01bd7529-640.webp"
+    },
+    {
+     "w": 1134,
+     "src": "/media/c/b2fc01bd7529-1134.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2026/07/Screenshot-2026-07-16-at-5.54.24-PM.png": {
+   "width": 1080,
+   "height": 1212,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4f01432d69d5-640.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/c/4f01432d69d5-1080.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0001.jpg": {
+   "width": 1600,
+   "height": 2260,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a323192360c7-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/a323192360c7-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/a323192360c7-1600.webp"
+    }
+   ],
+   "alt": "IQAC 1"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/IQAC_page-0002.jpg": {
+   "width": 1600,
+   "height": 2260,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/102555ce0d62-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/102555ce0d62-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/102555ce0d62-1600.webp"
+    }
+   ],
+   "alt": "IQAC 2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.47.06.jpeg": {
+   "width": 394,
+   "height": 531,
+   "webp": [
+    {
+     "w": 394,
+     "src": "/media/c/393a0c949292-394.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C1.jpeg": {
+   "width": 676,
+   "height": 534,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/270cc3426b98-640.webp"
+    }
+   ],
+   "alt": "C1"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C2.jpeg": {
+   "width": 698,
+   "height": 416,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/94bc3a42070b-640.webp"
+    }
+   ],
+   "alt": "C2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C3.jpeg": {
+   "width": 700,
+   "height": 526,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/8e9f8053b502-640.webp"
+    }
+   ],
+   "alt": "C3"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C4.jpeg": {
+   "width": 700,
+   "height": 526,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/40dea3acfd57-640.webp"
+    }
+   ],
+   "alt": "C4"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C5.jpeg": {
+   "width": 697,
+   "height": 392,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c432fee40f19-640.webp"
+    }
+   ],
+   "alt": "C5"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C6.jpeg": {
+   "width": 975,
+   "height": 661,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/eaaa9827e49b-640.webp"
+    },
+    {
+     "w": 975,
+     "src": "/media/c/eaaa9827e49b-975.webp"
+    }
+   ],
+   "alt": "C6"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C7.jpeg": {
+   "width": 847,
+   "height": 609,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/614f2643f343-640.webp"
+    },
+    {
+     "w": 847,
+     "src": "/media/c/614f2643f343-847.webp"
+    }
+   ],
+   "alt": "C7"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C8.jpeg": {
+   "width": 496,
+   "height": 591,
+   "webp": [
+    {
+     "w": 496,
+     "src": "/media/c/8bf83588eb9d-496.webp"
+    }
+   ],
+   "alt": "C8"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/C9.jpeg": {
+   "width": 598,
+   "height": 370,
+   "webp": [
+    {
+     "w": 598,
+     "src": "/media/c/0d9d83e7b7b4-598.webp"
+    }
+   ],
+   "alt": "C9"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-7.jpg": {
+   "width": 512,
+   "height": 345,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/8bd9003a81d0-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed.png": {
+   "width": 512,
+   "height": 262,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/9852c8a5f0cd-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-8.jpg": {
+   "width": 512,
+   "height": 276,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/c487dbba98a0-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-9.jpg": {
+   "width": 512,
+   "height": 323,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/a3cba3b68fe8-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-10.jpg": {
+   "width": 512,
+   "height": 337,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/a88ac46dad92-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-11.jpg": {
+   "width": 512,
+   "height": 361,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/e06e43777ebe-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-12.jpg": {
+   "width": 512,
+   "height": 368,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/9a73289796ca-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-1.png": {
+   "width": 512,
+   "height": 269,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/b17c6c003427-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-13.jpg": {
+   "width": 512,
+   "height": 229,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/b6c5be3bf317-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-14.jpg": {
+   "width": 512,
+   "height": 254,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/10a3341673c9-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-15.jpg": {
+   "width": 512,
+   "height": 275,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/c92a902c9937-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-16.jpg": {
+   "width": 512,
+   "height": 288,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/9052032dd5dc-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-17.jpg": {
+   "width": 512,
+   "height": 384,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/b40cf1e3440e-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-18.jpg": {
+   "width": 512,
+   "height": 368,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/347f4a88b651-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-19.jpg": {
+   "width": 512,
+   "height": 337,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/8c786bd9614b-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P1.jpeg": {
+   "width": 558,
+   "height": 236,
+   "webp": [
+    {
+     "w": 558,
+     "src": "/media/c/7892d5895754-558.webp"
+    }
+   ],
+   "alt": "P1"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P2.jpeg": {
+   "width": 715,
+   "height": 294,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c4dc31e9f15b-640.webp"
+    }
+   ],
+   "alt": "P2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P3.jpeg": {
+   "width": 994,
+   "height": 288,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/739afcf9da23-640.webp"
+    },
+    {
+     "w": 994,
+     "src": "/media/c/739afcf9da23-994.webp"
+    }
+   ],
+   "alt": "P3"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P4.jpeg": {
+   "width": 833,
+   "height": 333,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a87a9ad10015-640.webp"
+    },
+    {
+     "w": 833,
+     "src": "/media/c/a87a9ad10015-833.webp"
+    }
+   ],
+   "alt": "P4"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P5.jpeg": {
+   "width": 481,
+   "height": 305,
+   "webp": [
+    {
+     "w": 481,
+     "src": "/media/c/cde96ea53c7b-481.webp"
+    }
+   ],
+   "alt": "P5"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P6.jpeg": {
+   "width": 753,
+   "height": 240,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c21315812ec7-640.webp"
+    }
+   ],
+   "alt": "P6"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P7.jpeg": {
+   "width": 385,
+   "height": 364,
+   "webp": [
+    {
+     "w": 385,
+     "src": "/media/c/6e0a9a06a64c-385.webp"
+    }
+   ],
+   "alt": "P7"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P8.jpeg": {
+   "width": 450,
+   "height": 248,
+   "webp": [
+    {
+     "w": 450,
+     "src": "/media/c/2f10e73e510d-450.webp"
+    }
+   ],
+   "alt": "P8"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P9.jpeg": {
+   "width": 783,
+   "height": 296,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5334b20465db-640.webp"
+    },
+    {
+     "w": 783,
+     "src": "/media/c/5334b20465db-783.webp"
+    }
+   ],
+   "alt": "P9"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/P10.jpeg": {
+   "width": 744,
+   "height": 378,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c5ba923fe152-640.webp"
+    }
+   ],
+   "alt": "P10"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/20220516-155050327008-S-T.jpg": {
+   "width": 163,
+   "height": 230,
+   "webp": [
+    {
+     "w": 163,
+     "src": "/media/c/1143b60e287b-163.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-10-at-22.48.45.jpeg": {
+   "width": 150,
+   "height": 150,
+   "webp": [
+    {
+     "w": 150,
+     "src": "/media/c/8b8301483f70-150.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/E-Spark-2023.png": {
+   "width": 881,
+   "height": 623,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f2ef748c7a72-640.webp"
+    },
+    {
+     "w": 881,
+     "src": "/media/c/f2ef748c7a72-881.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/Techsphere-poster.png": {
+   "width": 1125,
+   "height": 754,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/29cb2267e7e6-640.webp"
+    },
+    {
+     "w": 1125,
+     "src": "/media/c/29cb2267e7e6-1125.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.37.39.jpeg": {
+   "width": 222,
+   "height": 250,
+   "webp": [
+    {
+     "w": 222,
+     "src": "/media/c/94731debf135-222.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.0-Chalk-Talk.png": {
+   "width": 731,
+   "height": 548,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/65eca3cce865-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.1-Visualization-Power-System-1-Tidal-Energy.png": {
+   "width": 837,
+   "height": 414,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9db5cce89c1f-640.webp"
+    },
+    {
+     "w": 837,
+     "src": "/media/c/9db5cce89c1f-837.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.2-Knowledge-Sharing.png": {
+   "width": 760,
+   "height": 479,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c7e43ab0a767-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.3-Teaching-through-Animation.png": {
+   "width": 660,
+   "height": 500,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/5a4a3beef90b-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.4-Teaching-with-the-Physical-Model.png": {
+   "width": 557,
+   "height": 411,
+   "webp": [
+    {
+     "w": 557,
+     "src": "/media/c/bb86d70043bd-557.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.5-Sample-Group-Study-Photograph.png": {
+   "width": 866,
+   "height": 541,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/c92a2bd2973c-640.webp"
+    },
+    {
+     "w": 866,
+     "src": "/media/c/c92a2bd2973c-866.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.6-Virtual-Lab-by-IIT-Kharagpur.png": {
+   "width": 974,
+   "height": 502,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4e5309b40f79-640.webp"
+    },
+    {
+     "w": 974,
+     "src": "/media/c/4e5309b40f79-974.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.7-NPTEL-Video-Lecture.png": {
+   "width": 837,
+   "height": 550,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e60e9118c8d1-640.webp"
+    },
+    {
+     "w": 837,
+     "src": "/media/c/e60e9118c8d1-837.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.8-Teaching-with-the-Physical-Model.png": {
+   "width": 867,
+   "height": 494,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/45312cceadea-640.webp"
+    },
+    {
+     "w": 867,
+     "src": "/media/c/45312cceadea-867.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.9-Laboratory-Experiment.png": {
+   "width": 952,
+   "height": 512,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/27dc0eeacbe7-640.webp"
+    },
+    {
+     "w": 952,
+     "src": "/media/c/27dc0eeacbe7-952.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.5.10-Teaching-through-Social-Media.png": {
+   "width": 778,
+   "height": 480,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/108f516d1e5b-640.webp"
+    },
+    {
+     "w": 778,
+     "src": "/media/c/108f516d1e5b-778.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/mrem-eee-blog.png": {
+   "width": 1131,
+   "height": 643,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a7b43d2ec9a1-640.webp"
+    },
+    {
+     "w": 1131,
+     "src": "/media/c/a7b43d2ec9a1-1131.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/5.jpg": {
+   "width": 916,
+   "height": 515,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a2dace716b70-640.webp"
+    },
+    {
+     "w": 916,
+     "src": "/media/c/a2dace716b70-916.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/8.jpg": {
+   "width": 320,
+   "height": 240,
+   "webp": [
+    {
+     "w": 320,
+     "src": "/media/c/2a26bb60e151-320.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/6.jpg": {
+   "width": 320,
+   "height": 240,
+   "webp": [
+    {
+     "w": 320,
+     "src": "/media/c/45f1748cb23b-320.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/3.jpg": {
+   "width": 775,
+   "height": 436,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7b9ab38a0b07-640.webp"
+    },
+    {
+     "w": 775,
+     "src": "/media/c/7b9ab38a0b07-775.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/0.jpg": {
+   "width": 1016,
+   "height": 571,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/11436a21bf91-640.webp"
+    },
+    {
+     "w": 1016,
+     "src": "/media/c/11436a21bf91-1016.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/1.jpg": {
+   "width": 320,
+   "height": 240,
+   "webp": [
+    {
+     "w": 320,
+     "src": "/media/c/38cb87c92409-320.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/2.jpg": {
+   "width": 863,
+   "height": 485,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/ff22c24d7473-640.webp"
+    },
+    {
+     "w": 863,
+     "src": "/media/c/ff22c24d7473-863.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/7.jpg": {
+   "width": 847,
+   "height": 476,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d16bffc2955c-640.webp"
+    },
+    {
+     "w": 847,
+     "src": "/media/c/d16bffc2955c-847.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/4.jpg": {
+   "width": 759,
+   "height": 427,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f93b03026f1c-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/fig1-working-model.png": {
+   "width": 789,
+   "height": 401,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/98edf70325f0-640.webp"
+    },
+    {
+     "w": 789,
+     "src": "/media/c/98edf70325f0-789.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Advanced-Military-Spying-and-Bomb-Disposal-Robot.png": {
+   "width": 636,
+   "height": 501,
+   "webp": [
+    {
+     "w": 636,
+     "src": "/media/c/40e5610b4549-636.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Smart-Bag-for-Women-Security.png": {
+   "width": 677,
+   "height": 328,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e3fe28d8d781-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Electric-Pole-Climbing-Robot-with-R.F-Remote-Control.png": {
+   "width": 838,
+   "height": 434,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/59779e50644d-640.webp"
+    },
+    {
+     "w": 838,
+     "src": "/media/c/59779e50644d-838.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-IOT-Baed-Power-Theft.png": {
+   "width": 692,
+   "height": 415,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/a3ab79bb6a00-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Automatic-power-extinguisher.png": {
+   "width": 616,
+   "height": 490,
+   "webp": [
+    {
+     "w": 616,
+     "src": "/media/c/d1464f4d42b6-616.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Fully-automated-solar-grass-cutter.png": {
+   "width": 629,
+   "height": 468,
+   "webp": [
+    {
+     "w": 629,
+     "src": "/media/c/a8b607c37efc-629.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Wireless-power-transfer-topology.png": {
+   "width": 622,
+   "height": 438,
+   "webp": [
+    {
+     "w": 622,
+     "src": "/media/c/05ce23dbf8d7-622.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/5.7.3.1-Attendance-system-using-face-recognition.png": {
+   "width": 679,
+   "height": 566,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/2ee82be5a3ed-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/epit-mou.png": {
+   "width": 960,
+   "height": 718,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/07482b3413e1-640.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/c/07482b3413e1-960.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-18.43.10.jpeg": {
+   "width": 551,
+   "height": 514,
+   "webp": [
+    {
+     "w": 551,
+     "src": "/media/c/e2b5e947d70a-551.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-1.jpg": {
+   "width": 512,
+   "height": 319,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/0a559952e719-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-2.jpg": {
+   "width": 512,
+   "height": 262,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/deb646756589-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-3.jpg": {
+   "width": 512,
+   "height": 291,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/b4fa1d92b105-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-4.jpg": {
+   "width": 512,
+   "height": 324,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/8311e04b56db-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-5.jpg": {
+   "width": 512,
+   "height": 281,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/c7ea01630c5a-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-6.jpg": {
+   "width": 512,
+   "height": 197,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/dad8a6aa23e1-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/SUMATHI-SURWASE.png": {
+   "width": 172,
+   "height": 139,
+   "webp": [
+    {
+     "w": 172,
+     "src": "/media/c/70be33afba4e-172.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-20.jpg": {
+   "width": 512,
+   "height": 499,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/9875813e4c2b-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-23.jpg": {
+   "width": 512,
+   "height": 496,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/afb4d4cefe19-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-21.jpg": {
+   "width": 512,
+   "height": 277,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/10bffee9cb31-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-24.jpg": {
+   "width": 512,
+   "height": 205,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/e3224b33d907-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-25.jpg": {
+   "width": 512,
+   "height": 328,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/9c9c4c4e2a1f-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-26.jpg": {
+   "width": 512,
+   "height": 210,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/ea5f37d4284c-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-27.jpg": {
+   "width": 512,
+   "height": 305,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/4669ae26c54c-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-28.jpg": {
+   "width": 512,
+   "height": 287,
+   "webp": [
+    {
+     "w": 512,
+     "src": "/media/c/ddecd8b25420-512.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/unnamed-29.jpg": {
+   "width": 442,
+   "height": 309,
+   "webp": [
+    {
+     "w": 442,
+     "src": "/media/c/95892f449b9e-442.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-13.36.38.jpeg": {
+   "width": 1038,
+   "height": 1280,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/29b7fe3f4278-640.webp"
+    },
+    {
+     "w": 1038,
+     "src": "/media/c/29b7fe3f4278-1038.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-06-at-16.40.29.jpeg": {
+   "width": 661,
+   "height": 797,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/aeb44b6f601c-640.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M1.jpeg": {
+   "width": 940,
+   "height": 497,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/0a357deaa83b-640.webp"
+    },
+    {
+     "w": 940,
+     "src": "/media/c/0a357deaa83b-940.webp"
+    }
+   ],
+   "alt": "M1"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M2.jpeg": {
+   "width": 913,
+   "height": 482,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/b5451b8e8279-640.webp"
+    },
+    {
+     "w": 913,
+     "src": "/media/c/b5451b8e8279-913.webp"
+    }
+   ],
+   "alt": "M2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M3.jpeg": {
+   "width": 902,
+   "height": 374,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9d6f5954f55f-640.webp"
+    },
+    {
+     "w": 902,
+     "src": "/media/c/9d6f5954f55f-902.webp"
+    }
+   ],
+   "alt": "M4"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-24-at-13.12.26.jpeg": {
+   "width": 953,
+   "height": 270,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/cbbeadd5f911-640.webp"
+    },
+    {
+     "w": 953,
+     "src": "/media/c/cbbeadd5f911-953.webp"
+    }
+   ],
+   "alt": "M4"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M5.jpeg": {
+   "width": 952,
+   "height": 968,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/04a91151fea0-640.webp"
+    },
+    {
+     "w": 952,
+     "src": "/media/c/04a91151fea0-952.webp"
+    }
+   ],
+   "alt": "M6"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M6.jpeg": {
+   "width": 921,
+   "height": 623,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/4df20a2fcf77-640.webp"
+    },
+    {
+     "w": 921,
+     "src": "/media/c/4df20a2fcf77-921.webp"
+    }
+   ],
+   "alt": "M6"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M7.jpeg": {
+   "width": 703,
+   "height": 340,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/e52b4818a1e8-640.webp"
+    }
+   ],
+   "alt": "M7"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/M8.jpeg": {
+   "width": 710,
+   "height": 545,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9ea7c330417e-640.webp"
+    }
+   ],
+   "alt": "M8"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.38.59_a744cd91.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/205908818bde-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/205908818bde-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.00_9809456f.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/fc8d377b3f3a-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/fc8d377b3f3a-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_6c5e83c5.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/3639e673e2d0-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/3639e673e2d0-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.01_af3a2137.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/516f12d0e64f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/516f12d0e64f-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_5192a107.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/afc163778f86-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/afc163778f86-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.02_d06d01a7.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/bc2b14afc409-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/bc2b14afc409-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.03_af14124e.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/9fce87c079e4-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/9fce87c079e4-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.04_da58bb39.jpg": {
+   "width": 1271,
+   "height": 572,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/f40ffae6f08d-640.webp"
+    },
+    {
+     "w": 1271,
+     "src": "/media/c/f40ffae6f08d-1271.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_8e8f679b.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/07452b30252f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/07452b30252f-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-30-at-15.39.06_28b1672b.jpg": {
+   "width": 1280,
+   "height": 576,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/737fe7c3ee0d-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/737fe7c3ee0d-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/Governing-Body_page-0001.jpg": {
+   "width": 1600,
+   "height": 2264,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/83edbc87f044-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/83edbc87f044-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/83edbc87f044-1600.webp"
+    }
+   ],
+   "alt": "GOB"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/csi-logo.png": {
+   "width": 250,
+   "height": 250,
+   "webp": [
+    {
+     "w": 250,
+     "src": "/media/c/2803b64ab772-250.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/HMA-Logo.jpeg": {
+   "width": 180,
+   "height": 180,
+   "webp": [
+    {
+     "w": 180,
+     "src": "/media/c/9c49b852f7ab-180.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/ICI-Life-member_page-0001.jpg": {
+   "width": 1600,
+   "height": 2264,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/70a1b893c445-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/70a1b893c445-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/70a1b893c445-1600.webp"
+    }
+   ],
+   "alt": "ICI"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/ieee-logo.jpg": {
+   "width": 1280,
+   "height": 720,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/216b5f5e3ef2-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/216b5f5e3ef2-1280.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/IETE-LOGO.png": {
+   "width": 500,
+   "height": 500,
+   "webp": [
+    {
+     "w": 500,
+     "src": "/media/c/2f6746c3c7e0-500.webp"
+    }
+   ],
+   "alt": "IETE"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/Iste.png": {
+   "width": 540,
+   "height": 540,
+   "webp": [
+    {
+     "w": 540,
+     "src": "/media/c/b907b56bf13d-540.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/nptel-mite.jpg": {
+   "width": 300,
+   "height": 150,
+   "webp": [
+    {
+     "w": 300,
+     "src": "/media/c/01f4c3f6b972-300.webp"
+    }
+   ],
+   "alt": ""
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-23-at-18.09.18.jpeg": {
+   "width": 1600,
+   "height": 1145,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/bbb57cb6c340-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/bbb57cb6c340-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/bbb57cb6c340-1600.webp"
+    }
+   ],
+   "alt": "NPTEL"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-23-at-18.09.19-1.jpeg": {
+   "width": 1600,
+   "height": 1103,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/0454ba454e6d-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/0454ba454e6d-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/0454ba454e6d-1600.webp"
+    }
+   ],
+   "alt": "NPTEL 1"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-23-at-18.09.19.jpeg": {
+   "width": 1279,
+   "height": 916,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/d110527e8ce9-640.webp"
+    },
+    {
+     "w": 1279,
+     "src": "/media/c/d110527e8ce9-1279.webp"
+    }
+   ],
+   "alt": "NPTEL 2"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-23-at-18.09.20.jpeg": {
+   "width": 1600,
+   "height": 1145,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/61e95140d23f-640.webp"
+    },
+    {
+     "w": 1280,
+     "src": "/media/c/61e95140d23f-1280.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/c/61e95140d23f-1600.webp"
+    }
+   ],
+   "alt": "NPTEL 3"
+  },
+  "https://mrem.ac.in/wp-content/uploads/2024/01/Task-logo.jpg": {
+   "width": 1000,
+   "height": 663,
+   "webp": [
+    {
+     "w": 640,
+     "src": "/media/c/7aab79b18442-640.webp"
+    },
+    {
+     "w": 1000,
+     "src": "/media/c/7aab79b18442-1000.webp"
+    }
+   ],
+   "alt": ""
+  }
+ },
+ "films": {
+  "launch": {
+   "src": "/media/film/launch-720.mp4",
+   "mobile": "/media/film/launch-480.mp4",
+   "poster": {
+    "width": 720,
+    "height": 1280,
+    "webp": [
+     {
+      "w": 480,
+      "src": "/media/film/launch-poster-480.webp"
+     },
+     {
+      "w": 720,
+      "src": "/media/film/launch-poster-720.webp"
+     }
+    ],
+    "avif": [
+     {
+      "w": 480,
+      "src": "/media/film/launch-poster-480.avif"
+     },
+     {
+      "w": 720,
+      "src": "/media/film/launch-poster-720.avif"
+     }
+    ],
+    "alt": "The national flag unfurls in front of MREM's main block as the sun breaks behind the tower.",
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBgCdASoYACsAPu1qrU+ppiQiKqoBMB2JQBllhyoqyEFBNBiS9+sIxTLgol/tU5lHeN27Ig1YSMIAAPcJzI5WPgPRLmcloYcAyAmNTX7ckckYjmQi6aVn5dQr2dXCUJ8gNj2WH79clmIS8env0DlBE6TkVXfrjPfQ+XcCkEakejq+lFTDSYliQTJ+9vlPgGojoYAA"
+   },
+   "width": 720,
+   "height": 1280,
+   "duration": 8
+  }
+ },
+ "generatedAt": "2026-12-06T11:55:54.212Z"
+}

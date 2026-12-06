@@ -1,0 +1,459 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "lenis/dist/lenis.css";
+@import "../styles/chrome.css";
+
+@custom-variant hover (&:hover);
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  html {
+    background: var(--color-void);
+    color: var(--color-bone);
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 16px);
+  }
+  body {
+    /* no background here: the html background is the canvas, so the fixed sky layer (z -1) shows */
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-weight: 400;
+    font-stretch: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-kerning: normal;
+    overflow-x: clip;
+  }
+  @media (max-width: 400px) {
+    body {
+      font-size: 1rem;
+    }
+  }
+  ::selection {
+    background: var(--color-sun-gold);
+    color: #000;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ray-saffron);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  .on-light :focus-visible {
+    outline-color: #000;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    font-weight: 600;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  img,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+  button {
+    cursor: pointer;
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+/* ------------------------------------------------------------------ type roles */
+@utility type-wordmark {
+  font-size: var(--text-wordmark);
+  line-height: var(--text-wordmark--line-height);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-stretch: calc(var(--wdth) * 1%);
+}
+@utility type-display {
+  font-size: var(--text-display);
+  line-height: var(--text-display--line-height);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  font-stretch: 88%;
+}
+@utility type-h2 {
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  font-stretch: 92%;
+}
+@utility type-h3 {
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+@utility type-lead {
+  font-size: var(--text-lead);
+  line-height: var(--text-lead--line-height);
+  font-weight: 400;
+}
+@utility type-small {
+  font-size: var(--text-small);
+  line-height: var(--text-small--line-height);
+  font-weight: 500;
+}
+@utility type-caption {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption--line-height);
+  font-weight: 500;
+}
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+@utility container-site {
+  width: 100%;
+  max-width: calc(var(--container-content) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ------------------------------------------------------------------ light */
+/* The edge of an element that faces the sun catches a 1 px line of rim light (DESIGN.md §4.3). */
+@utility rim-top {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 1px;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, var(--rim) 55%, transparent) var(--sun-x),
+      transparent
+    );
+    opacity: calc(0.35 + var(--light-i) * 0.65);
+  }
+}
+@utility rim-left {
+  box-shadow:
+    inset 2px 0 0 var(--rim),
+    -14px 0 36px -20px var(--rim);
+}
+
+/* A link that answers hover with a sweep of light along its underline, not a colour fade. */
+@utility link-light {
+  background-image: linear-gradient(90deg, var(--color-pale-gold), var(--color-pale-gold));
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size var(--dur-base) var(--ease-rise), color var(--dur-quick) linear;
+  &:hover {
+    background-size: 100% 1px;
+    color: var(--color-bone);
+  }
+}
+
+/* ------------------------------------------------------------------ the sky (fixed light layer) */
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  contain: strict;
+  view-transition-name: sky;
+}
+.sky::before {
+  /* daylight spilling down from a sun above the top edge */
+  content: "";
+  position: absolute;
+  left: calc(var(--sun-x) - 70vmax);
+  top: calc(var(--sun-y) - 70vmax);
+  width: 140vmax;
+  height: 140vmax;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in oklab, var(--light) calc(var(--light-i) * 34%), transparent),
+    color-mix(in oklab, var(--light) calc(var(--light-i) * 10%), transparent) 45%,
+    transparent 72%
+  );
+}
+.sky::after {
+  /* the faint ambient wash at the bottom edge (night indigo, dawn, evening saffron) */
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 60vh;
+  background: radial-gradient(
+    120% 100% at 50% 120%,
+    color-mix(in oklab, var(--ambient) calc(var(--ambient-i) * 60%), transparent),
+    transparent 70%
+  );
+}
+
+/* ------------------------------------------------------------------ prose: harvested page content */
+.prose {
+  max-width: var(--container-measure);
+  color: var(--color-bone-dim);
+}
+.prose > * + * {
+  margin-top: 1.1em;
+}
+.prose > :first-child {
+  margin-top: 0;
+}
+.prose p,
+.prose li {
+  color: var(--color-bone-dim);
+}
+.prose strong,
+.prose b {
+  color: var(--color-bone);
+  font-weight: 600;
+}
+.prose h2 {
+  color: var(--color-bone);
+  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  font-stretch: 94%;
+  margin-top: 2.2em;
+}
+.prose h3 {
+  color: var(--color-bone);
+  font-size: var(--text-lead);
+  line-height: 1.3;
+  margin-top: 1.8em;
+}
+.prose h4 {
+  color: var(--color-bone);
+  font-size: var(--text-body);
+  margin-top: 1.6em;
+}
+.prose h2 + *,
+.prose h3 + *,
+.prose h4 + * {
+  margin-top: 0.6em;
+}
+.prose :where(p, td, th, blockquote, h2, h3, h4) a,
+.prose :where(ul, ol):not(.not-prose) > li a {
+  color: var(--color-indigo-light);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in oklab, var(--color-indigo-light) 45%, transparent);
+  transition: color var(--dur-quick) linear, text-decoration-color var(--dur-quick) linear;
+}
+.prose :where(p, td, th, blockquote, h2, h3, h4) a:hover,
+.prose :where(ul, ol):not(.not-prose) > li a:hover {
+  color: var(--color-pale-gold);
+  text-decoration-color: var(--color-pale-gold);
+}
+.prose :where(ul, ol):not(.not-prose) {
+  padding-left: 1.4em;
+}
+.prose ul:not(.not-prose) > li {
+  position: relative;
+  list-style: none;
+}
+.prose ul:not(.not-prose) > li::before {
+  content: "";
+  position: absolute;
+  left: -1.15em;
+  top: 0.8em;
+  width: 0.55em;
+  height: 1px;
+  background: var(--rim);
+}
+.prose ol:not(.not-prose) {
+  list-style: decimal;
+}
+.prose ol > li::marker {
+  color: var(--color-bone-faint);
+  font-variant-numeric: tabular-nums;
+}
+.prose :where(ul, ol):not(.not-prose) > li + li {
+  margin-top: 0.45em;
+}
+.prose blockquote {
+  border-left: 2px solid var(--rim);
+  padding-left: 1.2em;
+  color: var(--color-bone);
+  font-size: var(--text-lead);
+}
+
+/* tables: full measure-breaking width, hairlines, horizontal scroll when needed */
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin-inline: calc(var(--gutter) * -1);
+  padding-inline: var(--gutter);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+@media (min-width: 768px) {
+  .table-wrap {
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+}
+.table-wrap table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  font-size: var(--text-small);
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.table-wrap th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--color-bone-faint);
+  font-size: var(--text-caption);
+  padding: 10px 14px 10px 0;
+  border-bottom: 1px solid var(--color-line-strong);
+  vertical-align: bottom;
+}
+.table-wrap td {
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-bone-dim);
+  vertical-align: top;
+}
+.table-wrap tr:hover td {
+  color: var(--color-bone);
+}
+.table-wrap td:first-child {
+  color: var(--color-bone);
+}
+
+/* documents: a row of light, lit from the left on hover */
+.doc-row {
+  position: relative;
+  color: var(--color-bone);
+  transition: background-color var(--dur-quick) linear;
+}
+.doc-row::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: var(--rim);
+  box-shadow: 0 0 12px var(--rim);
+  transform: scaleY(0);
+  transition: transform var(--dur-base) var(--ease-rise);
+}
+.doc-row:hover::before,
+.doc-row:focus-visible::before {
+  transform: scaleY(1);
+}
+.doc-row:hover {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--rim) 7%, transparent), transparent 70%);
+}
+.embed-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(80% 90% at 85% 0%, color-mix(in oklab, var(--light) calc(var(--light-i) * 40%), transparent), transparent 70%),
+    linear-gradient(0deg, rgb(0 0 0 / 0.6), transparent 60%);
+  transition: opacity var(--dur-base) linear;
+}
+.embed-facade:hover .embed-glow {
+  opacity: 0.8;
+}
+.prose > .not-prose + *,
+.prose > * + .not-prose {
+  margin-top: 2rem;
+}
+
+/* ------------------------------------------------------------------ route transitions */
+::view-transition {
+  pointer-events: none;
+}
+/* Only the page itself animates; everything else (footer included) swaps at once. */
+::view-transition-old(root) {
+  display: none;
+}
+::view-transition-new(root) {
+  animation: none;
+}
+::view-transition-group(site-header),
+::view-transition-group(sky),
+::view-transition-group(action-bar) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header),
+::view-transition-old(action-bar) {
+  display: none;
+}
+::view-transition-new(site-header),
+::view-transition-new(action-bar),
+::view-transition-old(sky),
+::view-transition-new(sky) {
+  animation: none;
+}
+/* The new page is lit from the top down, as if the light passed over it; the old one steps back. */
+::view-transition-old(.page) {
+  animation: 180ms var(--ease-set) both page-out;
+}
+::view-transition-new(.page) {
+  animation: 620ms var(--ease-drift) 80ms both page-in;
+}
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(18px);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* ------------------------------------------------------------------ utilities used by many parts */
+.sr-only-focusable:not(:focus):not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

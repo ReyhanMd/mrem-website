@@ -1,0 +1,225 @@
+/*
+ * tokens.css: every design token for the MREM site, in one file (BRIEF.md §9).
+ * Colour values are sampled from the MREM seal (DESIGN.md §4.1). Motion tokens are MOTION.md §2.
+ * Tailwind v4 reads the @theme block and generates utilities from it (bg-void, text-bone, ease-rise...).
+ */
+
+@theme {
+  /* ---- colour: surfaces stay pure black; these are text and light ---- */
+  --color-void: #000000;
+  --color-bone: #f2efe8;
+  --color-bone-dim: #a8a49b;
+  --color-bone-faint: #7c7870;
+  --color-line: #1c1b19; /* hairlines on black (decorative only, never a boundary that carries meaning) */
+  --color-line-strong: #2e2c28;
+  --color-gear-indigo: #2e3092;
+  --color-night-indigo: #0b0d2e;
+  --color-indigo-light: #aeb6f5;
+  --color-ray-saffron: #ee8714;
+  --color-sun-gold: #fdd202;
+  --color-pale-gold: #ffd48a;
+  --color-seal-cream: #feedb7;
+  --color-laurel: #146e36;
+  --color-laurel-text: #6cc48a;
+
+  /* ---- type: one family (Instrument Sans variable, wght 400-700, wdth 75-100) ---- */
+  --font-sans: var(--font-instrument), "Instrument Sans", ui-sans-serif, sans-serif;
+
+  --text-caption: 0.8125rem; /* 13 */
+  --text-caption--line-height: 1.4;
+  --text-small: 0.9375rem; /* 15 */
+  --text-small--line-height: 1.45;
+  --text-body: 1.0625rem; /* 17 */
+  --text-body--line-height: 1.6;
+  --text-lead: 1.3125rem; /* 21 */
+  --text-lead--line-height: 1.5;
+  --text-h3: clamp(1.75rem, 1.35rem + 1.6vw, 2.25rem); /* 28 -> 36 */
+  --text-h3--line-height: 1.1;
+  --text-h2: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem); /* 40 -> 72 */
+  --text-h2--line-height: 1;
+  --text-display: clamp(3rem, 1.4rem + 6.4vw, 7.5rem); /* 48 -> 120 */
+  --text-display--line-height: 0.92;
+  --text-wordmark: clamp(6rem, 22vw, 22rem);
+  --text-wordmark--line-height: 0.8;
+
+  /* ---- layout ---- */
+  --spacing: 0.25rem; /* 4 px base; the 8 px scale is 2, 3, 4, 6, 8, 12, 16, 24, 36 */
+  --container-content: 82.5rem; /* 1320 */
+  --container-measure: 68ch;
+  --breakpoint-xs: 25rem; /* 400 */
+  --breakpoint-nav: 85rem; /* 1360: full primary navigation */
+
+  /* ---- motion (MOTION.md §2): three easings, four durations ---- */
+  --ease-rise: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-drift: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-set: cubic-bezier(0.64, 0, 0.78, 0);
+  --animate-none: none;
+}
+
+:root {
+  --gutter: clamp(20px, 4vw, 64px);
+  --header-h: 64px;
+  --dur-quick: 160ms;
+  --dur-base: 280ms;
+  --dur-slow: 600ms;
+  --dur-signature: 1200ms;
+  --radius-input: 2px;
+}
+
+/*
+ * The light system (MOTION.md §3). Only components/motion/light writes these. They are registered
+ * with @property so that a route change can transition the time of day smoothly in CSS.
+ */
+@property --light {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0b0d2e;
+}
+@property --ambient {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0b0d2e;
+}
+@property --rim {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #ffd48a;
+}
+@property --light-i {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --ambient-i {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --horizon-i {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --flood {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --sun-elev {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: -1;
+}
+@property --sun-x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+@property --sun-y {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 110%;
+}
+@property --wdth {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 100;
+}
+
+/* Fixed times of day for inner pages (MOTION.md §3: "Inner pages hold a fixed time of day"). */
+:root,
+:root[data-time="plain"] {
+  --light: #0b0d2e;
+  --ambient: #0b0d2e;
+  --rim: #ffd48a;
+  --light-i: 0.12;
+  --ambient-i: 0.18;
+  --horizon-i: 0;
+  --flood: 0;
+  --sun-elev: -0.4;
+  --sun-x: 78%;
+  --sun-y: -30%;
+  --wdth: 100;
+}
+:root[data-time="dawn"] {
+  --light: #ee8714;
+  --ambient: #2e3092;
+  --rim: #ffd48a;
+  --light-i: 0.55;
+  --ambient-i: 0.3;
+  --sun-elev: 0.05;
+  --sun-x: 74%;
+  --sun-y: -18%;
+}
+:root[data-time="morning"] {
+  --light: #ffd48a;
+  --ambient: #ee8714;
+  --rim: #ffd48a;
+  --light-i: 0.5;
+  --ambient-i: 0.12;
+  --sun-elev: 0.5;
+  --sun-x: 80%;
+  --sun-y: -24%;
+}
+:root[data-time="noon"] {
+  --light: #fdd202;
+  --ambient: #ee8714;
+  --rim: #fdd202;
+  --light-i: 0.55;
+  --ambient-i: 0.14;
+  --sun-elev: 1;
+  --sun-x: 60%;
+  --sun-y: -34%;
+}
+:root[data-time="afternoon"] {
+  --light: #feedb7;
+  --ambient: #ffd48a;
+  --rim: #feedb7;
+  --light-i: 0.42;
+  --ambient-i: 0.08;
+  --sun-elev: 0.6;
+  --sun-x: 30%;
+  --sun-y: -26%;
+}
+:root[data-time="evening"] {
+  --light: #ee8714;
+  --ambient: #ee8714;
+  --rim: #ee8714;
+  --light-i: 0.6;
+  --ambient-i: 0.14;
+  --sun-elev: 0.15;
+  --sun-x: 18%;
+  --sun-y: -16%;
+}
+:root[data-time="night"] {
+  --light: #2e3092;
+  --ambient: #2e3092;
+  --rim: #aeb6f5;
+  --light-i: 0.45;
+  --ambient-i: 0.35;
+  --sun-elev: -0.6;
+  --sun-x: 50%;
+  --sun-y: -40%;
+}
+
+/* Route changes between times of day cross-fade the light; the home page drives it per frame instead. */
+:root:not([data-time="scroll"]) {
+  transition:
+    --light 900ms var(--ease-drift),
+    --ambient 900ms var(--ease-drift),
+    --rim 900ms var(--ease-drift),
+    --light-i 900ms var(--ease-drift),
+    --ambient-i 900ms var(--ease-drift),
+    --sun-x 900ms var(--ease-drift),
+    --sun-y 900ms var(--ease-drift);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-quick: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+    --dur-signature: 0ms;
+    transition: none !important;
+  }
+}

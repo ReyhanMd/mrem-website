@@ -4,7 +4,7 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 
 ## Current phase
 
-**Phase 0: Recon and plan.** Status: done and tagged `p0-recon`. Awaiting the user's go-ahead at the Phase 0 checkpoint before Phase 1. The tail of the asset download (small images) may still be running or need a re-run; it resumes from disk.
+**Phase 2: Hero, vision and mission, programmes.** Phase 0 is tagged `p0-recon` and Phase 1 `p1-foundation`. The user approved Phase 1 and then said: do not stop at checkpoints, and push the UI and UX as far as it will go. Each phase is still committed and tagged on completion.
 
 ## Done
 
@@ -31,9 +31,27 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
   - Extractor fixes: images inside tables (bus routes, lab photos) are no longer dropped; re-runs keep `harvestedAt` for unchanged pages.
   - Asset download complete: 2,925 manifest entries, 1,007 images and 6 videos on disk (only five YouTube thumbnails skipped). 351 of the images are not in the WordPress media library; they are the event galleries and hold 170 of the 177 camera photographs, so the top ten in `IMAGE_AUDIT.md` §4 was re-picked from the full set.
 
+### Phase 1: foundation (tag `p1-foundation`)
+
+- Next.js 16.5 (App Router, Turbopack), React 19.3, TypeScript 5.9 strict, Tailwind 4.3. All 407 routes are static (`npm run build`): 400 content pages from one catch-all template, plus home, 404, sitemap, robots, the search index and the icons.
+- Tokens in `styles/tokens.css` (colour, type scale, motion, the registered light properties and the seven times of day); chrome styles in `styles/chrome.css` (components layer, so utilities still win).
+- Font: Instrument Sans variable (wght 400 to 700, wdth 75 to 100) self-hosted through `next/font/local` from `app/fonts/` (OFL included).
+- Media pipeline `npm run media` (`scripts/media/build.ts`): the seal cut out of its paper (favicons, apple icon, 64 to 512 px), 14 curated photos as AVIF and WebP at 480 to 1,600 px with blurred previews, 237 content images re-hosted under hashed names (no roll numbers in file names), the launch film re-encoded (H.264, no audio, all-keyframe-friendly GOP) with a poster. Output in `public/media/` (48 MB) and `public/media/manifest.json`; read by `lib/media.ts`.
+- Content loader `lib/content/loader.ts`: route table from the harvested records (merges old pages that map to one route, creates section and folder index pages, withholds the 2022 placement records), breadcrumbs, children, siblings, verbatim vision and mission, programme intake, the search index. Titles are sentence-cased conservatively (`lib/content/titles.ts`); links inside content are re-pointed to new routes (`lib/content/links.ts`).
+- Layout shell: fixed header (seal and wordmark that widens on hover, eight-section mega menu with a line of light under each trigger, exam results, log in, search, Apply), a native-dialog phone menu, a phone action bar (Call and Apply) that steps aside for the footer, and a night footer (apply and phones, the whole sitemap, every disclosure document, address and map, logins, social, the wordmark on the horizon).
+- Light system: `html[data-time]` per section (`TimeOfDay`), cross-faded on route change through the registered properties; a fixed sky layer draws the sun glow and the ambient wash; rims and rules read `--rim` and `--sun-x`.
+- Route transitions: React `<ViewTransition>` around each page; the header, sky and action bar are anchored and do not animate; the new page is revealed top-down.
+- Search palette (Ctrl or Cmd + K, or "/"): 548 pages and documents plus quick actions; its code loads only when first opened.
+- Content renderer `components/content/Blocks.tsx`: headings (old capitalised labels turned into real headings), prose, tables in a scrollable region, document lists, image galleries from the re-hosted copies (a marked placeholder where a photo is missing), and click-to-load facades for YouTube (no-cookie) and Street View.
+- Redirects: the 847-entry map is served by `next.config.ts`; the old `/placements` redirect no longer hides the new placements page, and old placement-record URLs land on `/placements/students-placed`. `npm run qa:redirects` checks that no redirect shadows a live page or lands nowhere (0 and 0).
+- Checked in the browser at 1440 × 900 and 375 × 812: header fit, mega menu, log-in list, palette, phone menu (focus returns to the trigger, scroll unlocks), tables and galleries, no sideways overflow.
+- Home page JavaScript: 162 KB gzip (budget 220 KB), down from 230 KB after the changes under Decisions.
+
 ## Next
 
-1. Phase 1 (after go-ahead): scaffold Next.js (App Router, TS strict, Tailwind v4) in this repo without disturbing `scripts/`, `content/`, `lib/content/`; tokens in `tokens.css`; Instrument Sans variable self-hosted; layout shell, header, footer, Lenis/GSAP wiring, the light system, content loaders (Zod), command palette, route transitions, media pipeline (`scripts/media`, using `@ffmpeg-installer/ffmpeg` and `sharp`).
+1. Phase 2: the hero (First Light) with the campus film, vision and mission, and the programmes explorer, each with designed phone and reduced-motion versions; screenshots at 0, 10, 25, 50, 75, 100% of each section at four viewports into `docs/screens/`; self-critique; tag `p2-hero`.
+2. Content pass (Phase 3): typos carried over from the old site (for example "Blood dotation camp", "Capacty building"), stray "> >" prefixes in admissions links, and stale 2025-26 labels; each change logged in `CONTENT_CHANGES.md`.
+3. Gallery lightbox; magnetic Apply; the sun-arc progress control on home.
 
 ## Decisions made
 
@@ -44,12 +62,20 @@ Handoff file. Another agent (Claude Code or Codex) must be able to resume from t
 - `/wp-content/uploads/*` keeps its exact paths on the new site (rewrite to object storage); no redirects for documents.
 - Placements from Dec 2022 (with roll numbers) are not shown; outside the three-year window.
 - The site never claims a NAAC grade until IQAC supplies the certificate.
+- Phase 1, for the 220 KB budget (`BRIEF.md` §7) and smoother scrolling:
+  - GSAP is not shipped to the browser. Pins are CSS `position: sticky` inside tall sections and scrubbed values come from one small rAF engine (`lib/motion/scroll.ts`), so scroll is never trapped and the browser does the pinning. Lenis runs on its own `autoRaf` loop and writes the real scroll position, so anchors, find-in-page and the back button work. GSAP stays installed in case a later section needs it; adding it costs about 45 KB gzip on that page.
+  - The phone menu is a native modal `<dialog>` and the log-in list is a disclosure; the Radix dialog and dropdown are gone from the first load. Radix Navigation Menu stays for the desktop mega menu.
+  - The command palette (cmdk) loads on first use.
+- Home page uses `data-time` from its own sections; inner pages hold their section's time of day (About dawn, Programmes morning, Admissions evening, Campus and Research afternoon, Placements noon, Students and Trust plain).
+- `robots.txt` disallows everything unless `VERCEL_ENV=production` and `SITE_LAUNCHED=true`, so previews stay out of search.
 
 ## Open questions (for the user / MREM)
 
 See `CONTENT_GAPS.md` section A (blocking) and `DESIGN.md` §9 (design decisions).
 
 ## Skills and tools
+
+Used in Phase 1: `frontend-design` (header, menus, inner page template), the Next.js docs shipped in `node_modules/next/dist/docs` (view transitions, `next/font/local`), Lenis's type definitions, the built-in browser pane (checks at desktop and phone sizes).
 
 Used in Phase 0:
 - `frontend-design` (mandatory; process followed in `DESIGN.md` §2–4).
@@ -66,6 +92,11 @@ Not available in this environment: Context7 (use the version-matched docs in `no
 
 ```powershell
 npm install
+npm run dev                 # http://localhost:3000
+npm run build               # static build of all 407 routes
+npm run typecheck
+npm run media               # media pipeline (-- --only=brand,curated,content,film, -- --force)
+npm run qa:redirects        # redirect map vs live routes
 npm run harvest:rest        # WordPress REST dump (polite, cached)
 npm run harvest:pages       # page records, nav, indexes
 npm run harvest:assets      # images + videos to assets/raw (slow: host throttles)

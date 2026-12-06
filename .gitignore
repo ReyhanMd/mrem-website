@@ -11,3 +11,4 @@ assets/raw/**/*.tmp
 /scratch/
 .cache/
 assets/raw/
+*.tsbuildinfo
