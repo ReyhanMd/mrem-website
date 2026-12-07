@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { FrameSequence } from "@/lib/motion/frames";
 import { lin, onScrollFrame, pinProgress, range } from "@/lib/motion/scroll";
 
-type Variant = { base: string; width: number; height: number };
+type Variant = { base: string; width: number; height: number; v?: string };
 
 /**
  * The scrubbed part of the hero (MOTION.md §4, 6.2). Scroll progress through the 300vh section runs
@@ -77,7 +77,7 @@ export function HeroStage({ frames, land, port }: { frames: number; land: Varian
       seq?.destroy();
       delete canvas.dataset.ready;
       const v = portrait.matches ? port : land;
-      seq = new FrameSequence({ base: v.base, frames, width: v.width, height: v.height });
+      seq = new FrameSequence({ base: v.base, frames, width: v.width, height: v.height, v: v.v });
       seq.onUpdate = paint;
       canvas.width = canvas.height = 0;
       size();

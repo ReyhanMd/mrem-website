@@ -11,8 +11,8 @@ import { FinaleDriver } from "./FinaleDriver";
  */
 export function Finale() {
   const film = heroFilm();
-  const land = film?.land.stills.find((s) => s.key === "drawing");
-  const port = film?.port.stills.find((s) => s.key === "drawing");
+  const land = film?.land.stills.find((s) => s.key === "night");
+  const port = film?.port.stills.find((s) => s.key === "night");
   const { admissions, contact, address } = siteConfig;
 
   return (
@@ -90,7 +90,7 @@ export function Finale() {
           </address>
         </div>
 
-        {land ? <p className="fn-note">The drawing is of the 3D model of the main block, not a photograph.</p> : null}
+        {land ? <p className="fn-note">The picture is of the 3D model of MREM&rsquo;s campus before dawn, not a photograph.</p> : null}
       </div>
       <FinaleDriver />
     </section>

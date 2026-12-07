@@ -33,7 +33,7 @@ export function Hero() {
               <img className="hero-poster" src={film.land.poster.webp} alt="" width={film.land.width} height={film.land.height} fetchPriority="high" decoding="async" />
             </picture>
           ) : null}
-          {film ? <HeroStage frames={film.frames} land={pick(film.land)} port={pick(film.port)} /> : null}
+          {film ? <HeroStage frames={film.frames} land={pick(film.land, film.version)} port={pick(film.port, film.version)} /> : null}
         </div>
         <div className="hero-shade" aria-hidden="true" />
 
@@ -60,12 +60,12 @@ export function Hero() {
           </span>
         </p>
 
-        <p className="hero-note container-site">A model of MREM&rsquo;s main block, built from the college&rsquo;s own photographs.</p>
+        <p className="hero-note container-site">A 3D model of MREM&rsquo;s campus, built from the college&rsquo;s own photographs and drone film. Not a photograph.</p>
       </div>
 
       {stills.length === 3 ? (
         <div className="hero-stills container-site">
-          <p className="hero-stills-note">A model of MREM&rsquo;s main block, built from the college&rsquo;s own photographs, from night to morning.</p>
+          <p className="hero-stills-note">A 3D model of MREM&rsquo;s campus, built from the college&rsquo;s own photographs and drone film, from before dawn to morning.</p>
           {stills.slice(0, 2).map((s) => (
             <figure key={s.key}>
               <picture>
@@ -82,4 +82,4 @@ export function Hero() {
   );
 }
 
-const pick = (v: { base: string; width: number; height: number }) => ({ base: v.base, width: v.width, height: v.height });
+const pick = (v: { base: string; width: number; height: number }, version?: string) => ({ base: v.base, width: v.width, height: v.height, v: version });

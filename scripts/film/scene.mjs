@@ -5,10 +5,13 @@
  * IMAGE_AUDIT.md): five storeys, three white floors under two terracotta floors, the cream central tower
  * with the MREM lettering and the arched glass window, the red porch fascia, palms along the front, the
  * yellow-and-black kerbs and steps, and the aircraft on the right lawn. The rest of the campus follows
- * MREM's own drone film of Independence Day 2025: the long wing that runs forward from the left end of
- * the block to a cream end block, the fountain in front of the porch, the parade ground below the steps,
- * the painted courts, the hedges, the red track and the long shed along the front, and the paddy fields
- * and trees around. The concrete frame going up to the right is left out until MREM says what it is.
+ * MREM's own drone films (Independence Day 2025, and the NCC unit's film by the Capture Crew): the long
+ * wing that runs forward from the left end of the block the whole depth of the compound to a cream end
+ * block, the fountain in front of the porch, the parade ground below the steps, the painted courts, the
+ * hedges, the red-roofed shed and the long two-wheeler parking shed along the front, the main gate in
+ * its cream wall past the far end of the long wing, the bare ground to the right with its lime-marked
+ * track and the college's yellow buses parked along it, the single-storey building by the block's right
+ * end, and the paddy fields and trees around.
  * Dimensions are estimated (storey 3.2 m, bay about 3.3 m); it is a model, shown as one, never
  * presented as a photograph.
  *
@@ -95,8 +98,6 @@ const C = {
   courtTeal: "#7ec4c0",
   courtClay: "#b25f3c",
   courtDark: "#6f726d",
-  track: "#c24a58",
-  shedRoof: "#7f95a6",
   water: "#4fb3d6",
   earth: "#9a6a44",
   dirt: "#8c7a62",
@@ -280,37 +281,6 @@ const leafTex = (base, seed) =>
     { repeat: [5, 3] },
   );
 
-/** Bare earth: dusty, with tyre tracks and darker damp patches. */
-const earthTex = () =>
-  canvasTex(
-    512,
-    512,
-    (g, w, h) => {
-      g.fillStyle = "#8b7257";
-      g.fillRect(0, 0, w, h);
-      const r = mulberry32(77);
-      for (let i = 0; i < 40; i++) {
-        g.fillStyle = `rgba(${90 + r() * 40},${70 + r() * 30},${50 + r() * 20},0.12)`;
-        g.beginPath();
-        g.ellipse(r() * w, r() * h, 20 + r() * 80, 10 + r() * 40, r() * 3, 0, Math.PI * 2);
-        g.fill();
-      }
-      g.strokeStyle = "rgba(70,56,42,0.18)";
-      g.lineWidth = 3;
-      for (let i = 0; i < 6; i++) {
-        g.beginPath();
-        g.moveTo(r() * w, 0);
-        g.bezierCurveTo(r() * w, h * 0.3, r() * w, h * 0.7, r() * w, h);
-        g.stroke();
-      }
-      for (let i = 0; i < 8000; i++) {
-        g.fillStyle = r() < 0.5 ? "rgba(0,0,0,0.06)" : "rgba(255,240,220,0.05)";
-        g.fillRect(r() * w, r() * h, 1.5, 1.5);
-      }
-    },
-    { repeat: [2, 3] },
-  );
-
 /** A court: its paint, a white boundary and the markings of the game, drawn to its proportions. */
 const courtTex = (base, kind, wM, dM) =>
   canvasTex(
@@ -414,6 +384,162 @@ const concreteTex = (wM, dM) =>
     {},
   );
 
+/**
+ * The bare ground to the right of the block, drawn whole at about 9 px a metre: dusty red-brown earth,
+ * damp and worn patches, the buses' tyre tracks, grass creeping in at the edges, and the athletics
+ * track and football pitch marked out in lime, as MREM's drone film shows them. `t` is the track's
+ * centre, the radius of its inner line and the half-length of its straights, in metres from the corner.
+ */
+const busGroundTex = (wM, dM, t) =>
+  canvasTex(
+    1024,
+    Math.round((1024 * dM) / wM),
+    (g, w, h) => {
+      const m = w / wM;
+      const r = mulberry32(88);
+      g.fillStyle = "#a47a5a";
+      g.fillRect(0, 0, w, h);
+      for (let i = 0; i < 60; i++) {
+        const dry = r() < 0.55;
+        g.fillStyle = dry ? `rgba(${196 + r() * 30},${160 + r() * 26},${124 + r() * 20},${0.1 + r() * 0.12})` : `rgba(${92 + r() * 30},${64 + r() * 20},${44 + r() * 16},${0.08 + r() * 0.1})`;
+        g.beginPath();
+        g.ellipse(r() * w, r() * h, (4 + r() * 16) * m, (3 + r() * 10) * m, r() * 3, 0, Math.PI * 2);
+        g.fill();
+      }
+      // grass creeping in from the edges and in tufts where nobody walks
+      for (let i = 0; i < 5200; i++) {
+        const x = r() * w, y = r() * h;
+        const edge = Math.min(x, y, w - x, h - y) / m;
+        if (r() > Math.exp(-edge / 3.5) && r() > 0.035) continue;
+        g.fillStyle = r() < 0.5 ? "rgba(88,112,52,0.5)" : "rgba(122,132,70,0.45)";
+        g.fillRect(x, y, 1 + r() * 3, 1 + r() * 3);
+      }
+      // the buses' tyre tracks, from the road along the back round to where they park
+      g.lineCap = "round";
+      for (let k = 0; k < 9; k++) {
+        const x0 = (6 + r() * 20) * m, y0 = 0;
+        const x1 = (52 + r() * 14) * m, y1 = (6 + r() * 40) * m;
+        const bend = (r() - 0.3) * 40 * m;
+        for (const off of [0, 2.1 * m]) {
+          g.strokeStyle = `rgba(78,56,40,${0.1 + r() * 0.08})`;
+          g.lineWidth = 0.5 * m;
+          g.beginPath();
+          g.moveTo(x0 + off, y0);
+          g.bezierCurveTo(x0 + off + bend, y0 + 30 * m, x1 - 20 * m, y1 + off, x1, y1 + off);
+          g.stroke();
+        }
+      }
+      for (let i = 0; i < 60000; i++) {
+        g.fillStyle = r() < 0.5 ? "rgba(0,0,0,0.07)" : "rgba(255,236,214,0.06)";
+        g.fillRect(r() * w, r() * h, 1.2, 1.2);
+      }
+      // lime markings, worn and broken in places
+      const lime = (draw) => {
+        g.strokeStyle = `rgba(236,230,214,${0.34 + r() * 0.14})`;
+        g.lineWidth = Math.max(1.4, 0.1 * m);
+        g.setLineDash([(3 + r() * 6) * m, 0.4 * m, (6 + r() * 8) * m, 0.8 * m]);
+        g.beginPath();
+        draw();
+        g.stroke();
+      };
+      const cx = t.x * m, cy = t.z * m, half = t.half * m;
+      for (let lane = 0; lane <= 4; lane++) {
+        const R = (t.r + lane * 1.22) * m;
+        lime(() => {
+          g.moveTo(cx - R, cy - half);
+          g.lineTo(cx - R, cy + half);
+          g.arc(cx, cy + half, R, Math.PI, 0, true);
+          g.lineTo(cx + R, cy - half);
+          g.arc(cx, cy - half, R, 0, Math.PI, true);
+        });
+      }
+      // the pitch inside it: touch lines, halfway line, centre circle, the boxes at each end
+      const pw = (t.r - 2) * m, pl = (t.half + t.r - 3) * m;
+      lime(() => g.rect(cx - pw, cy - pl, pw * 2, pl * 2));
+      lime(() => {
+        g.moveTo(cx - pw, cy);
+        g.lineTo(cx + pw, cy);
+      });
+      lime(() => g.arc(cx, cy, 6 * m, 0, Math.PI * 2));
+      for (const s of [-1, 1]) {
+        lime(() => g.rect(cx - 9 * m, s < 0 ? cy - pl : cy + pl - 11 * m, 18 * m, 11 * m));
+        lime(() => g.rect(cx - 4 * m, s < 0 ? cy - pl : cy + pl - 4 * m, 8 * m, 4 * m));
+      }
+      g.setLineDash([]);
+    },
+    {},
+  );
+
+/** A corrugated metal roof drawn whole along its length: ribs across it, rust and dust, optional painted bands. */
+const roofTex = (base, lenM, { band = null, every = 10 } = {}) =>
+  canvasTex(
+    2048,
+    128,
+    (g, w, h) => {
+      const m = w / lenM;
+      const r = mulberry32(lenM | 0);
+      g.fillStyle = base;
+      g.fillRect(0, 0, w, h);
+      if (band) {
+        g.fillStyle = band;
+        for (let x = every * m; x < w - m; x += every * m) g.fillRect(x - 0.35 * m, 0, 0.7 * m, h);
+      }
+      for (let x = 0; x < w; x += 0.19 * m) {
+        g.fillStyle = "rgba(0,0,0,0.16)";
+        g.fillRect(x, 0, 0.05 * m, h);
+        g.fillStyle = "rgba(255,255,255,0.12)";
+        g.fillRect(x + 0.08 * m, 0, 0.04 * m, h);
+      }
+      for (let i = 0; i < 90; i++) {
+        g.fillStyle = `rgba(${90 + r() * 50},${80 + r() * 40},${70 + r() * 30},${0.04 + r() * 0.07})`;
+        g.fillRect(r() * w, r() * h, (1 + r() * 5) * m, (0.3 + r()) * h);
+      }
+    },
+    {},
+  );
+
+/** An earth road: dust, two worn wheel tracks, shallow ruts and potholes. One tile is 60 m of road. */
+const dirtRoadTex = (widthM) =>
+  canvasTex(
+    2048,
+    Math.round((2048 * widthM) / 60),
+    (g, w, h) => {
+      const m = w / 60;
+      const r = mulberry32(64);
+      g.fillStyle = "#a88a6c";
+      g.fillRect(0, 0, w, h);
+      for (let i = 0; i < 40; i++) {
+        g.fillStyle = r() < 0.5 ? `rgba(196,168,136,${0.08 + r() * 0.1})` : `rgba(130,102,78,${0.06 + r() * 0.08})`;
+        g.beginPath();
+        g.ellipse(r() * w, r() * h, (2 + r() * 6) * m, (0.6 + r() * 1.4) * m, 0, 0, Math.PI * 2);
+        g.fill();
+      }
+      // the two wheel tracks, wandering a little
+      for (const side of [-1, 1]) {
+        g.strokeStyle = "rgba(118,90,66,0.22)";
+        g.lineWidth = 0.55 * m;
+        g.beginPath();
+        for (let x = 0; x <= w; x += 2 * m) {
+          const yy = h / 2 + side * 0.95 * m + Math.sin(x / (9 * m) + side) * 0.18 * m;
+          x === 0 ? g.moveTo(x, yy) : g.lineTo(x, yy);
+        }
+        g.stroke();
+      }
+      for (let i = 0; i < 26; i++) {
+        g.fillStyle = `rgba(${88 + r() * 24},${68 + r() * 18},${52 + r() * 12},${0.1 + r() * 0.14})`;
+        g.beginPath();
+        g.ellipse(r() * w, h / 2 + (r() - 0.5) * 2.6 * m, (0.3 + r() * 1.2) * m, (0.2 + r() * 0.45) * m, (r() - 0.5) * 0.4, 0, Math.PI * 2);
+        g.fill();
+      }
+      for (let i = 0; i < 24000; i++) {
+        const y = r() * h, edge = Math.min(y, h - y) / m;
+        g.fillStyle = edge < 0.5 && r() < 0.5 ? "rgba(96,116,58,0.45)" : r() < 0.5 ? "rgba(0,0,0,0.06)" : "rgba(255,240,220,0.06)";
+        g.fillRect(r() * w, y, 1.4, 1.4);
+      }
+    },
+    { repeat: [1, 1] },
+  );
+
 // ------------------------------------------------------------------ materials
 /**
  * Weathering for painted walls, multiplied over the paint: rain streaks down from the ledges and
@@ -500,10 +626,17 @@ export function buildCampus() {
   /** Where each half of the front block ends: seven bays to the left, where the long wing joins, twelve to the right. */
   const WING = { [-1]: 28.6, [1]: 46 };
   const WX = WING[1];
-  /** The long wing that runs forward from the left end of the front block, and the cream block at its end. */
-  const LL = { x0: -43.6, x1: -28.6, z0: -D, z1: 55 };
-  const EB = { x0: -44.6, x1: -27.6, z0: 55, z1: 64 };
+  /**
+   * The long wing that runs forward from the left end of the front block, and the cream block at its end:
+   * it reaches the front of the compound, its end beside the parking sheds and the main gate.
+   */
+  const LL = { x0: -43.6, x1: -28.6, z0: -D, z1: 118 };
+  const EB = { x0: -44.6, x1: -27.6, z0: 118, z1: 127 };
   const LOW = -0.95; // the ground below the terrace the block stands on
+  /** The bare ground to the right of the block where the buses park; its lime-marked track, from the ground's corner. */
+  const BG = { x0: 47, x1: 118, z0: -4, z1: 128, track: { x: 37, z: 74, r: 16, half: 20 } };
+  /** The main gate: its line across the road out of the campus, west of the long wing's far end. */
+  const GATE = { x: -52, z0: 142, z1: 147.5 };
 
   // ---- the front block: three white floors, two terracotta floors, a terracotta parapet with a white coping ----
   for (const s of [-1, 1]) {
@@ -564,17 +697,17 @@ export function buildCampus() {
   for (const s of [-1, 1])
     for (let b = 0; b < (s < 0 ? 7 : 12); b++)
       for (let f = 0; f < FLOORS; f++) win(s * bayX(b), 0, "front", f, b === 2 && f >= 3 ? 3.1 : 1.5); // wide windows over the arched frames
-  for (let b = 0; b < 16; b++) {
+  for (let b = 0; b < Math.floor((LL.z1 - 1.2) / bayW); b++) {
     const z = 1.2 + bayW * (b + 0.5);
     for (let f = 0; f < FLOORS; f++) if (!(f < 3 && z > 17.5 && z < 28.5)) win(LL.x1, z, "side", f);
   }
-  for (let b = 0; b < 20; b++) for (let f = 0; f < FLOORS; f++) win(LL.x0, LL.z0 + 1.2 + bayW * (b + 0.5), "west", f);
+  for (let b = 0; b < Math.floor((LL.z1 - LL.z0 - 1.2) / bayW); b++) for (let f = 0; f < FLOORS; f++) win(LL.x0, LL.z0 + 1.2 + bayW * (b + 0.5), "west", f);
   for (const x of [-40.6, -36.1, -31.6]) for (let f = 0; f < FLOORS; f++) win(x, EB.z1, "front", f);
   // the back of the front block and the long wing's back end, seen as the film opens from behind
   for (let b = 0; b < 12; b++) for (let f = 0; f < FLOORS; f++) win(bayX(b), -D, "back", f);
   for (let b = 0; b < 7; b++) for (let f = 0; f < FLOORS; f++) win(-bayX(b), -D, "back", f);
   for (const x of [-40.6, -36.1, -31.6]) for (let f = 0; f < FLOORS; f++) win(x, -D, "back", f);
-  for (const z of [57.6, 61.4])
+  for (const z of [EB.z0 + 2.6, EB.z0 + 6.4])
     for (let f = 0; f < FLOORS; f++) {
       win(EB.x1, z, "side", f);
       win(EB.x0, z, "west", f);
@@ -820,9 +953,147 @@ export function buildCampus() {
       m.position.y = LOW - 0.02;
       scene.add(m);
     }
-    area(47, 2, 88, 52, std("#ffffff", { map: earthTex(), roughness: 1 }), LOW - 0.02); // bare earth where the new block is going up
+    // the bare ground to the right: the athletics track and pitch in lime, and where the buses park
+    area(BG.x0, BG.z0, BG.x1, BG.z1, std("#ffffff", { map: busGroundTex(BG.x1 - BG.x0, BG.z1 - BG.z0, BG.track), roughness: 1 }), LOW - 0.02);
     area(40, 9.6, 47, 186, std(C.dirt, { roughness: 1 }), LOW - 0.01); // the track down the right side
+    {
+      const t = dirtRoadTex(9);
+      t.repeat.set((BG.x1 + 2 - 40) / 60, 1);
+      area(40, -16, BG.x1 + 2, -7, std("#ffffff", { map: t, roughness: 1 }), LOW - 0.015); // the earth road along the back
+    }
+    // the earth road out of the main gate, west to the road into the town
+    {
+      const t = dirtRoadTex(GATE.z1 - GATE.z0);
+      t.repeat.set((GATE.x + 0.4 - -129) / 60, 1);
+      area(-129, GATE.z0, GATE.x + 0.4, GATE.z1, std("#ffffff", { map: t, roughness: 1 }), LOW - 0.012);
+    }
     scene.add(buildTown(land.houses, LOW - 0.05));
+  }
+
+  // ---- the main gate, past the far end of the long wing: two cream pillars under a flat white canopy,
+  // the college's name above it in blue on grey, sliding gates, a cream compound wall, a security cabin ----
+  {
+    const y = LOW;
+    const cream = std("#e3cf98", { roughness: 0.88, map: grimeTex(93) });
+    const creamDark = std("#cdb57a", { roughness: 0.9 });
+    const white = std("#f1efe8", { roughness: 0.8 });
+    const steel = std("#e9e4d4", { roughness: 0.45, metalness: 0.35 });
+    const { x, z0, z1 } = GATE;
+    const zc = (z0 + z1) / 2;
+    const pz = [zc - 3.55, zc + 3.55]; // the pillars' centres
+    for (const z of pz) {
+      box(0.78, 4.6, 0.78, cream, x, y + 2.3, z);
+      box(0.98, 0.3, 0.98, creamDark, x, y + 0.15, z, { edges: false });
+      box(0.92, 0.22, 0.92, creamDark, x, y + 4.3, z, { edges: false });
+    }
+    // the canopy: a thin white slab with a deep fascia, overhanging both pillars
+    box(2.9, 0.32, 12.4, white, x, y + 4.76, zc);
+    box(3.0, 0.08, 12.5, std("#d9d6cd", { roughness: 0.7 }), x, y + 4.56, zc, { edges: false });
+    // above it a low railing of cream posts, then the name board
+    for (let k = 0; k <= 7; k++) box(0.22, 0.7, 0.22, cream, x, y + 5.27, zc - 5.6 + (k * 11.2) / 7, { edges: false });
+    box(0.22, 0.12, 11.6, cream, x, y + 5.62, zc, { edges: false });
+    box(0.32, 1.12, 11.8, std("#c9d1d8", { roughness: 0.6 }), x, y + 6.28, zc);
+    box(0.4, 0.1, 12.0, white, x, y + 6.88, zc, { edges: false });
+    const name = new THREE.Mesh(
+      new THREE.PlaneGeometry(11.4, 0.92),
+      new THREE.MeshStandardMaterial({
+        map: signTex("MALLA REDDY ENGINEERING COLLEGE AND MANAGEMENT SCIENCES", { w: 2048, h: 168, bg: "#c9d2da", fg: "#24509a", font: "700 108px Arial, Helvetica, sans-serif", spacing: 4 }),
+        roughness: 0.55,
+      }),
+    );
+    name.rotation.y = -Math.PI / 2; // facing out of the campus, reading left to right from the road
+    name.position.set(x - 0.17, y + 6.28, zc);
+    scene.add(name);
+    // the sliding gates, shut: louvred above, open lattice below; a wicket gate beyond each pillar
+    const gateLeaf = (za, zb, hgt) => {
+      const parts = [];
+      const len = zb - za, mid = (za + zb) / 2;
+      for (const yy of [0.12, hgt * 0.5, hgt]) parts.push(new THREE.BoxGeometry(0.07, 0.07, len).translate(0, yy, mid));
+      for (let zz = za; zz <= zb + 1e-6; zz += len / Math.max(1, Math.round(len / 1.6))) parts.push(new THREE.BoxGeometry(0.08, hgt, 0.08).translate(0, hgt / 2, zz));
+      for (let zz = za + 0.11; zz < zb; zz += 0.11) parts.push(new THREE.BoxGeometry(0.025, hgt * 0.5 - 0.12, 0.025).translate(0, 0.12 + (hgt * 0.5 - 0.12) / 2, zz));
+      for (let yy = hgt * 0.5 + 0.1; yy < hgt - 0.05; yy += 0.13) parts.push(new THREE.BoxGeometry(0.05, 0.07, len).translate(0, yy, mid));
+      const m = new THREE.Mesh(mergeGeometries(parts), steel);
+      m.position.set(x, y, 0);
+      m.castShadow = m.receiveShadow = true;
+      scene.add(m);
+    };
+    gateLeaf(pz[0] + 0.42, zc - 0.02, 1.95);
+    gateLeaf(zc + 0.02, pz[1] - 0.42, 1.95);
+    gateLeaf(pz[0] - 1.6, pz[0] - 0.42, 1.95);
+    gateLeaf(pz[1] + 0.42, pz[1] + 1.6, 1.95);
+    for (const z of [pz[0] - 1.85, pz[1] + 1.85]) box(0.5, 2.6, 0.5, cream, x, y + 1.3, z);
+    // the compound wall: along the west side to the left of the gate, a short return to its right
+    const wall = (za, zb) => {
+      box(0.26, 2.3, zb - za, cream, x, y + 1.15, (za + zb) / 2);
+      box(0.4, 0.1, zb - za, creamDark, x, y + 2.35, (za + zb) / 2, { edges: false });
+    };
+    wall(96, pz[0] - 2.1);
+    wall(pz[1] + 2.1, pz[1] + 4.2);
+    // the security cabin just inside, by the left pillar: cream, a grey slab roof, a window on the road
+    const cx = x + 3.2, cz = pz[0] - 3.2;
+    box(3.0, 2.7, 3.2, cream, cx, y + 1.35, cz);
+    box(3.6, 0.16, 3.8, std("#8e8b84", { roughness: 0.8 }), cx, y + 2.78, cz, { edges: false });
+    box(1.3, 0.9, 0.05, M.door, cx, y + 1.5, cz + 1.62, { edges: false });
+    box(0.05, 2.0, 0.9, M.door, cx + 1.52, y + 1.0, cz + 0.6, { edges: false });
+  }
+
+  // ---- the single-storey building by the right end of the block, and the college's buses on the ground ----
+  {
+    const y = LOW;
+    const roof = std("#a29f98", { roughness: 0.85, map: grimeTex(94) });
+    box(18, 4.2, 13, M.white, 62, y + 2.1, 6.5);
+    box(18.3, 0.5, 13.3, roof, 62, y + 4.45, 6.5);
+    box(17.4, 0.08, 12.4, std("#8f8b83", { roughness: 0.9 }), 62, y + 4.72, 6.5, { edges: false });
+    for (let k = 0; k < 6; k++) box(1.5, 1.3, 0.06, std("#2b3236", { roughness: 0.3 }), 54.5 + k * 3, y + 2.3, 13.02, { edges: false });
+    for (let k = 0; k < 4; k++) box(0.06, 1.3, 1.5, std("#2b3236", { roughness: 0.3 }), 71.02, y + 2.3, 1.5 + k * 3, { edges: false });
+    // the east boundary wall, white, with the paddy beyond it
+    box(0.24, 1.9, BG.z1 + 16, std("#e6e3da", { roughness: 0.9, map: grimeTex(95) }), BG.x1 + 1.6, y + 0.95, (BG.z1 - 16) / 2);
+    // goalposts at each end of the pitch
+    const post = std("#f4f4f0", { roughness: 0.4, metalness: 0.2 });
+    const tx = BG.x0 + BG.track.x, tz = BG.z0 + BG.track.z, pl = BG.track.half + BG.track.r - 3;
+    for (const s of [-1, 1]) {
+      const gz = tz + s * pl;
+      for (const dx of [-3.66, 3.66]) {
+        const p = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.44, 10), post);
+        p.position.set(tx + dx, y + 1.22, gz);
+        p.castShadow = true;
+        scene.add(p);
+      }
+      const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 7.44, 10).rotateZ(Math.PI / 2), post);
+      bar.position.set(tx, y + 2.44, gz);
+      bar.castShadow = true;
+      scene.add(bar);
+    }
+    // the buses: yellow college buses, a dark window band, a pale roof; parked side by side along the
+    // east wall, two more by the building and one on its own, as the drone film shows them
+    const parts = { body: [], glass: [], roof: [], black: [] };
+    const bus = (bx, bz, rot) => {
+      const add = (k, geo) => parts[k].push(geo.rotateY(rot).translate(bx, y, bz));
+      add("body", new THREE.BoxGeometry(11.2, 1.25, 2.5).translate(0, 1.03, 0));
+      add("body", new THREE.BoxGeometry(11.2, 0.3, 2.5).translate(0, 2.78, 0));
+      add("glass", new THREE.BoxGeometry(11.12, 0.98, 2.44).translate(0, 2.14, 0));
+      for (let k = -4; k <= 4; k++) add("body", new THREE.BoxGeometry(0.12, 0.98, 2.47).translate(k * 1.2 + 0.3, 2.14, 0));
+      add("roof", new THREE.BoxGeometry(10.9, 0.14, 2.3).translate(0, 3.0, 0));
+      add("black", new THREE.BoxGeometry(11.24, 0.1, 2.53).translate(0, 1.6, 0));
+      for (const s of [-1, 1]) add("black", new THREE.BoxGeometry(0.16, 0.32, 2.52).translate(s * 5.62, 0.58, 0));
+      for (const wx of [3.5, -3.0]) for (const s of [-1, 1]) add("black", new THREE.CylinderGeometry(0.5, 0.5, 0.32, 16).rotateX(Math.PI / 2).translate(wx, 0.5, s * 1.08));
+    };
+    const br = mulberry32(905);
+    for (let k = 0; k < 7; k++) bus(BG.x1 - 9, 7 + k * 3.55 + (br() - 0.5) * 0.4, Math.PI + (br() - 0.5) * 0.06);
+    bus(79, 9.5, 0.04);
+    bus(80.5, 13.2, -0.02);
+    bus(BG.x1 - 7.5, 50, Math.PI + 0.12);
+    const busMat = {
+      body: new THREE.MeshPhysicalMaterial({ color: col("#e8ad14"), roughness: 0.42, clearcoat: 0.6, clearcoatRoughness: 0.2 }),
+      glass: new THREE.MeshPhysicalMaterial({ color: col("#1d2328"), roughness: 0.12, clearcoat: 1, clearcoatRoughness: 0.03 }),
+      roof: std("#e7e1cf", { roughness: 0.6 }),
+      black: std("#1a1a1a", { roughness: 0.8 }),
+    };
+    for (const [k, list] of Object.entries(parts)) {
+      const m = new THREE.Mesh(mergeGeometries(list), busMat[k]);
+      m.castShadow = m.receiveShadow = true;
+      scene.add(m);
+    }
   }
 
   // the terrace the block stands on: the driveway, the road along the long wing, the lawns either side of the path
@@ -905,15 +1176,85 @@ export function buildCampus() {
       area(x0, z0, x1, z1, std("#ffffff", { map: courtTex(c, kind, x1 - x0, z1 - z0), roughness: 0.8 }), y + 0.03);
       outline(x0, z0, x1, z1, y + 0.04);
     }
-    // the red track along the front, and the long shed beyond it
-    area(-30, 130, 34, 133.6, std(C.track, { roughness: 0.85 }), y + 0.03);
-    outline(-30, 130, 34, 133.6, y + 0.04);
-    const roofY = y + 3.5;
-    const roof = box(64.6, 0.16, 7.2, std(C.shedRoof, { roughness: 0.55, metalness: 0.35 }), -2, roofY, 137.8);
-    roof.rotation.x = 0.06; // falling toward the back
+    // the parking along the front: a red-roofed shed by the courts, then the long two-wheeler shed under
+    // a pale blue roof, both full of motorcycles and scooters, and the road along the front beyond them
+    const S0 = -22, S1 = 34, SL = S1 - S0, SX = (S0 + S1) / 2;
     const post = std("#9aa3a8", { roughness: 0.5, metalness: 0.4 });
-    for (let x = -34; x <= 30; x += 5.33) for (const z of [134.8, 140.8]) box(0.22, 3.4, 0.22, post, x, y + 1.7 + (z > 138 ? -0.2 : 0.2), z, { edges: false });
-    area(-34, 134.6, 30, 141, std("#6f6a62", { roughness: 1 }), y + 0.02); // the shed's floor
+    const postXs = [];
+    for (let x = S0 + 0.5; x <= S1 - 0.4; x += SL / 10) postXs.push(x);
+    const red = box(SL, 0.12, 4.9, std("#ffffff", { map: roofTex("#b3262b", SL, { band: "#e2b324", every: 7 }), roughness: 0.5, metalness: 0.25 }), SX, y + 3.05, 131.65);
+    red.rotation.x = -0.05; // falling toward the courts
+    for (const x of postXs) for (const z of [129.7, 133.6]) box(0.18, 3.0, 0.18, post, x, y + 1.5 + (z < 131 ? -0.1 : 0.1), z, { edges: false });
+    const blue = box(SL, 0.14, 7.4, std("#ffffff", { map: roofTex("#bcd4e3", SL), roughness: 0.45, metalness: 0.3 }), SX, y + 3.55, 137.8);
+    blue.rotation.x = 0.06; // falling toward the road
+    for (const x of postXs) for (const z of [134.7, 140.9]) box(0.22, 3.4, 0.22, post, x, y + 1.7 + (z > 138 ? -0.2 : 0.2), z, { edges: false });
+    area(S0, 129.2, S1, 141.6, std("#77726a", { roughness: 1 }), y + 0.02); // the sheds' floor
+    {
+      // a motorcycle, forward +x: the painted parts take each one's colour, the rest is black
+      const paintG = mergeGeometries([
+        new THREE.BoxGeometry(0.95, 0.32, 0.26).translate(0.05, 0.62, 0),
+        new THREE.BoxGeometry(0.2, 0.32, 0.26).translate(0.62, 0.9, 0),
+        new THREE.BoxGeometry(0.5, 0.06, 0.16).translate(-0.68, 0.66, 0),
+      ]);
+      const darkG = mergeGeometries([
+        new THREE.CylinderGeometry(0.3, 0.3, 0.1, 14).rotateX(Math.PI / 2).translate(0.66, 0.3, 0),
+        new THREE.CylinderGeometry(0.3, 0.3, 0.11, 14).rotateX(Math.PI / 2).translate(-0.66, 0.3, 0),
+        new THREE.BoxGeometry(0.62, 0.1, 0.27).translate(-0.28, 0.84, 0),
+        new THREE.BoxGeometry(0.06, 0.06, 0.7).translate(0.56, 1.07, 0),
+        new THREE.BoxGeometry(0.05, 0.55, 0.07).translate(0.62, 0.6, 0),
+        new THREE.BoxGeometry(0.42, 0.26, 0.22).translate(0.0, 0.36, 0),
+      ]);
+      const PAINTS = ["#141414", "#141414", "#141414", "#1a2f6b", "#8c1414", "#5d6063", "#c9c9c9", "#20232a", "#7a1d24", "#2d4f7c", "#e9e7e2"];
+      const spots = [];
+      const kr = mulberry32(1906);
+      const row = (z, yaw) => {
+        for (let x = S0 + 0.6; x < S1 - 0.5; x += 0.8 + kr() * 0.12) {
+          if (kr() < 0.16 || postXs.some((p) => Math.abs(p - x) < 0.45)) continue;
+          spots.push({ x: x + (kr() - 0.5) * 0.1, z: z + (kr() - 0.5) * 0.35, yaw: yaw + (kr() - 0.5) * 0.24, lean: 0.07 + kr() * 0.07, c: PAINTS[Math.floor(kr() * PAINTS.length)] });
+        }
+      };
+      row(131.65, Math.PI / 2);
+      row(135.7, Math.PI / 2);
+      row(139.9, -Math.PI / 2);
+      const paintI = new THREE.InstancedMesh(paintG, new THREE.MeshPhysicalMaterial({ color: col("#ffffff"), roughness: 0.35, clearcoat: 0.8, clearcoatRoughness: 0.1 }), spots.length);
+      const darkI = new THREE.InstancedMesh(darkG, std("#161616", { roughness: 0.7 }), spots.length);
+      const ob = new THREE.Object3D();
+      spots.forEach((s, i) => {
+        ob.position.set(s.x, y + 0.02, s.z);
+        ob.rotation.set(0, s.yaw, 0);
+        ob.rotateX(s.lean); // on its side stand
+        ob.updateMatrix();
+        paintI.setMatrixAt(i, ob.matrix);
+        darkI.setMatrixAt(i, ob.matrix);
+        paintI.setColorAt(i, col(s.c));
+      });
+      paintI.instanceMatrix.needsUpdate = darkI.instanceMatrix.needsUpdate = true;
+      paintI.instanceColor.needsUpdate = true;
+      paintI.castShadow = paintI.receiveShadow = darkI.castShadow = darkI.receiveShadow = true;
+      scene.add(paintI, darkI);
+    }
+    // the road along the front, in from the main gate, with its kerb; the road by the long wing joins it
+    area(LL.x1, 132, -24, GATE.z0, paveOf(4.6, 10), y + 0.006);
+    area(GATE.x, GATE.z0, 40, GATE.z1, paveOf(92, GATE.z1 - GATE.z0), y + 0.007);
+    kerbX(GATE.x + 7, 40, GATE.z1 + 0.5, y);
+    // a small car park between the end of the long wing and the gate road, a few cars in it
+    area(-46.5, 128.4, LL.x1, GATE.z0, paveOf(17.9, 13.6), y + 0.005);
+    const cr = mulberry32(2207);
+    for (const [cx, colr] of [[-44.4, "#e9e9e6"], [-41.6, "#b9bcbe"], [-38.8, "#8a1d1d"], [-33.2, "#e9e9e6"], [-30.4, "#6b6e70"]]) {
+      const g = new THREE.Group();
+      const paint = new THREE.MeshPhysicalMaterial({ color: col(colr), roughness: 0.35, clearcoat: 1, clearcoatRoughness: 0.08 });
+      const add = (geo, mat) => {
+        const m = new THREE.Mesh(geo, mat);
+        m.castShadow = m.receiveShadow = true;
+        g.add(m);
+      };
+      add(mergeGeometries([new THREE.BoxGeometry(4.1, 0.72, 1.74).translate(0, 0.62, 0), new THREE.BoxGeometry(2.2, 0.08, 1.5).translate(-0.25, 1.5, 0)]), paint);
+      add(new THREE.BoxGeometry(2.25, 0.5, 1.56).translate(-0.2, 1.22, 0), new THREE.MeshPhysicalMaterial({ color: col("#151a1e"), roughness: 0.15, clearcoat: 1, clearcoatRoughness: 0.02 }));
+      add(mergeGeometries([1.3, -1.3].flatMap((wx) => [-0.78, 0.78].map((wz) => new THREE.CylinderGeometry(0.31, 0.31, 0.22, 14).rotateX(Math.PI / 2).translate(wx, 0.31, wz)))), std("#141414", { roughness: 0.9 }));
+      g.position.set(cx + (cr() - 0.5) * 0.3, y, 132.4 + (cr() - 0.5) * 0.5);
+      g.rotation.y = Math.PI / 2 + (cr() - 0.5) * 0.08; // nose in, toward the wing
+      scene.add(g);
+    }
   }
 
   // sheds and the blue store behind the long wing, as the drone film shows them
@@ -1082,7 +1423,7 @@ export function buildCampus() {
   }
   // along the long wing, on the strip beside its road
   for (let z = 12; z < 37; z += 4.1) palm(-23 + (rand() - 0.5) * 0.5, z, lerp(7.5, 10.5, rand()), (rand() - 0.5) * 0.5);
-  for (let z = 44; z < 62; z += 4.6) palm(LL.x1 + 1.6, z, lerp(8, 11, rand()), (rand() - 0.5) * 0.5, LOW);
+  for (let z = 44; z < LL.z1 - 2; z += 4.6) palm(LL.x1 + 1.6, z, lerp(8, 11, rand()), (rand() - 0.5) * 0.5, LOW);
   // the belt of palms down the right side of the compound
   for (let z = 12; z < 130; z += 3.4) {
     palm(34 + (rand() - 0.5) * 1.6, z + (rand() - 0.5) * 1.2, lerp(7, 11.5, rand()), (rand() - 0.5) * 0.8, LOW);
@@ -1130,11 +1471,14 @@ export function buildCampus() {
     // broad trees among the palms down the right
     for (let z = 14; z < 132; z += 6.2) T(36.5 + (tr() - 0.5) * 3, z + (tr() - 0.5) * 3, lerp(2.4, 3.6, tr()), tr() < 0.6 ? "round" : "umbrella", tr() < 0.5 ? "plumeria" : "neem");
     // by the block and behind it: a belt of false ashoka along the back wall, neem and mango behind
-    for (const [x, z] of [[48, 14], [50.5, 6], [-49, -8], [-50, 6], [-48.5, 28], [-49.5, 50], [-33, 72], [-36, 80]]) T(x, z, lerp(2.6, 3.6, tr()), "round", tr() < 0.5 ? "neem" : "mango");
+    for (const [x, z] of [[48, 16], [49.5, -9], [-49, -8], [-50, 6], [-48.5, 28], [-49.5, 50], [-49, 74], [-48.5, 92]]) T(x, z, lerp(2.6, 3.6, tr()), "round", tr() < 0.5 ? "neem" : "mango");
     for (let x = -46; x < 50; x += 2.6) T(x + (tr() - 0.5) * 0.6, -21 + (tr() - 0.5) * 0.6, lerp(1.3, 1.7, tr()), "column", "ashoka");
     for (let x = -40; x < 50; x += 6.5) T(x + (tr() - 0.5) * 3, -28 - tr() * 8, lerp(2.6, 3.8, tr()), tr() < 0.7 ? "round" : "umbrella", tr() < 0.5 ? "mango" : "rain");
     // trees and scrub on the rough ground round the campus, clear of the buildings and the compound
-    const busy = (x, z) => (x > -52 && x < 48 && z > -24 && z < 146) || (x > 46 && x < 90 && z > 0 && z < 54);
+    const busy = (x, z) =>
+      (x > -56 && x < 48 && z > -24 && z < 153) || // the buildings, the compound, the front road and the gate
+      (x > 38 && x < 127 && z > -19 && z < 134) || // the bus ground, its building and the road behind it
+      (x < -50 && z > 138 && z < 152); // the earth road out of the gate
     for (let k = 0; k < 70; k++) {
       const cx = lerp(CAMPUS.x0 + 4, CAMPUS.x1 - 4, tr()), cz = lerp(CAMPUS.z0 + 4, CAMPUS.z1 - 4, tr());
       const n = tr() < 0.25 ? 1 : 3 + Math.floor(tr() * 8);
@@ -1149,7 +1493,7 @@ export function buildCampus() {
       if (!busy(x, z)) T(x, z, lerp(0.7, 1.6, tr()), "bush", "scrub");
     }
     // the trees, rows and bushes from the plan of the land
-    for (const [x, z, r, kind, sp] of land.trees) T(x, z, r, kind, sp);
+    for (const [x, z, r, kind, sp] of land.trees) if (!(x < -50 && z > 137 && z < 153)) T(x, z, r, kind, sp);
   }
   {
     const VARIANTS = 4;
@@ -1306,7 +1650,7 @@ export function buildCampus() {
     inst(araucariaGeo(71, 13), [{ x: -10.2, y: G, z: 12.6, s: 1 }]);
   }
 
-  // ---- the aircraft on the right lawn: a white high-wing light aircraft, nose toward the building ----
+  // ---- the aircraft on the right lawn: a white high-wing light aircraft, its nose out toward the parade ground ----
   {
     const ac = new THREE.Group();
     const part = (geo, mat, x, y, z) => {
@@ -1338,6 +1682,7 @@ export function buildCampus() {
       };
       for (const [u0, u1] of [[0.02, 0.055], [0.445, 0.48]]) band(u0, u1, 0.12, 0.92, C.planeStripe); // the cheat line
       for (const [u0, u1] of [[0.9, 0.965], [0.535, 0.6]]) band(u0, u1, 0.29, 0.44, "#1d2a33"); // cabin windows
+      band(0.56, 0.94, 0.02, 0.24, C.planeStripe); // the red top of the cowling
     });
     const body = part(new THREE.LatheGeometry(prof, 40), std("#ffffff", { map: skin, roughness: 0.35 }), 0, 0, 0);
     body.rotation.z = -Math.PI / 2;
@@ -1372,7 +1717,7 @@ export function buildCampus() {
     wheel(-3.55, 0);
     // on the lawn (top at 0.25): wheel centres at 0.52
     ac.position.set(24, 1.84, 22.5);
-    ac.rotation.y = -Math.PI / 2 + 0.12;
+    ac.rotation.y = Math.PI / 2 + 0.12; // the nose (local -x) toward +z, away from the building
     scene.add(ac);
     ac.traverse((m) => m.isMesh && edgeHosts.push(m));
   }

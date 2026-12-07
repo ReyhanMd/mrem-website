@@ -1,33 +1,33 @@
 {
-  "frames": 96,
-  "generatedAt": "2026-12-06T12:48:37.812Z",
+  "frames": 144,
+  "generatedAt": "2026-12-07T17:22:09.770Z",
   "land": {
     "width": 1600,
     "height": 900,
     "base": "/media/film/hero/land/",
-    "bytes": 5359280,
+    "bytes": 14843266,
     "poster": {
-      "avif": "/media/film/hero/land-poster.avif",
-      "webp": "/media/film/hero/land-poster.webp"
+      "avif": "/media/film/hero/land-poster.avif?v=mxdh4vlc",
+      "webp": "/media/film/hero/land-poster.webp?v=mxdh4vlc"
     },
     "stills": [
       {
-        "key": "drawing",
-        "alt": "Night: MREM's main block as a line drawing of light, a thin blue horizon glowing behind it.",
-        "avif": "/media/film/hero/land-still-drawing.avif",
-        "webp": "/media/film/hero/land-still-drawing.webp"
+        "key": "night",
+        "alt": "Before dawn, the model of MREM's campus seen from high above the fields: its windows lit, headlights on the roads around it and the lights of the town beside it.",
+        "avif": "/media/film/hero/land-still-night.avif?v=mxdh4vlc",
+        "webp": "/media/film/hero/land-still-night.webp?v=mxdh4vlc"
       },
       {
         "key": "sunrise",
-        "alt": "Sunrise: saffron light rakes across the main block, its windows still lit.",
-        "avif": "/media/film/hero/land-still-sunrise.avif",
-        "webp": "/media/film/hero/land-still-sunrise.webp"
+        "alt": "Sunrise over the model: low light across the fields and the campus as the camera comes down towards it.",
+        "avif": "/media/film/hero/land-still-sunrise.avif?v=mxdh4vlc",
+        "webp": "/media/film/hero/land-still-sunrise.webp?v=mxdh4vlc"
       },
       {
         "key": "morning",
-        "alt": "Morning: the main block in full sun, the national flag in front of the tower and the aircraft on the lawn.",
-        "avif": "/media/film/hero/land-still-morning.avif",
-        "webp": "/media/film/hero/land-still-morning.webp"
+        "alt": "Morning at the entrance, in the model: the main block and its tower in sun, the national flag, the fountain and palms, and the aircraft on the lawn.",
+        "avif": "/media/film/hero/land-still-morning.avif?v=mxdh4vlc",
+        "webp": "/media/film/hero/land-still-morning.webp?v=mxdh4vlc"
       }
     ]
   },
@@ -35,30 +35,31 @@
     "width": 720,
     "height": 1280,
     "base": "/media/film/hero/port/",
-    "bytes": 2668252,
+    "bytes": 6116148,
     "poster": {
-      "avif": "/media/film/hero/port-poster.avif",
-      "webp": "/media/film/hero/port-poster.webp"
+      "avif": "/media/film/hero/port-poster.avif?v=mxdjfmy4",
+      "webp": "/media/film/hero/port-poster.webp?v=mxdjfmy4"
     },
     "stills": [
       {
-        "key": "drawing",
-        "alt": "Night: MREM's main block as a line drawing of light, a thin blue horizon glowing behind it.",
-        "avif": "/media/film/hero/port-still-drawing.avif",
-        "webp": "/media/film/hero/port-still-drawing.webp"
+        "key": "night",
+        "alt": "Before dawn, the model of MREM's campus seen from high above the fields: its windows lit, headlights on the roads around it and the lights of the town beside it.",
+        "avif": "/media/film/hero/port-still-night.avif?v=mxdjfmy4",
+        "webp": "/media/film/hero/port-still-night.webp?v=mxdjfmy4"
       },
       {
         "key": "sunrise",
-        "alt": "Sunrise: saffron light rakes across the main block, its windows still lit.",
-        "avif": "/media/film/hero/port-still-sunrise.avif",
-        "webp": "/media/film/hero/port-still-sunrise.webp"
+        "alt": "Sunrise over the model: low light across the fields and the campus as the camera comes down towards it.",
+        "avif": "/media/film/hero/port-still-sunrise.avif?v=mxdjfmy4",
+        "webp": "/media/film/hero/port-still-sunrise.webp?v=mxdjfmy4"
       },
       {
         "key": "morning",
-        "alt": "Morning: the main block in full sun, the national flag in front of the tower and the aircraft on the lawn.",
-        "avif": "/media/film/hero/port-still-morning.avif",
-        "webp": "/media/film/hero/port-still-morning.webp"
+        "alt": "Morning at the entrance, in the model: the main block and its tower in sun, the national flag, the fountain and palms, and the aircraft on the lawn.",
+        "avif": "/media/film/hero/port-still-morning.avif?v=mxdjfmy4",
+        "webp": "/media/film/hero/port-still-morning.webp?v=mxdjfmy4"
       }
     ]
-  }
+  },
+  "version": "mxdjfmy4"
 }

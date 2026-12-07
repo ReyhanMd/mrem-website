@@ -10,7 +10,8 @@
  *   frames move continuously at any refresh rate.
  */
 
-export type FrameSource = { base: string; frames: number; width: number; height: number };
+/** `v` is the film's version from its manifest: a re-rendered film gets new URLs, so no cache serves the old frames. */
+export type FrameSource = { base: string; frames: number; width: number; height: number; v?: string };
 
 const pad = (i: number) => String(i).padStart(3, "0");
 
@@ -68,7 +69,7 @@ export class FrameSequence {
       while (next < order.length && !this.destroyed) {
         const i = order[next++];
         try {
-          const res = await fetch(`${this.src.base}${pad(i)}.webp`, { signal: this.abort.signal });
+          const res = await fetch(`${this.src.base}${pad(i)}.webp${this.src.v ? `?v=${this.src.v}` : ""}`, { signal: this.abort.signal });
           if (!res.ok) continue;
           this.blobs[i] = await res.blob();
           if (this.lastDrawn < 0 || Math.abs(i - this.lastDrawn) <= 8) this.onUpdate();

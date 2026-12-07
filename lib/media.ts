@@ -35,11 +35,12 @@ export const srcSet = (variants: { w: number; src: string }[] | undefined) =>
 /** The First Light film (scripts/film/encode.ts): a WebP sequence per framing, a poster and three stills. */
 export type HeroStill = { key: string; alt: string; avif: string; webp: string };
 export type HeroVariant = { width: number; height: number; base: string; bytes: number; poster: { avif: string; webp: string }; stills: HeroStill[] };
-export type HeroFilm = { frames: number; land: HeroVariant; port: HeroVariant };
+export type HeroFilm = { frames: number; version?: string; land: HeroVariant; port: HeroVariant };
 
 let heroCache: HeroFilm | null | undefined;
 export const heroFilm = (): HeroFilm | null => {
-  if (heroCache !== undefined) return heroCache;
+  // read once in production; in development a re-encoded film shows on the next request
+  if (heroCache !== undefined && process.env.NODE_ENV === "production") return heroCache;
   const file = join(process.cwd(), "public", "media", "film", "hero", "manifest.json");
   heroCache = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as HeroFilm) : null;
   return heroCache;
