@@ -47,7 +47,7 @@ export function PageHeader({ title, crumbs, summary, figure }: { title: string; 
       <div className="dp-text">{text}</div>
       <figure className="dp-fig">
         <div className="dp-plate" style={{ "--span": motifSpan(figure.motif) } as CSSProperties}>
-          <Motif name={figure.motif} className="dp-motif" />
+          <Motif name={figure.motif} className="dp-motif" pulse />
         </div>
         <figcaption className="dp-cap type-caption">{figure.caption}</figcaption>
         <FigureDriver />

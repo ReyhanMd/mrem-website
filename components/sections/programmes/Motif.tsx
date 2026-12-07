@@ -349,13 +349,25 @@ export const motifSpan = (name: MotifKey) => {
 
 const delay = (t: number) => ({ "--d": Math.round(t) }) as CSSProperties;
 
-export function Motif({ name, className = "px-motif" }: { name: MotifKey; className?: string }): ReactNode {
+export function Motif({ name, className = "px-motif", pulse = false }: { name: MotifKey; className?: string; pulse?: boolean }): ReactNode {
   const { lines, dots } = DRAW[name]();
+  // a department page's figure, once drawn, carries signal: a short bright dash runs along each
+  // main line, staggered by the order the lines were drawn in
+  const live = pulse ? (
+    <g className="pulse">
+      {lines
+        .filter((l) => !l.faint)
+        .map((l, i) => (
+          <path key={`p${i}`} d={l.d} pathLength={1} style={delay(l.t)} />
+        ))}
+    </g>
+  ) : null;
   return (
     <svg className={className} viewBox="0 0 480 300" aria-hidden="true" focusable="false">
       {lines.map((l, i) => (
         <path key={i} d={l.d} pathLength={1} className={l.faint ? "f" : undefined} style={delay(l.t)} />
       ))}
+      {live}
       {dots.map((d, i) => (
         <circle key={`d${i}`} cx={f(d.x)} cy={f(d.y)} r={d.r} pathLength={1} className="n" style={delay(d.t)} />
       ))}

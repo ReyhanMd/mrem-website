@@ -723,6 +723,36 @@
   .dp-motif > .n {
     fill: #000;
   }
+  /* signal along the finished figure: hidden until the drawing is complete */
+  .dp-motif > .pulse {
+    stroke: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    opacity: clamp(0, (var(--p) - 0.97) * 34, 1);
+  }
+  .dp-motif > .pulse > path {
+    fill: none;
+    stroke: color-mix(in oklab, var(--rim) 45%, #fff);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-dasharray: 0.045 0.955;
+    stroke-dashoffset: 1;
+    animation: pulse-run 3400ms linear infinite;
+    animation-delay: calc(var(--d, 0) * -2.6ms);
+  }
+  @keyframes pulse-run {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dp-motif > .pulse {
+      display: none;
+    }
+  }
   .dp-cap {
     margin-top: 12px;
     max-width: 56ch;
@@ -731,6 +761,41 @@
   @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
     .dp-motif {
       --p: 0;
+    }
+  }
+
+  /* arrival on an inner page (MOTION.md 7.4): the title is wiped on from the left, the summary
+     follows, and the horizon rule ignites outward from where this section's sun stands */
+  @media (prefers-reduced-motion: no-preference) {
+    .page-title {
+      animation: title-in 1100ms var(--ease-rise) 80ms both;
+    }
+    .page-title + p {
+      animation: title-in 1100ms var(--ease-rise) 260ms both;
+    }
+    .page-rule {
+      transform-origin: var(--sun-x, 30%) 50%;
+      animation: rule-in 1600ms var(--ease-rise) 320ms both;
+    }
+  }
+  @keyframes title-in {
+    from {
+      clip-path: inset(-0.3em 100% -0.3em 0);
+      translate: -0.35em 0;
+    }
+    to {
+      clip-path: inset(-0.3em 0 -0.3em 0);
+      translate: 0 0;
+    }
+  }
+  @keyframes rule-in {
+    from {
+      transform: scaleX(0);
+      filter: brightness(3);
+    }
+    to {
+      transform: scaleX(1);
+      filter: brightness(1);
     }
   }
 
@@ -809,7 +874,7 @@
   }
   @keyframes photo-open {
     from {
-      clip-path: inset(10% 8% 10% 8%);
+      clip-path: inset(18% 14% 18% 14%);
     }
     to {
       clip-path: inset(0);
@@ -817,7 +882,7 @@
   }
   @keyframes photo-settle {
     from {
-      scale: 1.12;
+      scale: 1.26;
     }
     to {
       scale: 1;
@@ -835,10 +900,12 @@
     from {
       color: var(--color-bone-faint);
       font-stretch: 75%;
+      translate: -10px 0;
     }
     to {
       color: var(--rim);
-      font-stretch: 84%;
+      font-stretch: 100%;
+      translate: 0 0;
     }
   }
   /* the horizon rule under an inner page's header, lit where this section's sun stands */

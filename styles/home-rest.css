@@ -105,7 +105,7 @@
     position: relative;
     margin-inline: calc(var(--gutter) * -1);
     overflow: clip;
-    clip-path: inset(calc((1 - var(--r)) * 9%) calc((1 - var(--r)) * 7%));
+    clip-path: inset(calc((1 - var(--r)) * 18%) calc((1 - var(--r)) * 14%));
     background: #0a0a0a;
   }
   .cw-photo img {
@@ -115,7 +115,7 @@
     aspect-ratio: 3 / 2;
     object-fit: cover;
     background-size: cover;
-    transform: scale(calc(1.14 - 0.14 * var(--r)));
+    transform: scale(calc(1.28 - 0.28 * var(--r)));
   }
   .cw-photo::after {
     /* the sun-facing top edge catches the rim light once the window is open */
@@ -345,8 +345,8 @@
     }
     /* the photograph sits a touch larger than its frame and drifts against the travel */
     .lf-open img {
-      translate: calc(var(--sx, 0) * -4%) 0;
-      scale: 1.1;
+      translate: calc(var(--sx, 0) * -8%) 0;
+      scale: 1.2;
       transition: scale var(--dur-slow) var(--ease-rise);
     }
     .lf-open:hover img {
@@ -808,7 +808,7 @@
   /* the front of light across the wall (ResearchDriver): dim and narrow before it, the rim colour
      as it passes, lit and open behind it; the width comes from the font's own wdth axis */
   .rs[data-ready] .rs-body:not(:hover):not(:focus-visible) .rs-short {
-    font-stretch: calc(75% + 9% * var(--lit, 1));
+    font-stretch: calc(75% + 11% * var(--lit, 1) + 14% * var(--glow, 0));
     color: color-mix(
       in oklab,
       var(--rim) calc(var(--glow, 0) * 100%),
@@ -872,8 +872,8 @@
     opacity: 0.8;
   }
   .ld-frame img {
-    translate: 0 calc(var(--py, 0) * 4%);
-    scale: 1.1;
+    translate: 0 calc(var(--py, 0) * 8%);
+    scale: 1.2;
   }
   .ld-text {
     margin-top: 22px;
