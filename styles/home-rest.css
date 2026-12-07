@@ -694,7 +694,20 @@
     border-top: 1px solid rgb(255 255 255 / 0.12);
   }
   .rs-unit {
+    position: relative;
     border-bottom: 1px solid rgb(255 255 255 / 0.12);
+  }
+  /* a rule of light drawn under each research unit, one after another, as the list comes up */
+  .rs[data-ready] .rs-unit::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 -1px 0;
+    height: 1px;
+    background: linear-gradient(90deg, var(--rim), color-mix(in oklab, var(--rim) 25%, transparent));
+    transform: scaleX(var(--draw, 0));
+    transform-origin: 0 50%;
+    opacity: 0.75;
+    pointer-events: none;
   }
   .rs-unit-link {
     position: relative;
@@ -791,6 +804,20 @@
   .rs-body:hover .rs-short,
   .rs-body:focus-visible .rs-short {
     color: var(--rim);
+  }
+  /* the front of light across the wall (ResearchDriver): dim and narrow before it, the rim colour
+     as it passes, lit and open behind it; the width comes from the font's own wdth axis */
+  .rs[data-ready] .rs-body:not(:hover):not(:focus-visible) .rs-short {
+    font-stretch: calc(75% + 9% * var(--lit, 1));
+    color: color-mix(
+      in oklab,
+      var(--rim) calc(var(--glow, 0) * 100%),
+      color-mix(in oklab, var(--color-bone) calc(var(--lit, 1) * 100%), var(--color-bone-faint))
+    );
+    transition: none;
+  }
+  .rs[data-ready] .rs-full {
+    opacity: calc(0.35 + 0.65 * var(--lit, 1));
   }
   .rs-full {
     display: block;

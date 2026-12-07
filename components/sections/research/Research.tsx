@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CHAPTERS, INCUBATION, MOU_HREF, MOU_PARTNERS, RESEARCH_UNITS } from "@/lib/content/record";
+import { ResearchDriver } from "./ResearchDriver";
 
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen"];
 const say = (n: number) => WORDS[n] ?? String(n);
@@ -81,6 +82,7 @@ export function Research() {
           </div>
         </div>
       </div>
+      <ResearchDriver />
     </section>
   );
 }
