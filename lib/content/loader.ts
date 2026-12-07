@@ -54,7 +54,8 @@ const rewriteBlock = (b: Block): Block => {
       };
     case "file":
     case "link":
-      return { ...b, href: rewriteHref(b.href) };
+      // the old site put an emoji before some document names; the site's own file mark replaces it
+      return { ...b, href: rewriteHref(b.href), label: b.label.replace(/^[\p{Extended_Pictographic}️\s]+/u, "") };
     case "image":
       return b.href ? { ...b, href: rewriteHref(b.href) } : b;
     default:
