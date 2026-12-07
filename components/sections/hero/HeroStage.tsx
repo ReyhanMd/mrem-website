@@ -11,6 +11,7 @@ type Variant = { base: string; width: number; height: number; v?: string };
  * the film from night to morning and writes the beats as CSS properties on the section:
  *   --wd   the wordmark's width axis, 75 to 100 as the sun rises
  *   --s1, --s2   the slogan's two lines rising out of their masks
+ *   --sg   the slogan stepping aside so the last of the film has the whole frame
  *   --t    the title block handing the frame over to the film
  *   --n    the note that says what the film is
  * The film follows the scroll with a light lag so a wheel step becomes a glide, not a jump.
@@ -44,6 +45,7 @@ export function HeroStage({ frames, land, port }: { frames: number; land: Varian
 
     const paint = () => {
       if (!seq) return;
+      seq.focusX = 0.5 + 0.25 * range(current, 0.75, 1);
       if (seq.draw(ctx, current * (frames - 1)) && !canvas.dataset.ready) canvas.dataset.ready = "true";
     };
     const tick = (now: number) => {
@@ -93,6 +95,7 @@ export function HeroStage({ frames, land, port }: { frames: number; land: Varian
       set("--s2", range(h, 0.48, 0.6));
       set("--t", 1 - range(h, 0.64, 0.8));
       set("--n", range(h, 0.78, 0.9));
+      set("--sg", 1 - range(h, 0.82, 0.92));
       section.dataset.titleGone = h > 0.79 ? "true" : "false";
       target = lin(h, 0, 0.9);
       follow();

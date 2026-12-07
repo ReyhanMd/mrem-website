@@ -114,6 +114,9 @@ export class FrameSequence {
     return [a, b];
   }
 
+  /** Where the crop sits across the frame when the canvas is narrower than the film: 0 left, 0.5 centred, 1 right. */
+  focusX = 0.5;
+
   /** Draws film position f (0 to frames - 1) to cover the canvas. Returns false while nothing is ready. */
   draw(ctx: CanvasRenderingContext2D, f: number): boolean {
     const [a, b] = this.around(f);
@@ -130,7 +133,7 @@ export class FrameSequence {
       const s = Math.max(cw / bmp.width, ch / bmp.height);
       const w = bmp.width * s, h = bmp.height * s;
       ctx.globalAlpha = alpha;
-      ctx.drawImage(bmp, (cw - w) / 2, (ch - h) / 2, w, h);
+      ctx.drawImage(bmp, (cw - w) * this.focusX, (ch - h) / 2, w, h);
     };
     if (A && B) {
       cover(A, 1);

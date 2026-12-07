@@ -74,7 +74,7 @@ One family: **Instrument Sans** (OFL), variable, self-hosted and subset (Latin),
 
 | Role | Size (fluid) | Leading | Weight / width | Notes |
 | --- | --- | --- | --- | --- |
-| Wordmark | `clamp(6rem, 22vw, 22rem)` | 0.8 | 700 / `wdth` 75 → 100 on scroll | The type widens as the sun rises. Tracking −0.04em. |
+| Wordmark | `clamp(3.25rem, 1.6rem + 5.2vw, 7.5rem)` | 0.8 | 600 / `wdth` 75 → 100 on scroll | The type widens as the sun rises. Tracking −0.015em. Set in the title band along the bottom, left-aligned with the name, so the film keeps the middle of the frame (revised December 2026 at the user's request: the centred 22vw wordmark covered the campus). |
 | Display (h1) | `clamp(3rem, 8vw, 7.5rem)` | 0.92 | 650 / 88 | Tracking −0.03em |
 | h2 | `clamp(2.5rem, 5.5vw, 4.5rem)` | 1.0 | 600 / 92 | Section titles also widen 88 → 100 as light reaches them |
 | h3 | `clamp(1.75rem, 3vw, 2.25rem)` | 1.1 | 600 / 100 | |
@@ -88,7 +88,7 @@ The scale follows a 4:3-ish progression (13, 15, 17, 21, 28, 40, 56, 72, 120). T
 ### 4.3 Layout
 
 - 12-column grid, max content width 1320 px, side margins `clamp(20px, 4vw, 64px)`, 8 px spacing base (8, 12, 16, 24, 32, 48, 64, 96, 144).
-- **Left-aligned** text everywhere. The one centred element on the site is the wordmark on the horizon.
+- **Left-aligned** text everywhere, the hero wordmark included (it stands on the horizon line at the left of the title band).
 - Asymmetric compositions: text in columns 1–6 or 2–7, imagery bleeding off one edge. No centred paragraphs.
 - Separation by light, not boxes: an active or important element gets a 1 px rim of `pale-gold` light on the edge facing the sun, with a soft falloff. Radii: 0 on structural edges, 2 px on inputs, full pill only on the Apply action (it echoes the sun).
 - Header: compact, 64 px. Seal (real size, never tiled), "MREM", primary nav, then a right-hand utility cluster: **Exam results**, Student login, Staff login, Search (Ctrl/Cmd K), and **Apply for 2026-27**. Results is one tap from anywhere; that is the student's two-tap promise.

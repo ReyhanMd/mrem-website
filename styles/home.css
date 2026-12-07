@@ -12,6 +12,7 @@
     --s2: 0;
     --t: 1;
     --n: 0;
+    --sg: 1;
     position: relative;
     height: 300vh;
   }
@@ -57,16 +58,17 @@
     z-index: -1;
     pointer-events: none;
     background:
-      linear-gradient(180deg, rgb(0 0 0 / 0.6) 0, rgb(0 0 0 / 0.25) 18%, rgb(0 0 0 / 0) 36%),
+      linear-gradient(180deg, rgb(0 0 0 / 0.5) 0, rgb(0 0 0 / 0.18) 14%, rgb(0 0 0 / 0) 28%),
       linear-gradient(
         0deg,
-        rgb(0 0 0 / calc(0.3 + 0.62 * var(--t))) 0,
-        rgb(0 0 0 / calc(0.1 + 0.5 * var(--t))) 24%,
-        rgb(0 0 0 / 0) calc(34% + 18% * var(--t))
+        rgb(0 0 0 / calc(0.28 + 0.44 * var(--t))) 0,
+        rgb(0 0 0 / calc(0.06 + 0.26 * var(--t))) 18%,
+        rgb(0 0 0 / 0) calc(24% + 10% * var(--t))
       );
   }
 
-  /* the title: the wordmark standing on the horizon, the name and the actions under it */
+  /* the title, in the band along the bottom: the wordmark on the horizon line, the name and the actions
+     under it, so the middle of the frame is left to the film */
   .hero-title {
     position: absolute;
     inset: auto 0 0 0;
@@ -84,17 +86,17 @@
   }
   .hero-wordmark {
     display: block;
-    text-align: center;
+    padding-inline: var(--gutter);
     color: var(--color-bone);
-    font-size: clamp(6.5rem, 22vw, 22rem);
-    line-height: 0.74;
-    font-weight: 700;
-    letter-spacing: -0.045em;
+    font-size: clamp(3.25rem, 1.6rem + 5.2vw, 7.5rem);
+    line-height: 0.8;
+    font-weight: 600;
+    letter-spacing: -0.015em;
     font-stretch: calc(var(--wd) * 1%);
-    /* the descender-free caps sit right on the horizon */
-    margin-bottom: -0.035em;
+    /* the descender-free caps stand on the horizon, a hair above it */
+    margin-bottom: clamp(10px, 1.4vh, 16px);
     contain: layout paint;
-    text-shadow: 0 0.04em 0.4em rgb(0 0 0 / 0.35);
+    text-shadow: 0 0.04em 0.5em rgb(0 0 0 / 0.3);
   }
   .hero-horizon {
     display: block;
@@ -141,6 +143,9 @@
       bottom: calc(clamp(28px, 6vh, 64px) + (100lvh - 100svh));
       margin: 0;
     }
+    .hero-wordmark {
+      margin-inline: max(0px, calc((100% - var(--container-content) - 2 * var(--gutter)) / 2));
+    }
     .hero-name {
       margin-inline: max(0px, calc((100% - var(--container-content) - 2 * var(--gutter)) / 2));
       max-width: min(calc(40ch + 2 * var(--gutter)), calc(100% - 440px));
@@ -156,13 +161,14 @@
   .hero-slogan {
     position: absolute;
     inset: calc(var(--header-h) + clamp(20px, 5vh, 64px)) 0 auto 0;
-    font-size: clamp(2.75rem, 1.2rem + 5vw, 6.25rem);
+    font-size: clamp(2.25rem, 1rem + 3.4vw, 4.5rem);
     line-height: var(--text-display--line-height);
     font-weight: 650;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.025em;
     font-stretch: 88%;
     color: var(--color-bone);
     text-shadow: 0 0.03em 0.5em rgb(0 0 0 / 0.3);
+    opacity: var(--sg);
   }
   .hero-line {
     display: block;
@@ -215,6 +221,10 @@
     }
     .hero-canvas {
       display: none;
+    }
+    /* the morning frame: keep the aircraft on the right in view on screens narrower than the film */
+    .hero-poster {
+      object-position: 75% 50%;
     }
     .hero-horizon {
       animation: none;
