@@ -4,6 +4,7 @@ import { ViewTransition } from "react";
 import { getAllPaths, getBreadcrumbs, getChildren, getRoute, getSiblings } from "@/lib/content/loader";
 import { sectionById } from "@/lib/content/sections";
 import { DEPARTMENT_FIGURES } from "@/lib/content/programme-notes";
+import { departmentPages } from "@/lib/content/departments";
 import { Blocks } from "@/components/content/Blocks";
 import { IndexList } from "@/components/content/IndexList";
 import { LocalNav } from "@/components/content/LocalNav";
@@ -43,7 +44,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const section = sectionById(entry.section);
   const isRoot = section?.href === path;
   const crumbs = getBreadcrumbs(path).map((c) => ({ title: c.title, path: c.path }));
-  const children = getChildren(path).map((c) => ({ title: c.title, path: c.path }));
+  const figure = DEPARTMENT_FIGURES[path];
+  // a department lists its own pages in the brief's order, with the head of the department named
+  const children = figure ? departmentPages(path) : getChildren(path).map((c) => ({ title: c.title, path: c.path }));
   const parent = entry.parent ? getRoute(entry.parent) : undefined;
   // The pages beside this one, led by the page they belong to.
   const siblings = isRoot || !parent ? [] : [{ title: parent.title, path: parent.path }, ...getSiblings(path).map((s) => ({ title: s.title, path: s.path }))];
@@ -62,7 +65,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
     <ViewTransition enter="page" exit="page" default="none">
       <div className="page">
         <TimeOfDay time={section?.time ?? "plain"} />
-        <PageHeader title={entry.title} crumbs={crumbs} summary={isRoot ? section?.summary : undefined} figure={DEPARTMENT_FIGURES[path]} />
+        <PageHeader title={entry.title} crumbs={crumbs} summary={isRoot ? section?.summary : undefined} figure={figure} />
         <div className="container-site">
           <div aria-hidden className="page-rule" />
         </div>
@@ -79,7 +82,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
             {children.length ? (
               <div className={entry.blocks.length ? "mt-16" : ""}>
-                <IndexList items={children} heading={entry.blocks.length ? `More in ${entry.title}` : undefined} />
+                <IndexList items={children} heading={figure ? "In this department" : entry.blocks.length ? `More in ${entry.title}` : undefined} />
               </div>
             ) : null}
 
