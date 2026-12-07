@@ -733,6 +733,79 @@
       --p: 0;
     }
   }
+
+  /* a numbered sequence in page content (Blocks.tsx Steps): numbers on a rail of light */
+  .steps {
+    position: relative;
+    margin-block: 36px 44px;
+    padding: 0;
+    list-style: none;
+  }
+  .steps::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(var(--rim), color-mix(in oklab, var(--rim) 30%, transparent));
+    transform-origin: 50% 0;
+  }
+  .step {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 16px;
+    padding: 18px 0 22px 22px;
+    border-top: 1px solid var(--color-line);
+  }
+  .step:last-child {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .step-n {
+    font-size: clamp(1.875rem, 1.4rem + 1.3vw, 2.625rem);
+    line-height: 0.95;
+    font-weight: 600;
+    font-stretch: 84%;
+    letter-spacing: -0.02em;
+    color: var(--rim);
+  }
+  .step p {
+    margin: 0;
+    max-width: 62ch;
+    color: var(--color-bone);
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .steps::before {
+        animation: steps-rail linear both;
+        animation-timeline: view();
+        animation-range: cover 8% cover 62%;
+      }
+      .step-n {
+        animation: step-lit linear both;
+        animation-timeline: view();
+        animation-range: entry 100% cover 46%;
+      }
+    }
+  }
+  @keyframes steps-rail {
+    from {
+      transform: scaleY(0);
+    }
+    to {
+      transform: scaleY(1);
+    }
+  }
+  @keyframes step-lit {
+    from {
+      color: var(--color-bone-faint);
+      font-stretch: 75%;
+    }
+    to {
+      color: var(--rim);
+      font-stretch: 84%;
+    }
+  }
   /* the horizon rule under an inner page's header, lit where this section's sun stands */
   .page-rule {
     height: 1px;

@@ -8,7 +8,13 @@ import { Embed } from "./Embed";
 
 type Img = Extract<Block, { type: "image" }>;
 type Doc = Extract<Block, { type: "file" | "link" }>;
-type Group = { kind: "block"; block: Block } | { kind: "images"; items: Img[] } | { kind: "docs"; items: Doc[] };
+type Para = Extract<Block, { type: "paragraph" }>;
+type Group = { kind: "block"; block: Block } | { kind: "images"; items: Img[] } | { kind: "docs"; items: Doc[] } | { kind: "steps"; items: Para[] };
+
+/** "1. Report to the college…": a paragraph the old site numbered by hand. */
+const STEP = /^\s*(\d{1,2})[.)]\s+/;
+const stepNo = (b: Block) => (b.type === "paragraph" ? Number(STEP.exec(b.text)?.[1] ?? 0) : 0);
+const stripNo = (html: string) => html.replace(/^(\s*(?:<[^>]+>\s*)*)\d{1,2}[.)]\s+/, "$1");
 
 const STOP = new Set(["AND", "OF", "THE", "FOR", "TO", "BY", "IN", "ON", "AT", "WITH", "FROM", "USE", "BELOW", "VIEW"]);
 const hasLower = (s: string) => /[a-z]/.test(s);
@@ -47,8 +53,19 @@ const dropEmptyHeadings = (blocks: Block[]) =>
 
 function group(blocks: Block[]): Group[] {
   const out: Group[] = [];
-  for (const b of blocks) {
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
     const last = out[out.length - 1];
+    // three or more paragraphs numbered 1, 2, 3… in order are a sequence, set as one
+    if (stepNo(b) === 1) {
+      let n = 1;
+      while (stepNo(blocks[i + n]) === n + 1) n++;
+      if (n >= 3) {
+        out.push({ kind: "steps", items: blocks.slice(i, i + n) as Para[] });
+        i += n - 1;
+        continue;
+      }
+    }
     if (b.type === "image") {
       if (last?.kind === "images") last.items.push(b);
       else out.push({ kind: "images", items: [b] });
@@ -72,6 +89,7 @@ export function Blocks({ blocks, title }: { blocks: Block[]; title: string }) {
       {groups.map((g, i) => {
         if (g.kind === "images") return <Images key={i} items={g.items} />;
         if (g.kind === "docs") return <Docs key={i} items={g.items} />;
+        if (g.kind === "steps") return <Steps key={i} items={g.items} />;
         return <One key={i} b={g.block} />;
       })}
     </div>
@@ -149,6 +167,26 @@ function Images({ items }: { items: Img[] }) {
         </figure>
       ))}
     </div>
+  );
+}
+
+/**
+ * A numbered sequence (BRIEF.md §7: "the admissions steps as a true numbered sequence"): an ordered
+ * list on a rail, each number lit as its step reaches the middle of the screen (CSS scroll-driven,
+ * so no script; all lit where that is not supported or motion is reduced).
+ */
+function Steps({ items }: { items: Para[] }) {
+  return (
+    <ol className="steps not-prose">
+      {items.map((p, k) => (
+        <li key={k} className="step">
+          <span aria-hidden className="step-n tabular">
+            {k + 1}
+          </span>
+          <p dangerouslySetInnerHTML={{ __html: stripNo(p.html) }} />
+        </li>
+      ))}
+    </ol>
   );
 }
 

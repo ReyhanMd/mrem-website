@@ -80,7 +80,8 @@ const build = (): Map<string, RouteEntry> => {
   const table = new Map<string, RouteEntry>();
   for (const [path, { section, records }] of grouped) {
     records.sort((a, b) => textLength(b) - textLength(a));
-    const withContent = records.filter((r) => r.blocks.length > 0);
+    // A record that is only its own title set as a heading (the old page had no body) adds nothing.
+    const withContent = records.filter((r) => r.blocks.some((b) => b.type !== "heading"));
     const primary = withContent[0] ?? records[0];
     // When two old pages fold into one route, keep both bodies (the second under its own heading).
     const blocks: Block[] = [];
