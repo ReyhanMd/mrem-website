@@ -406,32 +406,33 @@
 ::view-transition-new(sky) {
   animation: none;
 }
-/* The new page is lit from the top down, as if the light passed over it; the old one steps back. */
+/* First light between pages: the old page dims and steps back; the new one opens up and down
+   from a horizon line across the screen, overexposed at first and settling to its own light. */
 ::view-transition-old(.page) {
-  animation: 180ms var(--ease-set) both page-out;
+  animation: 420ms var(--ease-drift) both page-out;
+  transform-origin: 50% 40vh;
 }
 ::view-transition-new(.page) {
-  animation: 620ms var(--ease-drift) 80ms both page-in;
+  animation: 900ms var(--ease-rise) 60ms both page-in;
 }
 @keyframes page-out {
   to {
     opacity: 0;
-    transform: translateY(-12px);
+    transform: scale(0.965);
+    filter: brightness(0.35);
   }
 }
 @keyframes page-in {
   from {
-    opacity: 0;
-    clip-path: inset(0 0 100% 0);
-    transform: translateY(18px);
+    clip-path: inset(42vh 0 calc(100% - 42vh - 1px) 0);
+    filter: brightness(2.4) saturate(0.5);
   }
-  60% {
-    opacity: 1;
+  55% {
+    filter: brightness(1.25) saturate(0.9);
   }
   to {
-    opacity: 1;
     clip-path: inset(0 0 0 0);
-    transform: none;
+    filter: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
