@@ -76,7 +76,7 @@ export function Programmes() {
             {order.map((it, i) => (
               <article key={it.id} id={`px-${it.id}`} className="px-pane" data-active={i === 0 ? "" : undefined} aria-labelledby={`px-n-${it.id}`}>
                 <div className="px-art">
-                  <Motif name={it.note.motif} />
+                  <Motif name={it.note.motif} pulse />
                 </div>
                 <div className="px-body">
                   <h3 id={`px-n-${it.id}`} className="px-name" data-long={it.name.length > 48 ? "" : undefined}>

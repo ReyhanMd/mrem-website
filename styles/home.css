@@ -627,6 +627,34 @@
     stroke-dashoffset: 0;
     transition: stroke-dashoffset 850ms var(--ease-drift) calc(var(--d, 0) * 0.8ms + 200ms);
   }
+  /* once the active pane's figure is drawn, signal runs along its main lines (as on the department
+     pages); an outgoing pane drops it at once */
+  .px-motif > .pulse {
+    stroke: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    opacity: 0;
+    transition: opacity 0s;
+  }
+  .px-pane[data-active] .px-motif > .pulse {
+    stroke-dashoffset: 0;
+    opacity: 1;
+    transition: opacity 500ms linear 1900ms;
+  }
+  .px-motif > .pulse > path {
+    fill: none;
+    stroke: color-mix(in oklab, var(--rim) 45%, #fff);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-dasharray: 0.045 0.955;
+    animation: pulse-run 3400ms linear infinite;
+    animation-delay: calc(var(--d, 0) * -2.6ms);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .px-motif > .pulse {
+      display: none;
+    }
+  }
   .px-body {
     position: relative;
     padding: clamp(20px, 3vh, 36px) clamp(20px, 3vw, 44px) clamp(22px, 3.4vh, 40px);
