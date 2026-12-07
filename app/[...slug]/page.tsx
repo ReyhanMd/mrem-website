@@ -5,7 +5,7 @@ import { getAllPaths, getBreadcrumbs, getChildren, getRoute, getSiblings } from 
 import { sectionById } from "@/lib/content/sections";
 import { DEPARTMENT_FIGURES } from "@/lib/content/programme-notes";
 import { departmentPages } from "@/lib/content/departments";
-import { Blocks } from "@/components/content/Blocks";
+import { Blocks, visibleBlocks } from "@/components/content/Blocks";
 import { IndexList } from "@/components/content/IndexList";
 import { LocalNav } from "@/components/content/LocalNav";
 import { PageHeader } from "@/components/content/PageHeader";
@@ -56,6 +56,8 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const parentTitle = parent?.title ?? section?.label ?? "";
   const navLabel = entry.parent === section?.href ? (section?.label ?? parentTitle) : parentTitle;
   const hasLocal = siblings.length >= 3;
+  // a page whose old body was only labels with nothing under them has nothing to show
+  const hasBody = visibleBlocks(entry.blocks, entry.title).length > 0;
 
   // The newest date the old site gives for any record that fed this page.
   const modified = entry.sources
@@ -81,15 +83,15 @@ export default async function Page({ params }: { params: Promise<Params> }) {
           ) : null}
 
           <article className={`min-w-0 ${hasLocal ? "lg:col-span-9 xl:col-span-8" : "lg:col-span-10"}`}>
-            {entry.blocks.length ? <Blocks blocks={entry.blocks} title={entry.title} /> : null}
+            {hasBody ? <Blocks blocks={entry.blocks} title={entry.title} /> : null}
 
             {children.length ? (
-              <div className={entry.blocks.length ? "mt-16" : ""}>
-                <IndexList items={children} heading={figure ? "In this department" : entry.blocks.length ? `More in ${entry.title}` : undefined} />
+              <div className={hasBody ? "mt-16" : ""}>
+                <IndexList items={children} heading={figure ? "In this department" : hasBody ? `More in ${entry.title}` : undefined} />
               </div>
             ) : null}
 
-            {!entry.blocks.length && !children.length ? (
+            {!hasBody && !children.length ? (
               <p className="type-lead max-w-[52ch] text-bone-dim">
                 MREM has not published this page yet. For now, call the office or write to the address in the footer.
               </p>

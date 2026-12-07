@@ -78,11 +78,16 @@ function group(blocks: Block[]): Group[] {
 }
 
 /** Renders harvested content blocks as plain, accessible HTML in the site's type and light. */
-export function Blocks({ blocks, title }: { blocks: Block[]; title: string }) {
+/** What a page will actually show: without the repeated title and without headings that head nothing. */
+export const visibleBlocks = (blocks: Block[], title: string) => {
   // The old pages usually repeat their own title as the first heading.
   const first = blocks[0];
   const body = first && ((first.type === "heading" && norm(first.text) === norm(title)) || (isLabel(first) && norm((first as { text: string }).text) === norm(title))) ? blocks.slice(1) : blocks;
-  const groups = group(dropEmptyHeadings(body));
+  return dropEmptyHeadings(body);
+};
+
+export function Blocks({ blocks, title }: { blocks: Block[]; title: string }) {
+  const groups = group(visibleBlocks(blocks, title));
 
   return (
     <div className="prose">
