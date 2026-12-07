@@ -79,7 +79,7 @@ Each section is a folder in `components/sections/<name>/` with its own `timeline
 | 6.6 | Campus walk (revised in Phase 3) | Editorial photo sequence, no second film: each frame opens from an inset clip and its photo settles from 1.14 to 1 as it passes; the library is set as type under a rule of light that grows with the scroll | none | Photos and copy stack | Photos open, rule drawn |
 | 6.7 | Life at MREM | Film strip moves sideways with the scroll in a 300vh sticky stage; each photo drifts inside its frame against the travel; a rule under the strip shows progress; native-dialog lightbox (Esc, Close, backdrop; focus returns) | 300vh | Native swipe strip with snap | Static grid |
 | 6.8 | Placements: the route (revised in Phase 3) | A line of light runs down the training route, ending at 62% of the window; each stop (Year 1 to the interview) lights as the line passes. Placement results are a dashed, marked gap: MREM has published none for 2023-24 to 2025-26, so there is no card stack | none (the heading column is sticky) | Route vertical, single column | Route fully lit |
-| 6.9 | Research and partners (revised in Phase 3) | No bento. The incubation centre's aim quoted large; research units as a ruled list whose rule lights on hover; professional bodies as a three-by-three wall of their initials; MoU partners as plain names | none | Single column, wall in two columns | Same |
+| 6.9 | Research and partners (revised in Phase 3 and after) | No bento. The incubation centre's aim quoted large; research units as a ruled list: a rule of light draws under each unit in turn as the list comes up (scrubbed), and lights fully on hover; professional bodies as a three-by-three wall of their initials, which a front of light crosses on a diagonal as the wall comes up: each initial goes from dim and narrow (`wdth` 75) through the rim colour to lit and open (84), scrubbed both ways; MoU partners as plain names | none | Single column, wall in two columns, same front | Wall and rules lit, still |
 | 6.10 | Leadership | Three portraits at three sizes; each photo drifts about 4% inside its frame against the scroll. Quotation marks only around the principal's own words | none | No drift, stacked | Static |
 | 6.11 | Trust: on the record | One row per approval or report with a rail of academic years 2018-19 to 2026-27: a lit cell is a year with a published document, the NBA cycle is one bar. The rails fill left to right once, as the list comes into view | none | Same, axis above | Rails lit |
 | 6.12 | Campus app (flagged) | Not built in Phase 3: needs the app's screens (CONTENT_GAPS C11) | (240vh) | | |
@@ -88,14 +88,21 @@ Each section is a folder in `components/sections/<name>/` with its own `timeline
 
 Pins as built after Phase 3: 6.2 (300vh), 6.4 missions (200vh), 6.5 (280vh), 6.7 (300vh) = four. 6.12 would make five.
 
+## 4b. Inner pages
+
+| # | Page type | Interaction | Reduced motion |
+| --- | --- | --- | --- |
+| 7.1 | Department (the twelve `/programmes/<department>` pages) | The discipline's line figure (the explorer's drawings, plus a lock and signal path for Cyber Security and connected nodes for IoT) sits beside the title on a framed sheet. Every stroke has its own delay; 60% of the figure draws on arrival (1.7 s, ease-out), the rest over the first 30% of a screen of scrolling, scrubbed. A page too short to scroll draws it all on arrival. `components/content/FigureDriver.tsx` | Drawn, still |
+| 7.2 | All other inner pages | The section's time of day and the lit horizon rule under the header; the page view transition | Same, no transition |
+
 ## 5. The frame engine
 
 Revised in Phase 2 (see `PROGRESS.md`, Decisions): a WebP image sequence on a 2D canvas, not WebCodecs and WebGL2.
 
-- Input: the offline render (`scripts/film/`), 96 frames per framing, landscape 1600×900 and portrait 720×1280, encoded as WebP at quality 66, plus AVIF and WebP posters and three stills.
+- Input: the offline render (`scripts/film/`, path traced on the GPU since the realism pass), 144 frames per framing, landscape 1600×900 and portrait 720×1280, encoded as WebP at quality 66, plus AVIF and WebP posters and three stills.
 - Load: every 8th frame first, then every 4th, 2nd and the rest, four requests at a time, after the page's `load` event. Save-Data and 2G/3G stop at every 4th frame.
 - Decode: only the frames near the playhead, at the size they are drawn, into a least-recently-used set of bitmaps capped at 72 MB (6 to 32 frames); the frame furthest from the playhead goes first.
-- Draw: the two frames nearest the scroll position are blended by the fractional part, so 96 frames move continuously at any refresh rate. A light follow (`1 - e^(-12 dt)`) on top of Lenis. Until a frame is decoded the nearest decoded one holds, never black.
+- Draw: the two frames nearest the scroll position are blended by the fractional part, so 144 frames move continuously at any refresh rate. A light follow (`1 - e^(-12 dt)`) on top of Lenis. Until a frame is decoded the nearest decoded one holds, never black.
 - Budgets: DPR capped at 1.25 for the film canvas.
 - Fallbacks: the poster image, which is also the first paint (a plain `<img>` with `fetchpriority="high"`, so LCP never waits for JavaScript).
 - Short clips that come from MREM as video (the launch film) are scrubbed with `currentTime` on an H.264 file with short keyframe intervals and no B-frames; seeks are chained on `seeked`, never stacked.

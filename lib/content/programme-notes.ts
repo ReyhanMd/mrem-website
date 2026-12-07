@@ -3,7 +3,7 @@
  * department's own page on mrem.ac.in (the route's `sourceUrl`): the labs, areas and dates it names.
  * Facts only, no superlatives. "since" is given only where the department states the year.
  */
-export type MotifKey = "cse" | "aiml" | "ds" | "it" | "ece" | "eee" | "mech" | "civil" | "mba" | "mtech" | "hs";
+export type MotifKey = "cse" | "aiml" | "ds" | "cyber" | "iot" | "it" | "ece" | "eee" | "mech" | "civil" | "mba" | "mtech" | "hs";
 
 export type ProgrammeNote = { motif: MotifKey; level: string; since?: string; line: string };
 
@@ -75,4 +75,23 @@ export const FIRST_YEAR = {
     since: "2008-09",
     line: "English, mathematics, physics, chemistry, soft skills, gender sensitisation and environmental sciences for first-year students of every branch.",
   } satisfies ProgrammeNote,
+};
+
+/**
+ * Each department page's drawing (BRIEF.md §7: a bespoke line figure per discipline that draws itself
+ * on scroll), keyed by route, with the plain words for what it shows.
+ */
+export const DEPARTMENT_FIGURES: Record<string, { motif: MotifKey; caption: string }> = {
+  "/programmes/cse": { motif: "cse", caption: "A butterfly switching network: eight lines through three stages of exchanges." },
+  "/programmes/cse-aiml": { motif: "aiml", caption: "A feed-forward neural network: four inputs, two hidden layers of six, three outputs." },
+  "/programmes/cse-data-science": { motif: "ds", caption: "Thirty observations, their fitted line and four of the residuals." },
+  "/programmes/cse-cyber-security": { motif: "cyber", caption: "A padlock and its signal: the plain bits combined with a key stream into ciphertext." },
+  "/programmes/cse-iot": { motif: "iot", caption: "Eight sensors meshed to their neighbours, two gateways and the hub they report to." },
+  "/programmes/it": { motif: "it", caption: "A network: a core switch, a ring of seven nodes and the machines on three of them." },
+  "/programmes/ece": { motif: "ece", caption: "An amplitude-modulated carrier inside its envelope." },
+  "/programmes/eee": { motif: "eee", caption: "Two lattice towers carrying three conductors and an earth wire." },
+  "/programmes/mechanical": { motif: "mech", caption: "A gear pair in mesh, with pitch circles and centre marks." },
+  "/programmes/civil": { motif: "civil", caption: "A Warren truss bridge on two abutments over water." },
+  "/programmes/mba": { motif: "mba", caption: "A decision tree: decisions as squares, chances as circles, outcomes as triangles." },
+  "/programmes/humanities-and-sciences": { motif: "hs", caption: "An atom's three orbits beside a benzene ring." },
 };

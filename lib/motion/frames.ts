@@ -6,7 +6,7 @@
  *   scrubbed early and sharpens as it loads. Save-Data and slow connections stop at every 4th.
  * - Keeps the encoded files and decodes only the frames near the playhead, at the size they are drawn,
  *   into a small least-recently-used set of bitmaps (a decoded 1600x900 frame is 5.8 MB).
- * - Draws the two loaded frames either side of the position and blends them by the fraction, so 96
+ * - Draws the two loaded frames either side of the position and blends them by the fraction, so 144
  *   frames move continuously at any refresh rate.
  */
 

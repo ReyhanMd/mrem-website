@@ -25,9 +25,12 @@ export const rewriteHref = (href: string): string => {
   return mapped ? mapped.path + url.hash : trimmed;
 };
 
-/** Rewrites every href="" inside a sanitised inline-HTML string and marks outbound links. */
+/**
+ * Rewrites every href="" inside a sanitised inline-HTML string and marks outbound links. Entities the
+ * old site escaped twice ("&amp;amp;", shown on the page as "&amp;") are put back to one escape.
+ */
 export const rewriteHtml = (html: string): string =>
-  html.replace(/<a\s+([^>]*?)href="([^"]*)"([^>]*)>/gi, (_m, pre: string, href: string, post: string) => {
+  html.replace(/&amp;(amp|nbsp|quot|lt|gt|#\d+);/g, "&$1;").replace(/<a\s+([^>]*?)href="([^"]*)"([^>]*)>/gi, (_m, pre: string, href: string, post: string) => {
     const next = rewriteHref(href.replace(/&amp;/g, "&"));
     const ext = /^https?:\/\//i.test(next) || next.startsWith("/wp-content/");
     const attrs = `${pre}href="${next.replace(/&/g, "&amp;")}"${post}`.replace(/\s*target="[^"]*"/i, "").replace(/\s*rel="[^"]*"/i, "");

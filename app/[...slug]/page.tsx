@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ViewTransition } from "react";
 import { getAllPaths, getBreadcrumbs, getChildren, getRoute, getSiblings } from "@/lib/content/loader";
 import { sectionById } from "@/lib/content/sections";
+import { DEPARTMENT_FIGURES } from "@/lib/content/programme-notes";
 import { Blocks } from "@/components/content/Blocks";
 import { IndexList } from "@/components/content/IndexList";
 import { LocalNav } from "@/components/content/LocalNav";
@@ -61,7 +62,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
     <ViewTransition enter="page" exit="page" default="none">
       <div className="page">
         <TimeOfDay time={section?.time ?? "plain"} />
-        <PageHeader title={entry.title} crumbs={crumbs} summary={isRoot ? section?.summary : undefined} />
+        <PageHeader title={entry.title} crumbs={crumbs} summary={isRoot ? section?.summary : undefined} figure={DEPARTMENT_FIGURES[path]} />
         <div className="container-site">
           <div aria-hidden className="page-rule" />
         </div>

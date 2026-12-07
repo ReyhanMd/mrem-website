@@ -667,6 +667,72 @@
 
 /* ---------------------------------------------------------------- inner pages */
 @layer components {
+  /* a department page's header: the title beside its discipline's line figure (BRIEF.md §7) */
+  .dp-head {
+    display: grid;
+    gap: 36px;
+  }
+  @media (min-width: 1024px) {
+    .dp-head {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 32px;
+      align-items: end;
+    }
+    .dp-text {
+      grid-column: 1 / 7;
+    }
+    .dp-fig {
+      grid-column: 7 / -1;
+    }
+  }
+  .dp-fig {
+    margin: 0;
+  }
+  .dp-plate {
+    /* the drawing sheet: a hairline frame lit faintly by the section's light */
+    position: relative;
+    aspect-ratio: 480 / 300;
+    padding: clamp(14px, 2.4vw, 28px);
+    border: 1px solid var(--color-line);
+    background: radial-gradient(
+      120% 90% at var(--sun-x) 0%,
+      color-mix(in oklab, var(--light) calc(var(--light-i) * 9%), transparent),
+      transparent 70%
+    );
+  }
+  .dp-motif {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    --p: 1;
+  }
+  .dp-motif > * {
+    fill: none;
+    stroke: var(--rim);
+    stroke-width: 1.3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1 1;
+    /* each stroke draws over 700 ms of the figure's run, starting at its own delay (--d) */
+    stroke-dashoffset: calc(1 - clamp(0, (var(--p) * (var(--span, 1200) + 700) - var(--d, 0)) / 700, 1));
+  }
+  .dp-motif > .f {
+    stroke-opacity: 0.42;
+  }
+  .dp-motif > .n {
+    fill: #000;
+  }
+  .dp-cap {
+    margin-top: 12px;
+    max-width: 56ch;
+    color: var(--color-bone-faint);
+  }
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    .dp-motif {
+      --p: 0;
+    }
+  }
   /* the horizon rule under an inner page's header, lit where this section's sun stands */
   .page-rule {
     height: 1px;

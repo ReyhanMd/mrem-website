@@ -106,6 +106,65 @@ function it() {
   return { lines, dots };
 }
 
+function cyber() {
+  // a padlock, and the signal leaving it: the plain bits XOR a key stream into ciphertext
+  const lines: Line[] = [
+    { d: poly([[62, 140], [158, 140], [158, 232], [62, 232]], true), t: 0 },
+    { d: "M82 140V106A28 28 0 0 1 138 106V140", t: 160 },
+    { d: seg(110, 186, 110, 206), t: 420 },
+    // the plain signal into the exclusive-or, and the key stream down into it
+    { d: seg(158, 196, 218, 196), t: 520 },
+    { d: poly([[48, 66], [230, 66], [230, 184]]), t: 300, faint: true },
+    { d: seg(62, 66, 62, 75) + seg(70, 66, 70, 72), t: 360 },
+    { d: "M218 196A12 12 0 1 1 242 196A12 12 0 1 1 218 196", t: 600 },
+    { d: seg(218, 196, 242, 196), t: 640 },
+    { d: seg(230, 184, 230, 208), t: 660 },
+  ];
+  // the ciphertext, twelve bits as a square wave, with its clock ticks under it
+  const bits = [1, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1];
+  const w = 17.5, x0 = 250, hi = 176, lo = 216;
+  const pts: [number, number][] = [[242, 196], [x0, 196]];
+  bits.forEach((b, i) => {
+    const y = b ? hi : lo;
+    pts.push([x0 + i * w, y], [x0 + (i + 1) * w, y]);
+  });
+  pts.push([x0 + bits.length * w, 196], [458, 196]);
+  lines.push({ d: poly(pts), t: 760 });
+  for (let i = 0; i <= bits.length; i++) lines.push({ d: seg(x0 + i * w, 232, x0 + i * w, 240), t: 980 + i * 22, faint: true });
+  const dots: Dot[] = [
+    { x: 110, y: 178, r: 8, t: 380 },
+    { x: 40, y: 66, r: 8, t: 260 },
+    { x: 462, y: 196, r: 4, t: 1240 },
+  ];
+  return { lines, dots };
+}
+
+function iot() {
+  // connected things: eight sensors meshed to their neighbours, two gateways, one hub above
+  const lines: Line[] = [];
+  const dots: Dot[] = [];
+  const hub = { x: 240, y: 58 };
+  const gates = [{ x: 132, y: 150 }, { x: 348, y: 150 }];
+  const sensors = [44, 92, 140, 188, 292, 340, 388, 436].map((x, i) => ({ x, y: 250 + (i % 2 ? -14 : 0), g: i < 4 ? 0 : 1 }));
+  sensors.forEach((s, i) => {
+    dots.push({ x: s.x, y: s.y, r: 4.5, t: i * 40 });
+    const n = sensors[i + 1];
+    if (n) lines.push({ d: seg(s.x, s.y, n.x, n.y), t: 120 + i * 40, faint: true });
+    lines.push({ d: seg(s.x, s.y, gates[s.g].x, gates[s.g].y), t: 360 + i * 36 });
+  });
+  gates.forEach((g, i) => {
+    dots.push({ x: g.x, y: g.y, r: 9, t: 620 + i * 60 });
+    lines.push({ d: seg(g.x, g.y, hub.x, hub.y), t: 780 + i * 60 });
+    // two arcs of signal over each gateway
+    [16, 25].forEach((r, k) =>
+      lines.push({ d: `M${f(g.x - r * 0.8)} ${f(g.y - r * 0.6)}A${r} ${r} 0 0 1 ${f(g.x + r * 0.8)} ${f(g.y - r * 0.6)}`, t: 700 + i * 60 + k * 70, faint: true }),
+    );
+  });
+  dots.push({ x: hub.x, y: hub.y, r: 13, t: 940 });
+  lines.push({ d: `M${hub.x - 26} ${hub.y}A26 26 0 1 1 ${hub.x + 26} ${hub.y}A26 26 0 1 1 ${hub.x - 26} ${hub.y}`, t: 1040, faint: true });
+  return { lines, dots };
+}
+
 function ece() {
   // an amplitude-modulated carrier inside its envelope
   const env = (x: number) => 58 + 40 * Math.sin((2 * Math.PI * (x - 24)) / 290 + 0.5);
@@ -280,14 +339,20 @@ function hs() {
   return { lines, dots };
 }
 
-const DRAW: Record<MotifKey, () => { lines: Line[]; dots: Dot[] }> = { cse, aiml, ds, it, ece, eee, mech, civil, mba, mtech, hs };
+const DRAW: Record<MotifKey, () => { lines: Line[]; dots: Dot[] }> = { cse, aiml, ds, cyber, iot, it, ece, eee, mech, civil, mba, mtech, hs };
+
+/** The latest delay in a drawing, so a drawing scrubbed by scroll knows the length of its whole run. */
+export const motifSpan = (name: MotifKey) => {
+  const { lines, dots } = DRAW[name]();
+  return Math.max(...lines.map((l) => l.t), ...dots.map((d) => d.t));
+};
 
 const delay = (t: number) => ({ "--d": Math.round(t) }) as CSSProperties;
 
-export function Motif({ name }: { name: MotifKey }): ReactNode {
+export function Motif({ name, className = "px-motif" }: { name: MotifKey; className?: string }): ReactNode {
   const { lines, dots } = DRAW[name]();
   return (
-    <svg className="px-motif" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+    <svg className={className} viewBox="0 0 480 300" aria-hidden="true" focusable="false">
       {lines.map((l, i) => (
         <path key={i} d={l.d} pathLength={1} className={l.faint ? "f" : undefined} style={delay(l.t)} />
       ))}
