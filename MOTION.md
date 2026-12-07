@@ -93,7 +93,9 @@ Pins as built after Phase 3: 6.2 (300vh), 6.4 missions (200vh), 6.5 (280vh), 6.7
 | # | Page type | Interaction | Reduced motion |
 | --- | --- | --- | --- |
 | 7.1 | Department (the twelve `/programmes/<department>` pages) | The discipline's line figure (the explorer's drawings, plus a lock and signal path for Cyber Security and connected nodes for IoT) sits beside the title on a framed sheet. Every stroke has its own delay; 60% of the figure draws on arrival (1.7 s, ease-out), the rest over the first 30% of a screen of scrolling, scrubbed. A page too short to scroll draws it all on arrival. `components/content/FigureDriver.tsx` | Drawn, still |
-| 7.2 | All other inner pages | The section's time of day and the lit horizon rule under the header; the page view transition | Same, no transition |
+| 7.2 | Any page with a numbered sequence (the admissions instructions; three or more paragraphs the old site numbered 1, 2, 3…) | One ordered list on a rail: the rail draws down as the list passes, each number goes from faint and narrow (`wdth` 75) to the rim colour and open (84) as it reaches the middle of the screen. CSS scroll-driven (`view()`), behind `@supports`, no script | Rail drawn, numbers lit |
+| 7.3 | Showcase tier (About, Programmes, Campus, Placements, Research) | Each photograph opens from an inset (10% / 8%) as it comes up and settles from 1.12 to 1 inside its frame: the campus walk's signature. One named view timeline (`--photo`) per figure, CSS only | Photos open and still |
+| 7.4 | Utility tier (Students, Trust, Admissions) and every page | The section's time of day and the lit horizon rule under the header; the page view transition. Nothing else moves | Same, no transition |
 
 ## 5. The frame engine
 

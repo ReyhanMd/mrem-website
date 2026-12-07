@@ -788,6 +788,41 @@
       }
     }
   }
+  /* showcase pages: a photograph opens from an inset as it comes up, and settles inside its frame
+     (the campus walk's signature, MOTION.md 7.3); utility pages keep their photos still */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      /* one named timeline on the figure: the photo's own wrapper clips, so view() there would bind
+         to the wrapper instead of the page */
+      .page[data-tier="showcase"] .prose figure {
+        view-timeline: --photo block;
+        animation: photo-open linear both;
+        animation-timeline: --photo;
+        animation-range: entry 0% entry 100%;
+      }
+      .page[data-tier="showcase"] .prose figure img {
+        animation: photo-settle linear both;
+        animation-timeline: --photo;
+        animation-range: entry 0% cover 50%;
+      }
+    }
+  }
+  @keyframes photo-open {
+    from {
+      clip-path: inset(10% 8% 10% 8%);
+    }
+    to {
+      clip-path: inset(0);
+    }
+  }
+  @keyframes photo-settle {
+    from {
+      scale: 1.12;
+    }
+    to {
+      scale: 1;
+    }
+  }
   @keyframes steps-rail {
     from {
       transform: scaleY(0);

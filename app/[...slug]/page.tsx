@@ -21,6 +21,9 @@ export function generateStaticParams(): Params[] {
     .map((p) => ({ slug: p.split("/").filter(Boolean) }));
 }
 
+/** BRIEF.md §7: the showcase tier gets richer motion; the utility tier (students, trust, admissions) stays calm. */
+const SHOWCASE = new Set(["about", "programmes", "campus", "placements", "research"]);
+
 const pathOf = (slug: string[]) => "/" + slug.map(decodeURIComponent).join("/");
 
 const dateFmt = new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "long", year: "numeric" });
@@ -63,7 +66,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
   return (
     <ViewTransition enter="page" exit="page" default="none">
-      <div className="page">
+      <div className="page" data-tier={SHOWCASE.has(entry.section) ? "showcase" : "utility"}>
         <TimeOfDay time={section?.time ?? "plain"} />
         <PageHeader title={entry.title} crumbs={crumbs} summary={isRoot ? section?.summary : undefined} figure={figure} />
         <div className="container-site">
