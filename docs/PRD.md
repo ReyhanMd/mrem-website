@@ -344,4 +344,4 @@ The website is a separate Next.js project (`website/`). The app and site should 
 | `docs/UI-FLOW-AUDIT.md` | done: panel map, shared screens, cross-role flows |
 | `docs/DATA-FLOW.md` | done: entities, state machines, sequences, access matrix, offline rules |
 | `docs/ARCHITECTURE.md` | done: containers, repo layout, client tiers, RLS, signing, import, security, ADRs |
-| `docs/UI-UX.md` | after architecture (visual and interaction design) |
+| `docs/UI-UX.md` | done: archetypes, components, wireframes, states, accessibility, copy, test plan |
