@@ -1,14 +1,5 @@
-node_modules/
-.next/
-out/
+.DS_Store
+*.log
 .env
 .env.*
 !.env.example
-.vercel
-*.log
-.DS_Store
-assets/raw/**/*.tmp
-/scratch/
-.cache/
-assets/raw/
-*.tsbuildinfo
