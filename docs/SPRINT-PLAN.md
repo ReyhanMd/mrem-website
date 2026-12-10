@@ -24,7 +24,7 @@ Companion to `PRD.md`. Feature IDs (F-xx) match the PRD feature list. Ordered fr
 
 ## Level 1: Basic (foundations)
 
-### Sprint 0: Ground work (weeks 1 to 2)
+### Sprint 0: Ground work (weeks 1 to 2). Detailed plan: `SPRINT-0.md`
 **Goal:** a repo anyone can build, and answers to the questions that block everything.
 
 | Work | Feature / ref |
