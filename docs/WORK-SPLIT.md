@@ -34,7 +34,7 @@ Screen ──► CampusApi ──► demo client (fake data)        ← Track A
 | `app-mren/packages/core/src/` everything else, and new rule files (attendance, passes, requests) | B |
 | `.github/workflows/**` | B |
 | `docs/BACKEND-STATUS.md` | B |
-| `app-mren/packages/api/src/contract.ts` | Both: change it only in a pull request that changes nothing else |
+| `app-mren/packages/api/src/contract.ts` | Both: change it only in a pull request that changes nothing else, apart from the matching lines in `http.ts` and `demo.ts` that keep the build passing |
 | `package.json`, `package-lock.json` | Both: add packages only; never regenerate the whole lockfile |
 | Other `docs/` | Ask before changing |
 
@@ -59,6 +59,7 @@ Each step: migration, row-level security policies, allow and refuse tests per ro
 | B4 | 9 | `/roster`, `POST /attendance/marks`, `/attendance/department` |
 | B5 | 6 | `/notices/*`, `/calendar`, `/notifications/*`, read receipts |
 | B6 | 7 to 11 | `/exams/mine`, `/fees`, `/thought`, `/holds/mine`, `/wards` |
+| B6b | 9 to 12 | Staff Today: `/dashboard/pulse`, `/exams/ahead`, `/certificates/queue`, `/library/desk` |
 | B7 | 0 | Staging: Supabase project in Mumbai (needs MREM's approval, ARCHITECTURE AQ1) |
 
 ## Track A queue (in order)
@@ -93,4 +94,4 @@ On Linux or Claude Code on the web, set `PG_BIN` to the PostgreSQL binaries (for
 
 Paste this as the first message in the second account's Claude Code, opened on a clone of `ReyhanMd/mrem-website`:
 
-> You are Track B (backend) for the MREM Campus app. Read `CLAUDE.md`, `docs/WORK-SPLIT.md`, `docs/ARCHITECTURE.md`, `docs/DATA-FLOW.md` and `app-mren/packages/api/src/contract.ts`. Another Claude session (Track A) is building the screens at the same time; only touch files Track B owns. Work through the Track B queue in order, starting with B1. For each step: branch `api/<step>`, add migrations, row-level security and allow/refuse tests for every role, serve the exact routes and shapes in the contract, run `npm run typecheck` and `npm test` in `app-mren`, open a pull request into `main`, and merge it once CI passes. If the contract needs to change, open a pull request that changes only `contract.ts` and explain why. Use fictional data only.
+> You are Track B (backend) for the MREM Campus app. Read `CLAUDE.md`, `docs/WORK-SPLIT.md`, `docs/ARCHITECTURE.md`, `docs/DATA-FLOW.md` and `app-mren/packages/api/src/contract.ts`. Another Claude session (Track A) is building the screens at the same time; only touch files Track B owns. Work through the Track B queue in order, starting with B1. For each step: branch `api/<step>`, add migrations, row-level security and allow/refuse tests for every role, serve the exact routes and shapes in the contract, run `npm run typecheck` and `npm test` in `app-mren`, open a pull request into `main`, and merge it once CI passes. If the contract needs to change, open a pull request that changes only `contract.ts` (plus the matching lines in `http.ts` and `demo.ts` so the build passes) and explain why. Use fictional data only.
