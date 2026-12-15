@@ -1,4 +1,4 @@
-import type { CampusApi } from './contract.ts';
+import type { CampusApi, MoreApi } from './contract.ts';
 
 export class ApiError extends Error {
   /** 0: server unreachable. 404: route not built yet on the server. */
@@ -11,7 +11,7 @@ const q = (params: Record<string, string | undefined>) => {
   return s ? `?${s}` : '';
 };
 
-export function createHttpClient(baseUrl: string, getToken: () => string | null): CampusApi & { raw: <T>(path: string, body?: unknown, method?: string) => Promise<T> } {
+export function createHttpClient(baseUrl: string, getToken: () => string | null): CampusApi & MoreApi & { raw: <T>(path: string, body?: unknown, method?: string) => Promise<T> } {
   async function request<T>(path: string, body?: unknown, method = body === undefined ? 'GET' : 'POST'): Promise<T> {
     const token = getToken();
     let res: Response;
@@ -79,5 +79,28 @@ export function createHttpClient(baseUrl: string, getToken: () => string | null)
     examsAhead: () => get('/exams/ahead'),
     certificateQueue: () => get('/certificates/queue'),
     libraryDesk: () => get('/library/desk'),
+
+    students: (search) => get(`/students${q({ q: search })}`),
+    student: (s) => get(`/students/${id(s)}`),
+    editStudent: (s, input) => request(`/students/${id(s)}`, input, 'PUT'),
+    freeTeachers: (period, date) => get(`/timetable/free${q({ period, date })}`),
+    changeClass: (input) => post('/timetable/changes', input),
+    defaulters: () => get('/holds'),
+    placeHold: (studentId, covers, reason) => post('/holds', { studentId, covers, reason }),
+    liftHold: (h, reason) => post(`/holds/${id(h)}/lift`, { reason }),
+    certificateStep: (r, action) => post(`/certificates/${id(r)}`, { action }),
+    sendCircular: (input) => post('/notices', input),
+    squad: () => get('/care/squad'),
+    setOnDuty: (onDuty) => post('/care/squad', { onDuty }),
+    raiseAlert: (place, detail) => post('/care/alerts', { place, detail }),
+    alerts: () => get('/care/alerts'),
+    alert: (a) => get(`/care/alerts/${id(a)}`),
+    answerAlert: (a, action, note) => post(`/care/alerts/${id(a)}`, { action, note }),
+    fileComplaint: (input) => post('/care/complaints', input),
+    complaints: () => get('/care/complaints'),
+    updateComplaint: (c, status, note, internal) => post(`/care/complaints/${id(c)}`, { status, note, internal }),
+    writeGrievance: (input) => post('/care/grievances', input),
+    grievances: () => get('/care/grievances'),
+    moveGrievance: (g, action, note) => post(`/care/grievances/${id(g)}`, { action, note }),
   };
 }
