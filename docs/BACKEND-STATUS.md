@@ -1,24 +1,35 @@
 # MREM Campus App: Backend Status Report
 
-**Date:** 11 December 2026
-**Overall:** Designed on paper. **Nothing built yet.** `app-mren/` holds only a `README.md`.
+**Date:** 15 December 2026
+**Overall:** The database for the main features is built and tested on a local PostgreSQL. The server has routes for sign-in, timetable, ID card, settings and import only. Nothing is hosted yet.
 
 ## 1. Status at a glance
 
-| Area | Design | Code | Source / next step |
+The demo app (APK v0.1.4) makes no server calls; it runs on sample data inside the phone. The tables below were designed from its screens and the product audit.
+
+| Feature | Tables | Database | Server routes |
 |---|---|---|---|
-| Architecture | Draft v0.1, decisions A1 to A16 proposed | n/a | Confirm with MREM IT |
-| Database schema | Principles and entity model written | Not started | Sprint 1 |
-| Row-level security | Approach written | Not started | Spike S3, then Sprint 1 |
-| Authentication | Roll no. / employee ID / parent code | Not started | Spike S7, then Sprint 1 |
-| Import service | Designed | Not started | Spike S6, then Sprint 2 |
-| Request engine | Designed | Not started | Sprint 4 |
-| Pass signing (Ed25519) | Designed | Not started | Spikes S1, S2, then Sprint 5 (riskiest) |
-| Offline scan sync | Designed | Not started | Sprint 5 |
-| Notifications and push | Designed | Not started | Spike S5, then Sprint 6 |
-| Payments | Provider interface only, gateway not chosen | Not started | Sprint 11 |
-| Admin console | Screen list written | Not started | Sprint 2 |
-| CI and environments | Planned | Not started | Sprint 0 |
+| Sign-in, roles, lockout, password reset, parent codes | `person`, `role_grant`, `private.account`, `private.session` | Done | Done |
+| Student and staff details | `student_profile`, `student_contact`, `guardian`, `staff_profile` | Done | Not started |
+| Timetable | `period`, `period_change` | Done | Reading done; substitutes and cancellations not started |
+| Attendance | `attendance_session`, `attendance_mark`, `attendance_edit` | Done | Not started |
+| Holds on defaulters | `hold` | Done; exams and labs do not check it yet | Not started |
+| Gate pass, leave, on duty, certificates | `request`, `request_step`, `request_note`, `approval_chain` | Done | Not started |
+| Pass and gate log | `pass`, `gate_scan`, `signing_key` | Done | Not started |
+| Anti-ragging: get help now, written complaints, squad | `duty`, `safety_alert`, `ragging_complaint`, `complaint_writer` and their steps | Done | Not started |
+| Grievances to the Principal or the Chairman | `grievance`, `grievance_step` | Done | Not started |
+| Notices, calendar, notifications | `circular`, `circular_receipt`, `calendar_event`, `notification` | Done | Not started |
+| Admin: import, settings, audit log | `import_batch`, `setting`, `audit_log` | Done | Done; the dashboard figures are not started |
+| Fees, exams, library, placements, clubs, appointments | none yet | Not started | Not started |
+
+Rules the database enforces itself, whatever the server or app does:
+
+- Every table has row-level security, tested for all eleven roles in `backend/db/tests/`.
+- Nobody writes to requests, passes, attendance or complaints directly. Each change goes through a function that checks who is asking and writes the audit log.
+- A student's phone number, address and guardians are visible to the student, their parent, their mentor and the office only.
+- An anonymous ragging complaint never shows its writer to the committee, the Principal or the office. Whoever administers the database server could still look it up.
+- The office's audit log leaves out anti-ragging and grievance entries.
+- Importing a new timetable never changes or removes past attendance.
 
 ## 2. System overview
 
@@ -147,7 +158,7 @@ flowchart LR
 | Server | None | Supabase |
 | Where MREM's data comes from | Made-up samples | Excel / CSV import |
 | Access control | Not enforced by a server | Row-level security per role |
-| Build status | Exists as a demo | Not started |
+| Build status | Exists as a demo | Database built for the main features; see section 1 |
 
 ### 10.2 Hosting: managed vs self-hosted
 
@@ -174,8 +185,8 @@ flowchart LR
 
 ## 11. Next steps
 
-1. Run Sprint 0 kick-off workshop with MREM.
-2. Run spikes S1 to S7.
-3. Set up repo, CI and staging backend.
+1. Serve the routes in `packages/api/src/contract.ts` for the features marked "Not started" in section 1.
+2. Extend the import to the student detail columns (it reads roll number, name, department, section and mentor today).
+3. Import MREM's data, then set up hosting once MREM IT agrees to it.
 
 Detail: `ARCHITECTURE.md`, `DATA-FLOW.md`, `SPRINT-0.md`, `SPRINT-PLAN.md`.

@@ -4,7 +4,7 @@ Two Claude Code sessions, on two subscriptions, build the app at the same time w
 
 | | Track A: UI | Track B: Backend |
 |---|---|---|
-| Who | Subscription 1 (the session that wrote this) | Subscription 2 |
+| Who | Subscription 1 (the session that wrote this) | Subscription 1 too, since 15 December 2026. Nobody else edits the backend |
 | Builds | Every screen of the original app, running on demo data | The real server, database and access rules behind those screens |
 | Branch names | `ui/...` | `api/...` |
 | Done when | The screen works in demo mode | The screen works in live mode, with tests |

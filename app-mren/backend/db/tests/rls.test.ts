@@ -16,15 +16,15 @@ before(async () => {
 after(() => db.end());
 
 // Rows each role may read, out of: 16 people, 4 enrolments, 4 mentor links, 1 parent link,
-// 72 periods (24 per section), 1 audit row.
+// 72 periods (24 per section), 4 audit rows (three duties named in the seed, one test row).
 const EXPECT: Record<Role, [person: number, enrolment: number, mentor: number, parent: number, period: number, audit: number]> = {
   student:   [1, 1, 1, 0, 24, 0],
   parent:    [2, 1, 0, 1, 24, 0],
   faculty:   [3, 2, 2, 0, 12, 0],   // self + 2 mentees; 2 own periods a day, 6 days
   hod:       [6, 3, 3, 0, 48, 0],   // own department only
-  principal: [16, 4, 4, 0, 72, 1],
+  principal: [16, 4, 4, 0, 72, 4],
   chairman:  [1, 0, 0, 0, 0, 0],
-  admin:     [16, 4, 4, 1, 72, 1],
+  admin:     [16, 4, 4, 1, 72, 4],
   exam:      [5, 4, 0, 0, 72, 0],
   library:   [5, 0, 0, 0, 0, 0],
   tnp:       [1, 0, 0, 0, 0, 0],
