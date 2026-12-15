@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import pg from 'pg';
 
-const BASE = process.env.DATABASE_URL ?? 'postgres://postgres@127.0.0.1:54329/';
+const BASE = process.env.DATABASE_URL ?? `postgres://postgres@127.0.0.1:${process.env.MREM_PG_PORT ?? 54329}/`;
 export const DEV_DB = 'mrem_dev';
 
 export const connect = (database = DEV_DB) => new pg.Pool({ connectionString: new URL(database, BASE).href, max: 5 });

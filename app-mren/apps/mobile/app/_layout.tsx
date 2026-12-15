@@ -1,19 +1,24 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { Loading } from '@mren/ui';
+import { Loading, useTheme } from '@mren/ui';
+import { View } from 'react-native';
 import { SessionProvider, useSession } from '../src/session';
 
 function Routes() {
   const { ready, me } = useSession();
-  if (!ready) return <Loading />;
+  const t = useTheme();
+  if (!ready) return <View style={{ flex: 1, backgroundColor: t.bg }}><Loading /></View>;
   return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Protected guard={!me}><Stack.Screen name="sign-in" /></Stack.Protected>
-      <Stack.Protected guard={!!me}><Stack.Screen name="(app)" /></Stack.Protected>
-    </Stack>
+    <>
+      <StatusBar style={t.dark ? 'light' : 'dark'} />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: t.bg } }}>
+        <Stack.Protected guard={!me}><Stack.Screen name="sign-in" /></Stack.Protected>
+        <Stack.Protected guard={!!me}><Stack.Screen name="(in)" /></Stack.Protected>
+      </Stack>
+    </>
   );
 }
 
 export default function Root() {
-  return <SessionProvider><StatusBar style="auto" /><Routes /></SessionProvider>;
+  return <SessionProvider><Routes /></SessionProvider>;
 }

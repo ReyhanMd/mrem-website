@@ -1,12 +1,12 @@
 import { StrictMode, useCallback, useEffect, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import readXlsx from 'read-excel-file';
-import { createClient } from '@mren/api';
+import { createHttpClient } from '@mren/api';
 import { COLUMNS, IMPORT_KINDS, UNSET, parseCsv, type ImportKind, type Setting } from '@mren/core';
 import './style.css';
 
 let token = sessionStorage.getItem('token');
-const api = createClient(import.meta.env.VITE_API_URL ?? 'http://localhost:4000', () => token);
+const api = createHttpClient(import.meta.env.VITE_API_URL ?? 'http://localhost:4000', () => token);
 const message = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
 function SignIn({ onDone }: { onDone: () => void }) {
@@ -64,7 +64,7 @@ function Import() {
         <input type="file" accept=".csv,.xlsx" aria-label="File to import" disabled={busy} onChange={(e) => {
           const file = e.target.files?.[0];
           e.target.value = '';
-          if (file) run(async () => { setSaved(null); setPreview(null); setPreview(await api.request<Preview>('/admin/import/preview', { kind, table: await readTable(file) })); });
+          if (file) run(async () => { setSaved(null); setPreview(null); setPreview(await api.raw<Preview>('/admin/import/preview', { kind, table: await readTable(file) })); });
         }} />
       </div>
       <p>Columns: <code>{COLUMNS[kind].required.join(', ')}</code>{COLUMNS[kind].optional.length > 0 && <> · optional <code>{COLUMNS[kind].optional.join(', ')}</code></>}</p>
@@ -82,7 +82,7 @@ function Import() {
             <div className="row">
               <span>{preview.diff.add} new · {preview.diff.change} changed · {preview.diff.same} unchanged · {preview.diff.remove} removed</span>
               <button className="primary" disabled={busy} onClick={() => run(async () => {
-                setSaved(await api.request<Saved>('/admin/import/commit', { batchId: preview.batchId }));
+                setSaved(await api.raw<Saved>('/admin/import/commit', { batchId: preview.batchId }));
                 setPreview(null);
               })}>Save these changes</button>
             </div>
@@ -114,7 +114,7 @@ function Settings() {
     e.preventDefault();
     const raw = String(new FormData(e.currentTarget).get('value')).trim();
     try {
-      await api.request(`/settings/${s.key}`, { value: raw === '' ? null : s.kind === 'number' ? Number(raw) : raw }, 'PUT');
+      await api.raw(`/settings/${s.key}`, { value: raw === '' ? null : s.kind === 'number' ? Number(raw) : raw }, 'PUT');
       setNote(`Saved: ${s.label}`);
       await load();
     } catch (err) { setNote(message(err)); }
@@ -139,7 +139,7 @@ function Accounts() {
   const submit = (path: string, field: string, say: (r: any) => string) => async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
-    try { setResult(say(await api.request(path, { [field]: new FormData(form).get(field) }))); form.reset(); }
+    try { setResult(say(await api.raw(path, { [field]: new FormData(form).get(field) }))); form.reset(); }
     catch (err) { setResult(message(err)); }
   };
   return (
@@ -160,7 +160,7 @@ interface Entry { at: string; action: string; entity: string; actor: string | nu
 function Audit() {
   const [list, setList] = useState<Entry[] | null>(null);
   const [error, setError] = useState('');
-  useEffect(() => { api.request<Entry[]>('/admin/audit').then(setList).catch((e) => setError(message(e))); }, []);
+  useEffect(() => { api.raw<Entry[]>('/admin/audit').then(setList).catch((e) => setError(message(e))); }, []);
   return (
     <section>
       <h2>Audit log</h2>
