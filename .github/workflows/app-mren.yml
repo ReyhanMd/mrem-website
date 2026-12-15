@@ -1,0 +1,31 @@
+name: app-mren
+on:
+  pull_request:
+    paths: ['app-mren/**', '.github/workflows/app-mren.yml']
+  push:
+    branches: [main]
+    paths: ['app-mren/**', '.github/workflows/app-mren.yml']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app-mren
+    services:
+      postgres:
+        image: postgres:14
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ['54329:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app-mren/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build -w apps/admin

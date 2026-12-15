@@ -1,11 +1,9 @@
 {
   "version": "0.0.1",
   "configurations": [
-    {
-      "name": "mrem-dev",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "website", "run", "dev"],
-      "port": 3000
-    }
+    { "name": "mrem-dev", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "website", "run", "dev"], "port": 3000 },
+    { "name": "mrem-api", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app-mren", "run", "api"], "port": 4000 },
+    { "name": "mrem-mobile", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app-mren", "run", "mobile"], "port": 8081 },
+    { "name": "mrem-admin", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app-mren", "run", "admin"], "port": 5173 }
   ]
 }

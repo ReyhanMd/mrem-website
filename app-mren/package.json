@@ -1,0 +1,33 @@
+{
+  "name": "app-mren",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "backend",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "db:start": "sh backend/scripts/db.sh start",
+    "db:stop": "sh backend/scripts/db.sh stop",
+    "db:reset": "node backend/scripts/reset.ts",
+    "api": "node backend/server/main.ts",
+    "mobile": "npm run web -w apps/mobile",
+    "admin": "npm run dev -w apps/admin",
+    "test": "node --test --test-concurrency=1 \"packages/*/test/*.test.ts\" \"backend/db/tests/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/mobile --noEmit && tsc -p apps/admin --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.0.0",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "~5.9.2"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}

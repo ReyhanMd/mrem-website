@@ -1,0 +1,4 @@
+{ "name": "@mren/admin", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "dev": "vite --port 5173 --strictPort", "build": "vite build" },
+  "dependencies": { "@mren/core": "*", "@mren/api": "*", "react": "19.3.0", "react-dom": "19.3.0", "read-excel-file": "^5.8.0" },
+  "devDependencies": { "vite": "^7.0.0", "@vitejs/plugin-react": "^5.0.0", "@types/react-dom": "~19.3.0" } }
