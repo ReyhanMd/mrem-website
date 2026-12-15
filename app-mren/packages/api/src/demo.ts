@@ -6,7 +6,7 @@
 import { ROLES, type Period, type Role } from '@mren/core';
 import type {
   AppNotification, AttendanceSummary, CalendarEvent, CampusApi, CampusRequest, Circular, ExamSchedule,
-  FeeItem, GatePassDuration, Mark, Pass, RouteStep, ScanEvent, StudentBrief,
+  FeeItem, GatePassDuration, LibraryDesk, Mark, PaperAhead, Pass, Pulse, RouteStep, ScanEvent, StudentBrief,
 } from './contract.ts';
 
 export const DEMO_PEOPLE: Record<Role, { name: string; login: string; dept: string | null }> = {
@@ -166,6 +166,54 @@ function initialState() {
   return { requests: [...requests, ...others], passes: [livePass], circulars, calendar, notifications, exams, fees, scans: [] as ScanEvent[], marked: new Set<string>() };
 }
 
+// ---- Staff Today (fictional figures) --------------------------------------------------------
+
+const ECE_PULSE: Pulse = { scope: 'ECE', percent: 79.1, threshold: 75, belowThreshold: 75, students: 238, groups: [
+  { name: 'II B.Tech · Section A', students: 62, percent: 79.6, belowThreshold: 19 },
+  { name: 'II B.Tech · Section B', students: 60, percent: 79.3, belowThreshold: 17 },
+  { name: 'II B.Tech · Section C', students: 59, percent: 78.1, belowThreshold: 21 },
+  { name: 'IV B.Tech · Section A', students: 57, percent: 79.5, belowThreshold: 18 },
+] };
+const INSTITUTE_PULSE: Pulse = { scope: 'Institute', percent: 78.8, threshold: 75, belowThreshold: 136, students: 417, groups: [
+  { name: 'Electronics and Communication Engineering', students: 238, percent: 79.1, belowThreshold: 75 },
+  { name: 'Computer Science and Engineering (Data Science)', students: 179, percent: 78.5, belowThreshold: 61 },
+] };
+
+function papersAhead(now: Date): PaperAhead[] {
+  const p = (d: number, code: string, name: string, department: string, out: boolean): PaperAhead => ({
+    code, name, exam: 'Mid-I examinations', date: isoDate(addDays(now, d)), session: 'FN', department, seated: out ? (department === 'ECE' ? 181 : 179) : 0, seatingOut: out });
+  return [p(6, 'DS', 'Data Structures', 'CSE (DS)', true), p(6, 'SS', 'Signals and Systems', 'ECE', true), p(7, 'DM', 'Discrete Mathematics', 'CSE (DS)', true),
+    p(7, 'EDC', 'Electronic Devices and Circuits', 'ECE', true), p(8, 'DBMS', 'Database Management Systems', 'CSE (DS)', true), p(8, 'NA', 'Network Analysis', 'ECE', true),
+    p(10, 'CO', 'Computer Organisation', 'CSE (DS)', false), p(10, 'DLD', 'Digital Logic Design', 'ECE', false)];
+}
+
+function libraryDesk(now: Date): LibraryDesk {
+  const at = (m: number) => addMin(now, -m).toISOString();
+  const due = (d: number) => isoDate(addDays(now, -d));
+  return {
+    inside: 4, entriesToday: 8, overdue: 14,
+    dueToday: [
+      { copy: 'LIB-00171', title: 'Engineering Mathematics: Course Notes, Vol. 1', borrower: STUDENT.name, roll: STUDENT.roll },
+      { copy: 'LIB-00192', title: 'Engineering Physics: Practice Book', borrower: 'Mounika Rao', roll: 'DM25CD0467' },
+      { copy: 'LIB-00132', title: 'Embedded Systems: Course Notes, Vol. 1', borrower: 'Pooja Chary', roll: 'DM25CD0370' },
+    ],
+    overdueLoans: [
+      { copy: 'LIB-00088', title: 'Discrete Mathematics: Course Notes, Vol. 2', borrower: 'Spandana Goud', roll: 'DM25EC0580', due: due(6), daysLate: 6 },
+      { copy: 'LIB-00104', title: 'Basic Electrical Engineering: Workbook', borrower: 'Arjun Yadav', roll: 'DM25EC0506', due: due(6), daysLate: 6 },
+      { copy: 'LIB-00117', title: 'EDC Lab: Viva Questions', borrower: 'Rahul Yadav', roll: 'DM25EC0526', due: due(6), daysLate: 6 },
+      { copy: 'LIB-00063', title: 'Electronic Devices and Circuits: Course Notes, Vol. 1', borrower: 'Meghana', roll: 'DM23EC0419', due: due(5), daysLate: 5 },
+    ],
+    reservations: [
+      { title: 'Signals and Systems: Course Notes, Vol. 1', borrower: 'Spandana Varma', placedAt: addDays(now, -2).toISOString(), ready: false },
+      { title: 'Network Analysis: Problem Book', borrower: 'Keerthi Raju', placedAt: addDays(now, -1).toISOString(), ready: true },
+    ],
+    latest: [
+      { direction: 'entry', name: 'Ramya Goud', roll: 'DM25CD0366', at: at(4) }, { direction: 'exit', name: 'Keerthi Raju', roll: 'DM25CD0460', at: at(7) },
+      { direction: 'exit', name: 'Sathvik Goud', roll: 'DM25EC0480', at: at(18) }, { direction: 'entry', name: 'Mounika Raju', roll: 'DM25EC0531', at: at(35) },
+    ],
+  };
+}
+
 export function createDemoClient(): CampusApi {
   let role: Role | null = null;
   const s = initialState();
@@ -301,5 +349,19 @@ export function createDemoClient(): CampusApi {
     thought: () => wait({ text: 'Small, steady work beats a last-minute rush.', by: 'Principal’s office' }),
     hold: () => wait(null),
     wards: () => wait([{ id: STUDENT.id, name: STUDENT.name, roll: STUDENT.roll, section: STUDENT.section }]),
+
+    pulse: () => (role === 'hod' ? wait(ECE_PULSE) : role === 'principal' || role === 'chairman' ? wait(INSTITUTE_PULSE) : fail('Only the HOD, Principal and Chairman see this')),
+    examsAhead: () => { const all = papersAhead(new Date()); return wait(role === 'hod' ? all.filter((x) => x.department === 'ECE') : all); },
+    certificateQueue: () => {
+      const open = s.requests.filter((r) => r.type === 'certificate' && (r.status === 'waiting' || r.status === 'ready'));
+      const items = [
+        ...open.map((r) => ({ id: r.id, student: STUDENT.name, roll: STUDENT.roll, programme: 'II B.Tech · ECE · Section A', kind: r.title.replace(/ certificate$/i, '').toLowerCase(),
+          status: (r.status === 'ready' ? 'ready' : 'new') as 'ready' | 'new', requestedAt: r.createdAt })),
+        { id: 'cert-nd-1', student: 'Meghana', roll: 'DM23EC0419', programme: 'IV B.Tech · ECE · Section A', kind: 'no-dues', status: 'in_review' as const, requestedAt: addDays(new Date(), -14).toISOString() },
+      ];
+      return wait({ new: items.filter((i) => i.status === 'new').length, inReview: items.filter((i) => i.status === 'in_review').length,
+        ready: items.filter((i) => i.status === 'ready').length, items: items.slice(0, 6) });
+    },
+    libraryDesk: () => wait(libraryDesk(new Date())),
   };
 }

@@ -124,6 +124,37 @@ export interface Hold { reason: string; since: string; by: string }
 
 export interface DeptAttendance { scope: string; percent: number | null; belowThreshold: number; sections: { name: string; percent: number | null }[] }
 
+/** The figures at the top of an HOD's or the Principal's Today (audit 6.1, 7.1). Semester to date. */
+export interface Pulse {
+  scope: string;                 // "ECE" for an HOD, "Institute" for the Principal and Chairman
+  percent: number | null;        // classes attended; null when nothing is marked yet
+  threshold: number | null;      // from settings; null while MREM has not set it
+  belowThreshold: number;
+  students: number;
+  /** Sections for an HOD, departments for the Principal. */
+  groups: { name: string; students: number; percent: number | null; belowThreshold: number }[];
+}
+/** A paper on the exam plan, for the HOD, Principal and Examination Branch (6.1, 7.1, 10.1). */
+export interface PaperAhead {
+  code: string; name: string; exam: string;        // exam: "Mid-I examinations"
+  date: string; session: 'FN' | 'AN'; department: string;
+  seated: number; seatingOut: boolean;
+}
+/** The certificate queue on the office's Today (9.1). */
+export interface CertificateQueue {
+  new: number; inReview: number; ready: number;
+  /** Up to six open requests, oldest first. */
+  items: { id: string; student: string; roll: string; programme: string; kind: string; status: 'new' | 'in_review' | 'ready'; requestedAt: string }[];
+}
+/** The library desk today (11.1). A student is inside when their latest desk record today is an entry. */
+export interface LibraryDesk {
+  inside: number; entriesToday: number; overdue: number;
+  dueToday: { copy: string; title: string; borrower: string; roll: string }[];
+  overdueLoans: { copy: string; title: string; borrower: string; roll: string; due: string; daysLate: number }[];
+  reservations: { title: string; borrower: string; placedAt: string; ready: boolean }[];
+  latest: { direction: 'entry' | 'exit'; name: string; roll: string; at: string }[];
+}
+
 // ---- The calls -----------------------------------------------------------------------------
 
 export interface CampusApi {
@@ -173,4 +204,10 @@ export interface CampusApi {
   thought(): Promise<Thought | null>;                                        // GET  /thought
   hold(studentId?: string): Promise<Hold | null>;                            // GET  /holds/mine?student=
   wards(): Promise<{ id: string; name: string; roll: string; section: string }[]>; // GET /wards
+
+  // Staff Today (Track A items A4, A5)
+  pulse(): Promise<Pulse>;                                                   // GET  /dashboard/pulse
+  examsAhead(): Promise<PaperAhead[]>;                                       // GET  /exams/ahead
+  certificateQueue(): Promise<CertificateQueue>;                             // GET  /certificates/queue
+  libraryDesk(): Promise<LibraryDesk>;                                       // GET  /library/desk
 }

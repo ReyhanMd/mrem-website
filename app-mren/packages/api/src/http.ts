@@ -75,5 +75,9 @@ export function createHttpClient(baseUrl: string, getToken: () => string | null)
     thought: () => get('/thought'),
     hold: (student) => get(`/holds/mine${q({ student })}`),
     wards: () => get('/wards'),
+    pulse: () => get('/dashboard/pulse'),
+    examsAhead: () => get('/exams/ahead'),
+    certificateQueue: () => get('/certificates/queue'),
+    libraryDesk: () => get('/library/desk'),
   };
 }
