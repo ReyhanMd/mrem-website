@@ -51,7 +51,7 @@ function Calendar() {
       {() => (
         <>
           <Card>
-            <T kind="heading">{today.toLocaleDateString(undefined, { month: 'long', year: 'numeric' })}</T>
+            <T kind="heading">{today.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}</T>
             <View style={{ flexDirection: 'row' }}>
               {['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((d, i) => <View key={i} style={{ flex: 1, alignItems: 'center' }}><T kind="label" tone="muted">{d}</T></View>)}
             </View>

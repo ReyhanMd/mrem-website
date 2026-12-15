@@ -69,8 +69,8 @@ Each step: migration, row-level security policies, allow and refuse tests per ro
 | A1 | Demo mode, View as, design system closer to the original (serif headings, section labels, sunburst ring, icons) | Done |
 | A2 | Student: Today, Classes (timetable, attendance, exams), Requests, gate pass, leave, certificate, Live Pass, Notices, calendar, notifications, Me | Done |
 | A3 | Faculty: Today, Approvals, mark attendance. Guard: Scan (demo samples), verdict, Log | Done; the camera waits for Sprint 5 |
-| A4 | HOD, Principal, Chairman dashboards | First pass done: attendance ring, sections, workspace doors |
-| A5 | Parent; Administration, Examination Branch, Library, Training and Placement | Parent Today and Fees done; the other roles open "planned for Sprint N" pages from their workspace doors |
+| A4 | HOD, Principal, Chairman dashboards | Today done as in the audit: pulse figures, by section or department, exams ahead, workspaces. Detail screens (attendance today, absent, letters, insights) to build |
+| A5 | Parent; Administration, Examination Branch, Library, Training and Placement | Today done for all five: certificate queue, exams ahead, library desk, notices, workspaces. Workspace screens open "planned for Sprint N" pages |
 | A6 | Care and community: grievances, get help now, clubs, news, hall of fame | Doors in place (Campus life); screens to build |
 | A7 | Launch film, seal scene, Customise screen with previews | Customise done; film and seal to build |
 

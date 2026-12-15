@@ -113,7 +113,7 @@ function Exams() {
           </Card>
           {e.papers.map((p) => (
             <Card key={p.code}>
-              <T kind="small" tone="muted">{`${new Date(`${p.date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })} · ${p.session} · ${p.time}`}</T>
+              <T kind="small" tone="muted">{`${new Date(`${p.date}T12:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' })} · ${p.session} · ${p.time}`}</T>
               <T kind="heading">{p.name}</T>
               {p.room ? <T>{`Room ${p.room} · Seat ${p.seat}`}</T> : <StatusChip state="waiting" label="Seating not published yet" />}
             </Card>
