@@ -71,7 +71,7 @@ function NextExam() {
           </View>
           <View style={{ flex: 1, gap: 2, justifyContent: 'center' }}>
             <T kind="heading">{first.name}</T>
-            <T kind="small" tone="muted">{`${new Date(`${first.date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })} · ${first.time}`}</T>
+            <T kind="small" tone="muted">{`${new Date(`${first.date}T12:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' })} · ${first.time}`}</T>
             <T kind="small" tone="muted">{first.room ? `Room ${first.room} · Seat ${first.seat}` : 'Seating not published yet'}</T>
           </View>
         </View>
@@ -110,7 +110,7 @@ export function ThisWeek() {
         {week.map((e, i) => (
           <View key={e.id} style={{ width: 170, minHeight: 130, padding: 14, gap: 4, borderRadius: t.radius, borderWidth: Math.max(1, t.borderWidth),
             borderColor: t.border, backgroundColor: i % 2 ? t.surface : t.liveSoft }}>
-            <T kind="label" tone="muted">{new Date(`${e.date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', month: 'short' })}</T>
+            <T kind="label" tone="muted">{new Date(`${e.date}T12:00:00`).toLocaleDateString('en-IN', { weekday: 'short', month: 'short' })}</T>
             <T kind="title">{String(new Date(`${e.date}T12:00:00`).getDate())}</T>
             <T kind="heading" lines={2}>{e.title}</T>
             <T kind="small" tone="muted">{[e.place, e.time && ampm(e.time)].filter(Boolean).join(' · ')}</T>

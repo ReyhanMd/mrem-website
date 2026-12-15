@@ -7,6 +7,10 @@ import { greeting } from '../time';
 import { useData } from '../useData';
 
 /** Big date, greeting and the bell, as at the top of every Today. */
+/** "Dr. A. Ramaswamy" -> "Ramaswamy", "K. Padma" -> "Padma", "Sai Charan" -> "Sai". */
+export const firstName = (name: string) =>
+  name.split(/\s+/).find((w) => !w.endsWith('.') && !['Sri', 'Smt', 'Mr', 'Mrs', 'Ms'].includes(w)) ?? name;
+
 export function TodayHeader({ now, name, line }: { now: Date; name: string; line?: string }) {
   const insets = useSafeAreaInsets();
   const n = useData('notifications', api.notifications);
@@ -16,8 +20,8 @@ export function TodayHeader({ now, name, line }: { now: Date; name: string; line
       <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
         <T kind="hero">{String(now.getDate()).padStart(2, '0')}</T>
         <View style={{ flex: 1, paddingBottom: 6 }}>
-          <T kind="label" tone="muted">{now.toLocaleDateString(undefined, { weekday: 'long' })}</T>
-          <T kind="heading">{now.toLocaleDateString(undefined, { month: 'long' })}</T>
+          <T kind="label" tone="muted">{now.toLocaleDateString('en-IN', { weekday: 'long' })}</T>
+          <T kind="heading">{now.toLocaleDateString('en-IN', { month: 'long' })}</T>
         </View>
         {DEMO ? <DemoBadge onPress={() => router.push('/view-as')} /> : null}
         <Pressable accessibilityRole="button" accessibilityLabel={`Notifications, ${unread} unread`} onPress={() => router.push('/notifications')}
@@ -26,7 +30,7 @@ export function TodayHeader({ now, name, line }: { now: Date; name: string; line
           <View style={{ position: 'absolute', top: 0, right: 0 }}><Badge count={unread} /></View>
         </Pressable>
       </View>
-      <T kind="title">{`${greeting(now)}, ${name.replace(/^(Prof\.|Dr\.|Sri)\s+(\w\.\s+)?/, '').split(' ')[0]}`}</T>
+      <T kind="title">{`${greeting(now)}, ${firstName(name)}`}</T>
       {line ? <T kind="small" tone="muted">{line}</T> : null}
     </View>
   );

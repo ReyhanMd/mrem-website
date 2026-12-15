@@ -146,7 +146,8 @@ export function Field({ label, hint, ...props }: { label: string; hint?: string 
 const STATUS = {
   waiting: ['attention', 'clock'], approved: ['success', 'check'], declined: ['blocking', 'x'], cancelled: ['muted', 'slash'],
   ready: ['success', 'check-circle'], closed: ['muted', 'archive'], substitute: ['attention', 'repeat'], live: ['liveText', 'radio'],
-  now: ['accent', 'play'], unset: ['attention', 'help-circle'],
+  now: ['accent', 'play'], unset: ['attention', 'help-circle'], below: ['attention', 'alert-triangle'], late: ['blocking', 'alert-circle'],
+  entry: ['success', 'log-in'], exit: ['muted', 'log-out'],
 } as const satisfies Record<string, [Tone, IconName]>;
 export type ChipState = keyof typeof STATUS;
 
@@ -158,6 +159,23 @@ export function StatusChip({ state, label }: { state: ChipState; label: string }
     <View style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 4, borderWidth: 1, borderColor: t[tone], borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2 }}>
       <Icon name={icon} size={12} tone={tone} />
       <T kind="small" tone={tone}>{label}</T>
+    </View>
+  );
+}
+
+/** A row of big figures, as at the top of the staff Today screens: "79.1% Classes attended". */
+export function Figures({ items }: { items: { value: string; unit?: string; label: string; tone?: 'text' | 'liveText' | 'blocking' | 'success' }[] }) {
+  const t = useTheme();
+  return (
+    <View style={{ flexDirection: 'row', gap: 12 }}>
+      {items.map((f) => (
+        <View key={f.label} accessibilityLabel={`${f.value}${f.unit ?? ''} ${f.label}`} style={{ flex: 1, gap: 2 }}>
+          <Text style={{ color: t[f.tone ?? 'text'], fontSize: 30 * t.scale, fontFamily: t.serif ? SERIF : undefined, fontWeight: t.serif ? '600' : '700' }}>
+            {f.value}{f.unit ? <Text style={{ fontSize: 15 * t.scale }}>{f.unit}</Text> : null}
+          </Text>
+          <T kind="small" tone="muted">{f.label}</T>
+        </View>
+      ))}
     </View>
   );
 }
@@ -236,11 +254,14 @@ export function Row({ icon, title, subtitle, right, onPress, dot }: { icon?: Ico
       style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 52, paddingVertical: 8, opacity: pressed ? 0.7 : 1 })}>
       {icon ? <Icon name={icon} tone="accent" /> : null}
       <View style={{ flex: 1, gap: 2 }}>
-        <T>{title}</T>
+        {/* A status chip sits on the title line, and drops under the title when the line is full. */}
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: 8, rowGap: 4 }}>
+          <View style={{ maxWidth: '100%' }}><T>{title}</T></View>
+          {right}
+        </View>
         {subtitle ? <T kind="small" tone="muted">{subtitle}</T> : null}
       </View>
       {dot ? <View accessibilityLabel="Unread" style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: t.live }} /> : null}
-      {right}
       {onPress ? <Icon name="chevron-right" size={18} tone="muted" /> : null}
     </Pressable>
   );
@@ -299,7 +320,7 @@ export function EmptyState({ title, hint, icon = 'inbox', action, onAction }: { 
 }
 
 export function OfflineBanner({ asOf }: { asOf: string }) {
-  const time = new Date(asOf).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const time = new Date(asOf).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   return <Banner icon="wifi-off" text={`Offline · showing data from ${time}`} />;
 }
 
