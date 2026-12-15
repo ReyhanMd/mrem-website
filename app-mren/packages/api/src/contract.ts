@@ -270,9 +270,9 @@ export interface Grievance {
   steps: { kind: 'received' | 'in_review' | 'answered' | 'closed' | 'reopened'; who: string; at: string; note: string | null }[];
 }
 
-/** Leave out every "to" field to reach everyone. An HOD can only write to their own department. */
+/** Leave out every "to" field to reach everyone. An HOD can only write to their own department. The server fills in who it is from. */
 export interface CircularInput {
-  title: string; body: string; from: string; category?: 'exams' | 'academic' | 'events' | 'general';
+  title: string; body: string; category?: 'exams' | 'academic' | 'events' | 'general';
   urgent?: boolean; mustAcknowledge?: boolean;
   toRoles?: Role[]; toDepartment?: string; toYear?: number; toSection?: string;
 }
