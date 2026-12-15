@@ -211,3 +211,99 @@ export interface CampusApi {
   certificateQueue(): Promise<CertificateQueue>;                             // GET  /certificates/queue
   libraryDesk(): Promise<LibraryDesk>;                                       // GET  /library/desk
 }
+
+// ---- Served by the backend, no screen yet ---------------------------------------------------
+//
+// Kept apart from CampusApi so the demo client does not need them. When a screen is built for one,
+// move it up into CampusApi and give demo.ts sample data.
+
+/** One student's record. contact and guardians are empty for anyone but the student, parent, mentor and office. */
+export interface StudentRow { id: string; name: string; roll: string; programme: string; section: string | null }
+export interface StudentDetail extends StudentRow {
+  department: string | null; mentor: string | null;
+  admissionNo: string | null; batch: number | null; semester: number | null; dateOfBirth: string | null; bloodGroup: string | null;
+  residence: 'day_scholar' | 'hostel' | null; hostelRoom: string | null; busRoute: string | null; status: string | null;
+  contact: { phone: string | null; email: string | null; address: string | null } | null;
+  guardians: { name: string; relation: string; phone: string | null; email: string | null; primary: boolean }[];
+}
+/** Only the fields sent are changed. null clears one. guardians, when sent, replaces the list. */
+export type StudentEdit = Partial<Pick<StudentDetail,
+  'admissionNo' | 'batch' | 'semester' | 'dateOfBirth' | 'bloodGroup' | 'residence' | 'hostelRoom' | 'busRoute' | 'guardians'>
+  & { phone: string | null; email: string | null; address: string | null }>;
+
+export interface ClassChange { periodId: string; date: string; change: 'substitute' | 'cancelled' | 'scheduled'; substituteId?: string }
+
+export type HoldCover = 'exams' | 'labs' | 'gate_pass';
+/** Below the attendance threshold, on hold, or both. Weakest attendance first. */
+export interface Defaulter extends StudentRow {
+  percent: number | null;
+  hold: { id: string; covers: HoldCover[]; reason: string; since: string; by: string } | null;
+}
+
+export type AlertPlace = 'classroom' | 'labs' | 'library' | 'canteen' | 'hostel' | 'college_bus' | 'grounds_parking' | 'elsewhere';
+export type AlertAction = 'on_the_way' | 'safe' | 'resolved';
+export interface SafetyAlert {
+  id: string; ref: string; place: AlertPlace; detail: string | null;
+  state: 'open' | 'on_the_way' | 'safe' | 'resolved'; raisedAt: string; mine: boolean;
+  student: { name: string; roll: string; section: string | null };
+  steps: { kind: 'raised' | AlertAction; who: string; at: string; note: string | null }[];
+}
+export interface Squad { onDuty: number; members: { name: string; onDuty: boolean }[]; me: { onDuty: boolean } | null }
+
+export type ComplaintStatus = 'received' | 'inquiry' | 'action_taken' | 'closed';
+export interface ComplaintInput { what: string; happenedOn?: string; place?: string; who?: string; witnesses?: string; anonymous: boolean }
+export interface Complaint {
+  id: string; ref: string; status: ComplaintStatus; what: string; happenedOn: string | null; place: string | null;
+  who: string | null; witnesses: string | null; createdAt: string; mine: boolean;
+  anonymous: boolean; writer: string | null;         // null when anonymous
+  /** internal: the committee's own record, never sent to the writer. */
+  steps: { status: ComplaintStatus; at: string; note: string | null; who: string | null; internal: boolean }[];
+}
+
+export type GrievanceCategory = 'academics' | 'facilities' | 'hostel_transport' | 'fees' | 'harassment_safety' | 'other';
+export interface GrievanceInput { to: 'principal' | 'chairman'; category: GrievanceCategory; subject: string; body: string }
+/** take_up and answer: the person it is written to. settle and reopen (once): the writer. */
+export type GrievanceAction = 'take_up' | 'answer' | 'settle' | 'reopen';
+export interface Grievance {
+  id: string; ref: string; to: 'principal' | 'chairman'; category: GrievanceCategory; subject: string; body: string;
+  status: 'received' | 'in_review' | 'answered' | 'closed'; reopened: boolean; createdAt: string; mine: boolean; writer: string;
+  steps: { kind: 'received' | 'in_review' | 'answered' | 'closed' | 'reopened'; who: string; at: string; note: string | null }[];
+}
+
+/** Leave out every "to" field to reach everyone. An HOD can only write to their own department. */
+export interface CircularInput {
+  title: string; body: string; from: string; category?: 'exams' | 'academic' | 'events' | 'general';
+  urgent?: boolean; mustAcknowledge?: boolean;
+  toRoles?: Role[]; toDepartment?: string; toYear?: number; toSection?: string;
+}
+
+export interface MoreApi {
+  students(search?: string): Promise<StudentRow[]>;                          // GET  /students?q=   (up to 50)
+  student(id: string): Promise<StudentDetail>;                               // GET  /students/:id  ("me" for yourself)
+  editStudent(id: string, input: StudentEdit): Promise<StudentDetail>;       // PUT  /students/:id  (office)
+
+  freeTeachers(periodId: string, date: string): Promise<{ id: string; name: string }[]>; // GET /timetable/free?period=&date=
+  changeClass(input: ClassChange): Promise<unknown>;                         // POST /timetable/changes
+
+  defaulters(): Promise<Defaulter[]>;                                        // GET  /holds
+  placeHold(studentId: string, covers: HoldCover[], reason: string): Promise<unknown>; // POST /holds
+  liftHold(holdId: string, reason: string): Promise<unknown>;                // POST /holds/:id/lift
+
+  certificateStep(requestId: string, action: 'take_up' | 'collected'): Promise<unknown>; // POST /certificates/:id
+  sendCircular(input: CircularInput): Promise<Circular>;                     // POST /notices
+
+  squad(): Promise<Squad>;                                                   // GET  /care/squad
+  setOnDuty(onDuty: boolean): Promise<Squad>;                                // POST /care/squad
+  raiseAlert(place: AlertPlace, detail?: string): Promise<SafetyAlert>;      // POST /care/alerts
+  alerts(): Promise<SafetyAlert[]>;                                          // GET  /care/alerts   (open ones first)
+  alert(id: string): Promise<SafetyAlert>;                                   // GET  /care/alerts/:id
+  answerAlert(id: string, action: AlertAction, note?: string): Promise<SafetyAlert>; // POST /care/alerts/:id
+
+  fileComplaint(input: ComplaintInput): Promise<Complaint>;                  // POST /care/complaints
+  complaints(): Promise<Complaint[]>;                                        // GET  /care/complaints
+  updateComplaint(id: string, status: Exclude<ComplaintStatus, 'received'>, note: string, internal?: boolean): Promise<Complaint>; // POST /care/complaints/:id
+
+  writeGrievance(input: GrievanceInput): Promise<Grievance>;                 // POST /care/grievances
+  grievances(): Promise<Grievance[]>;                                        // GET  /care/grievances
+  moveGrievance(id: string, action: GrievanceAction, note?: string): Promise<Grievance>; // POST /care/grievances/:id
+}
