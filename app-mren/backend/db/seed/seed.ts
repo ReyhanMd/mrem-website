@@ -15,7 +15,8 @@ export const DEMO = {
 export async function seed(db: pg.Pool) {
   const hash = hashPassword(DEMO_PASSWORD);
   await db.query(`insert into app.department values ('CSE','Computer Science'), ('ECE','Electronics')`);
-  await db.query(`insert into app.section values ('CSE-A','CSE'), ('CSE-B','CSE'), ('ECE-A','ECE')`);
+  await db.query(`insert into app.section (id, department_id, programme, year, label) values
+    ('CSE-A','CSE','B.Tech',2,'A'), ('CSE-B','CSE','B.Tech',2,'B'), ('ECE-A','ECE','B.Tech',3,'A')`);
   await db.query(`insert into app.subject values ('CS301','Database Systems','CSE'), ('CS302','Operating Systems','CSE'),
     ('CS303','Computer Networks','CSE'), ('EC301','Signals','ECE')`);
 
@@ -54,6 +55,24 @@ export async function seed(db: pg.Pool) {
     await db.query(`insert into app.mentor_link values ($1,$2)`, [ids[roll], ids[mentor]]);
   }
   await db.query(`insert into app.parent_link values ($1,$2)`, [ids.PARENT1, ids['24DEMO001']]);
+
+  // Student details. 98480000xx numbers and example.com addresses are placeholders, not real people.
+  const profiles = [['24DEMO001', 'O+', 'day_scholar', null, 'Route 4'], ['24DEMO002', 'B+', 'hostel', 'H1-204', null],
+    ['24DEMO003', 'A-', 'day_scholar', null, null], ['24DEMO101', 'AB+', 'day_scholar', null, 'Route 2']] as const;
+  for (const [i, [roll, blood, residence, room, bus]] of profiles.entries()) {
+    const id = ids[roll];
+    await db.query(`insert into app.student_profile (student_id, admission_no, batch, semester, date_of_birth, blood_group, residence, hostel_room, bus_route)
+      values ($1,$2,2024,3,$3,$4,$5,$6,$7)`, [id, `ADM-DEMO-${i + 1}`, `2006-0${i + 1}-15`, blood, residence, room, bus]);
+    await db.query(`insert into app.student_contact (student_id, phone, email) values ($1,$2,$3)`, [id, `984800000${i}`, `${roll.toLowerCase()}@example.com`]);
+    await db.query(`insert into app.guardian (student_id, name, relation, phone, is_primary) values ($1,$2,'Parent',$3,true)`, [id, `Parent of ${roll}`, `984800010${i}`]);
+  }
+  for (const [key, title] of [['DEMO-F1', 'Assistant Professor'], ['DEMO-F2', 'Assistant Professor'], ['DEMO-F9', 'Associate Professor'], ['DEMO-H1', 'Professor and Head']] as const)
+    await db.query(`insert into app.staff_profile (person_id, designation) values ($1,$2)`, [ids[key], title]);
+  await db.query(`insert into app.duty values ($1,'anti_ragging_squad',true), ($2,'anti_ragging_squad',false), ($3,'anti_ragging_committee',false)`,
+    [ids['DEMO-F2'], ids['DEMO-F9'], ids['DEMO-H1']]);
+  await db.query(`insert into app.circular (title, body, sender, category, to_year, published_by) values
+    ('Welcome to the new semester', 'Classes follow the new timetable from Monday.', 'Administration', 'general', null, $1),
+    ('Mid-I timetable', 'The timetable is on the notice board.', 'Examination Branch', 'exams', 2, $2)`, [ids['DEMO-A1'], ids['DEMO-E1']]);
 
   const slots = [['09:30','10:20'], ['10:20','11:10'], ['11:20','12:10'], ['13:00','13:50']];
   const plan: [string, string[], string[]][] = [
