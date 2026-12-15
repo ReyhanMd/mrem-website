@@ -13,7 +13,8 @@ test('every theme x mode x accent passes WCAG AA', () => {
   for (const t of THEMES) for (const m of ['light','dark'] as const) for (const a of ACCENTS) {
     const k = tokens(t, m, a);
     const pairs = [['text','bg'],['text','surface'],['muted','bg'],['muted','surface'],['accent','surface'],
-      ['accent','bg'],['onAccent','accent'],['success','surface'],['attention','surface'],['blocking','surface']] as const;
+      ['accent','bg'],['onAccent','accent'],['success','surface'],['attention','surface'],['blocking','surface'],
+      ['onLive','live'],['liveText','surface'],['liveText','bg'],['liveText','liveSoft'],['text','liveSoft']] as const;
     for (const [fg, bg] of pairs) {
       const c = contrast(k[fg], k[bg]);
       if (c < 4.5) failures.push(`${t}/${m}/${a} ${fg} on ${bg}: ${c.toFixed(2)}`);

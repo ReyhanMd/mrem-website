@@ -3,3 +3,6 @@
 .env
 .env.*
 !.env.example
+
+# Large reference files (the audit PDF) stay local
+docs/reference/

@@ -9,6 +9,9 @@ export type Density = 'comfortable'|'compact';
 export interface Tokens {
   bg: string; surface: string; text: string; muted: string; border: string;
   accent: string; onAccent: string; success: string; attention: string; blocking: string;
+  /** Saffron, for things happening now (a live pass): fill, text on the fill, text on surfaces, soft card background. */
+  live: string; onLive: string; liveText: string; liveSoft: string;
+  serif: boolean;
   radius: number; borderWidth: number; shadow: number;
 }
 
@@ -35,15 +38,18 @@ const ACCENT: Record<Accent, Record<Mode, [string, string]>> = {
   indigo:  { light: ['#3b35a8','#ffffff'], dark: ['#b4afff','#14104a'] },
 };
 
-const SEMANTIC: Record<Mode, Pick<Tokens,'success'|'attention'|'blocking'>> = {
-  light: { success:'#176338', attention:'#7d4a00', blocking:'#a81b1b' },
-  dark:  { success:'#74d99a', attention:'#ffc266', blocking:'#ff9a9a' },
+const SEMANTIC: Record<Mode, Pick<Tokens,'success'|'attention'|'blocking'|'live'|'onLive'|'liveText'|'liveSoft'>> = {
+  light: { success:'#176338', attention:'#7d4a00', blocking:'#a81b1b', live:'#f08a24', onLive:'#1d1b3a', liveText:'#9a4a00', liveSoft:'#fff1e0' },
+  dark:  { success:'#74d99a', attention:'#ffc266', blocking:'#ff9a9a', live:'#ffb45c', onLive:'#241200', liveText:'#ffb45c', liveSoft:'#3a2410' },
 };
+
+// Themes that use the serif display face for headings and big numbers.
+const SERIF: Record<ThemeName, boolean> = { rays:true, glass:false, soft:false, brutal:false, obsidian:true, dawn:true, blueprint:false, tonal:false, swiss:false };
 
 export function tokens(theme: ThemeName, mode: Mode, accent: Accent): Tokens {
   const b = BASE[theme];
   const [a, onA] = ACCENT[accent][mode];
-  return { ...b[mode], ...SEMANTIC[mode], accent: a, onAccent: onA, radius: b.radius, borderWidth: b.borderWidth, shadow: b.shadow };
+  return { ...b[mode], ...SEMANTIC[mode], accent: a, onAccent: onA, radius: b.radius, borderWidth: b.borderWidth, shadow: b.shadow, serif: SERIF[theme] };
 }
 
 /** WCAG 2.x contrast ratio between two #rrggbb colours. */

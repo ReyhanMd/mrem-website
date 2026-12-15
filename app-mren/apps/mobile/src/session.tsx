@@ -1,13 +1,14 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useColorScheme } from 'react-native';
-import { createClient, type Me } from '@mren/api';
-import type { Role } from '@mren/core';
+import { createDemoClient, createHttpClient, type CampusApi, type Me, type Role } from '@mren/api';
 import { DEFAULT_PREFS, ThemeProvider, type Prefs } from '@mren/ui';
 import { clearCache, readJson, secure, writeJson } from './store';
 
+/** Demo build: the whole app on fake data, with View as. Never in a store build. */
+export const DEMO = process.env.EXPO_PUBLIC_DEMO === '1';
 const API = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:4000';
 let token: string | null = null;
-export const api = createClient(API, () => token);
+export const api: CampusApi = DEMO ? createDemoClient() : createHttpClient(API, () => token);
 
 interface Session {
   ready: boolean;
@@ -39,15 +40,19 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     const fresh = await api.me();
     setMe(fresh);
     await writeJson('cache:me', fresh);
+    if (DEMO) await secure.set('token', `demo-${fresh.role}`);
   }, []);
 
   useEffect(() => {
     (async () => {
       token = await secure.get('token');
       if (token) {
-        try { await loadMe(); }
-        catch (e: any) {
-          if (e.status === 401) await drop();
+        try {
+          // The demo keeps its state in memory; signing in again restores the role after a reload.
+          if (DEMO) await api.login('demo', token.replace(/^demo-/, ''), '');
+          await loadMe();
+        } catch (e: any) {
+          if (e.status === 401 || DEMO) await drop();
           else setMe(await readJson<Me>('cache:me')); // offline start
         }
       }
